@@ -11,8 +11,8 @@ Add Tab: タブを追加
 Add to: 追加先
 Add to Menu: メニューに追加
 AddTo:
-  Add to Exclude and Delete: 除外・削除に追加
-  Add to Filter by Source: ソースでフィルターに追加
+  Add to Exclude and Delete: このアプリを除外し、項目を削除
+  Add to Filter by Source: このアプリで絞り込む
   Add to Ignore: 無視リストに追加
   Clip on Board: ボード上のクリップ
   Paste Menu: ペーストメニュー
@@ -43,7 +43,7 @@ Edit Clip: クリップを編集
 Edit Label: ラベルを編集
 Edit Tabs: タブを編集
 Edit Value: 値を編集
-End: 終了
+End: 末尾へ
 Expand View: 表示を拡大
 Hide: 非表示
 Hide Details: 詳細を非表示
@@ -98,12 +98,13 @@ Show Large View: 大きく表示
 Show Note Icon: ノートアイコンを表示
 Show Subtitle: サブタイトルを表示
 Star: スター
-Start: 開始
+Start: 先頭へ
 Submenu: サブメニュー
 UnPin: ピンを外す
-UnPin Clip: クリップのピンを外す
+UnPin Clip: ピン留め解除
 Unmask Secret: シークレットのマスクを解除
 Up: 上
 Use Global Setting: グローバル設定を使用
 View: 表示
-not a code: コードではありません
+not a code: テキストに変更
+Edit Image: 画像を編集

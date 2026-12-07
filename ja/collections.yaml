@@ -9,8 +9,7 @@ Collections: コレクション
 Current Collection: 現在のコレクション
 Delete Collection: コレクションを削除
 Delete all menu items within this collection: このコレクション内のすべてのメニュー項目を削除
-? Deleting the collection will remove it permanently. You can also choose to delete all menu and clips items within the collection by checking the box below.
-: コレクションを削除すると完全に削除されます。下のボックスにチェックを入れると、コレクション内のすべてのメニューとクリップ項目も削除できます。
+Deleting the collection will remove it permanently. You can also choose to delete all menu and clips items within the collection by checking the box below.: コレクションを削除すると完全に削除されます。下のボックスにチェックを入れると、コレクション内のすべてのメニューとクリップ項目も削除できます。
 Description: 説明
 Display full name of selected collection on the navigation bar: 選択したコレクションのフルネームをナビゲーションバーに表示
 Enter collection title: コレクションタイトルを入力
@@ -24,3 +23,4 @@ Show collection name on the navbar: ナビバーにコレクション名を表�
 Switch collections: コレクションを切り替え
 You can add the selected text to your clips or menu. Please select the option below.: 選択したテキストをクリップまたはメニューに追加できます。下のオプションを選択してください。
 You need to select a different collection before deleting the current one.: 現在のコレクションを削除する前に、別のコレクションを選択する必要があります。
+Title too short: タイトルが短すぎます

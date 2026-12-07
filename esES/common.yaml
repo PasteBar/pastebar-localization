@@ -103,6 +103,10 @@ Errors:
   Error loading link: Error al cargar el enlace
   Cant save to file: No se puede guardar en el archivo
   Something went wrong! {{err}} Please try again.: ¡Algo salió mal! {{err}} Por favor, inténtalo de nuevo.
+  'Failed to save file': 'Error al guardar el archivo'
+  'Cant save file': 'No se puede guardar el archivo'
+  'Failed to save image file': 'Error al guardar el archivo de imagen'
+  'Cant save image file': 'No se puede guardar el archivo de imagen'
 Expand Edit: Expandir Edición
 Expires on {{proExpiresOn}}: Expira el {{proExpiresOn}}
 Field <b>{{Clipboard}}</b> has been found in the template. This allows you to copy text to the clipboard, and it will be inserted into the template: Se ha encontrado el campo <b>{{Clipboard}}</b> en la plantilla. Esto te permite copiar texto al portapapeles, y se insertará en la plantilla
@@ -121,6 +125,7 @@ Image size in pixels: Tamaño de imagen en píxeles
 In View: En Vista
 In View Edit: Editar en Vista
 Inactive: Inactivo
+Join Windows: Unir ventanas
 Large View: Vista Grande
 Large View Edit: Editar Vista Grande
 Later: Más tarde
@@ -173,6 +178,7 @@ Pause Playing: Pausar Reproducción
 Pin Selected: Fijar Seleccionados
 Pinned: Fijado
 Play: Reproducir
+Click the button below, then turn on PasteBar in: "Haz clic en el botón de abajo y luego activa PasteBar en"
 Please add PasteBar to the list of apps in: Por favor, añade PasteBar a la lista de aplicaciones en
 Please confirm your action!: ¡Por favor, confirma tu acción!
 Press: Presionar
@@ -241,6 +247,7 @@ Stay in touch: Mantente en contacto
 Success!: ¡Éxito!
 Swap Panels Layout: Intercambiar Diseño de Paneles
 System Settings -> Privacy & Security -> Accessibility: Configuración del Sistema -> Privacidad y Seguridad -> Accesibilidad
+System Settings -> Privacy & Security -> Device Control and Data Access: Configuración del Sistema -> Privacidad y seguridad -> Control de dispositivos y acceso a datos
 Thank you for reporting the error.: Gracias por informar del error.
 Thank you for using Pro: Gracias por usar Pro
 Thank you!: ¡Gracias!
@@ -294,6 +301,8 @@ Type:
   Video: Video
   Web Request (HTTP): Solicitud Web (HTTP)
   Web Scraper / Parser: Extractor / Analizador Web
+  'Separator': 'Separador'
+  'Image Base64': 'Imagen Base64'
 TypeMenu:
   Clip Type: Tipo de Clip
   Code Snippet: Fragmento de Código
@@ -354,3 +363,17 @@ Confirm Add To Protected Collections: Confirmar agregar a colecciones protegidas
 Confirm Disable PIN Protection: Confirmar deshabilitar protección con PIN
 Confirm Remove From Protected Collections: Confirmar eliminar de colecciones protegidas
 Confirm Enable PIN Protection: Confirmar habilitar protección con PIN
+'Error': 'Error'
+'Clear found results': 'Borrar resultados encontrados'
+'System Preferences -> Security & Privacy -> Accessibility': 'Preferencias del Sistema -> Seguridad y privacidad -> Accesibilidad'
+'Something goes wrong! Please try again.': '¡Algo salió mal! Inténtalo de nuevo.'
+'Found Masked Words': 'Palabras enmascaradas encontradas'
+'New': 'Nuevo'
+'Starred': 'Destacado'
+'Run in {{pastingCountDown}}...': 'Ejecutar en {{pastingCountDown}}...'
+'Provided link {{clipValue}} might be invalid!': '¡El enlace {{clipValue}} podría no ser válido!'
+'Provided path {{clipValue}} might be invalid!': '¡La ruta {{clipValue}} podría no ser válida!'
+'Rule Type': 'Tipo de regla'
+'Found': 'Encontrado'
+'Delay': 'Retraso'
+'None': 'Ninguno'

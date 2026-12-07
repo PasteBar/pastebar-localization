@@ -23,7 +23,7 @@ Find Menu Items: メニュー項目を検索
 Find and Filter History: 履歴を検索・フィルタ
 Global Search: グローバル検索
 Got It: わかりました
-Great job! You have completed this tour. Ready to see more? Click <i>Skip</i> if you want to explore on your own. All tours always available from the <strong>Help > App Guided Tours</strong> menu in the navbar.: 素晴らしい！このツアーを完了しました。さらに見たい場合は<i>スキップ</i>をクリックしてください。すべてのツアーはナビゲーションバーの<strong>ヘルプ > アプリガイドツアー</strong>メニューからいつでも利用できます。
+Great job! You have completed this tour. Ready to see more? Click <i>Skip</i> if you want to explore on your own. All tours always available from the <strong>Help > App Guided Tours</strong> menu in the navbar.: このツアーを完了しました。次のツアーに進みますか？ご自身で操作を試す場合は<i>スキップ</i>をクリックしてください。すべてのツアーはナビゲーションバーの<strong>ヘルプ > アプリガイドツアー</strong>メニューからいつでも利用できます。
 Guided Tours Options: ガイドツアーオプション
 Help: ヘルプ
 Help Menu: ヘルプメニュー
@@ -86,3 +86,11 @@ WelcomeTour: まずはクリップボード履歴パネルを見てみましょ�
 WelcomeTourCanSkip: または<i>ツアーをスキップ</i>してご自身で探索することもできます。すべてのツアーはナビゲーションバーの<strong>ヘルプ > アプリガイドツアー</strong>メニューからいつでも利用できます。
 WelcomeTourDescription: このアプリのセクションの機能や使い方を学ぶためのツアーです。
 You have completed the tour: ツアーを完了しました
+What's New in PasteBar: PasteBarの新機能
+What's New in {{version}}: '{{version}}の新機能'
+WhatsNewTourDescription: PasteBarが更新されました。新機能の短いツアーをご覧になりますか？
+WhatsNewTourEnded: このツアーは「ヘルプ > アプリガイドツアー」メニューからいつでも再開できます。
+Find a Setting: 設定を検索
+Backup and Restore Settings: バックアップと復元の設定
+Maybe Later: 後で
+Learn About TalkBar: TalkBarについて

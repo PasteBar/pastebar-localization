@@ -1,0 +1,248 @@
+file	key	text
+backuprestore.yaml	A file with your settings and hotkeys for another computer, without clips and history. The passcode and protected collections are not in it.	包含您的设置和快捷键的文件，可用于另一台电脑，不含剪辑和历史记录。其中不包括密码和受保护的集合。
+backuprestore.yaml	Anyone who has the file can read your masked words, excluded words and apps, and global templates.	任何拥有此文件的人都可以看到您的屏蔽词、排除的词和应用以及全局模板。
+backuprestore.yaml	Could not determine backup folder location from path {{path}}	无法根据路径 {{path}} 确定备份文件夹的位置
+backuprestore.yaml	Export Settings	导出设置
+backuprestore.yaml	Export and Import Settings	导出和导入设置
+backuprestore.yaml	Failed to derive a valid backup folder location.	无法获取有效的备份文件夹位置。
+backuprestore.yaml	Failed to export the settings	导出设置失败
+backuprestore.yaml	Failed to import the settings	导入设置失败
+backuprestore.yaml	Import Settings	导入设置
+backuprestore.yaml	Settings exported	设置已导出
+backuprestore.yaml	Settings file	设置文件
+backuprestore.yaml	This replaces your settings with the ones in the file and restarts PasteBar.	这会用文件中的设置替换您的设置，并重新启动 PasteBar。
+backuprestore.yaml	With these settings, old clipboard history items are deleted automatically.	使用这些设置时，旧的剪贴板历史记录会自动删除。
+collections.yaml	Title too short	标题太短
+common.yaml	Clear found results	清除搜索结果
+common.yaml	Click the button below, then turn on PasteBar in	点击下方按钮，然后在以下位置开启 PasteBar：
+common.yaml	Delay	延迟
+common.yaml	Error	错误
+common.yaml	Errors:::Cant save file	无法保存文件
+common.yaml	Errors:::Cant save image file	无法保存图片文件
+common.yaml	Errors:::Failed to save file	保存文件失败
+common.yaml	Errors:::Failed to save image file	保存图片文件失败
+common.yaml	Found	已找到
+common.yaml	Found Masked Words	发现已遮盖的词语
+common.yaml	Join Windows	合并窗口
+common.yaml	New	新建
+common.yaml	None	无
+common.yaml	Provided link {{clipValue}} might be invalid!	提供的链接 {{clipValue}} 可能无效！
+common.yaml	Provided path {{clipValue}} might be invalid!	提供的路径 {{clipValue}} 可能无效！
+common.yaml	Rule Type	规则类型
+common.yaml	Run in {{pastingCountDown}}...	{{pastingCountDown}} 秒后运行...
+common.yaml	Something goes wrong! Please try again.	出错了！请重试。
+common.yaml	Starred	已加星标
+common.yaml	System Preferences -> Security & Privacy -> Accessibility	系统偏好设置 -> 安全性与隐私 -> 辅助功能
+common.yaml	System Settings -> Privacy & Security -> Device Control and Data Access	系统设置 -> 隐私与安全 -> 设备控制和数据访问
+common.yaml	Type:::Image Base64	Base64 图片
+common.yaml	Type:::Separator	分隔线
+contextMenus.yaml	Edit Image	编辑图片
+dashboard.yaml	API Key's Value	API 密钥的值
+dashboard.yaml	All (No Limit)	全部（无限制）
+dashboard.yaml	Confirm to remove rules	确认删除规则
+dashboard.yaml	Disabled field {{name}}	已禁用的字段 {{name}}
+dashboard.yaml	Error	错误
+dashboard.yaml	Errors:::Your request has filters error, confirm you want to save as is.	您的请求有筛选器错误，请确认是否仍按原样保存。
+dashboard.yaml	Errors:::Your template has errors, confirm you want to save as is.	您的模板有错误，请确认是否仍按原样保存。
+dashboard.yaml	Filtered	已筛选
+dashboard.yaml	Filtered Response	筛选后的响应
+dashboard.yaml	Filters	筛选器
+dashboard.yaml	First Only	仅第一个
+dashboard.yaml	Found {{foundCount}} results	找到 {{foundCount}} 个结果
+dashboard.yaml	Full	完整
+dashboard.yaml	Full Body Response	完整响应内容
+dashboard.yaml	Label Offset	标签偏移
+dashboard.yaml	Last Only	仅最后一个
+dashboard.yaml	Limit	限制
+dashboard.yaml	No body returned for response	响应没有返回内容
+dashboard.yaml	RETURN_POSITION_TYPES:::All	全部
+dashboard.yaml	Remove	删除
+dashboard.yaml	Remove all double quotes	删除所有双引号
+dashboard.yaml	Replace Value	替换值
+dashboard.yaml	Request error	请求错误
+dashboard.yaml	Request url is valid	请求 URL 有效
+dashboard.yaml	Request url might not be valid	请求 URL 可能无效
+dashboard.yaml	Return Count Limit	返回数量限制
+dashboard.yaml	Return Result As	结果返回为
+dashboard.yaml	Return Type	返回类型
+dashboard.yaml	ReturnSeparator:::Comma	逗号
+dashboard.yaml	ReturnSeparator:::New Line	换行
+dashboard.yaml	ReturnSeparator:::Pipe	竖线
+dashboard.yaml	ReturnSeparator:::Semicolon	分号
+dashboard.yaml	ReturnSeparator:::Space	空格
+dashboard.yaml	ReturnSeparator:::Tab	制表符
+dashboard.yaml	ReturnType:::Array	数组
+dashboard.yaml	ReturnType:::Text	文本
+dashboard.yaml	Scrapping Rules	抓取规则
+dashboard.yaml	Text Separator	文本分隔符
+dashboard.yaml	{{count}} fields found in template but missing from fields definition.	模板中有 {{count}} 个字段尚未定义。
+help.yaml	Backup and Restore Settings	备份和恢复
+help.yaml	Find a Setting	查找设置
+help.yaml	Learn About TalkBar	了解 TalkBar
+help.yaml	Maybe Later	以后再说
+help.yaml	What's New in PasteBar	PasteBar 新功能
+help.yaml	What's New in {{version}}	{{version}} 新功能
+help.yaml	WhatsNewTourDescription	PasteBar 已更新。要快速了解一下新功能吗？
+help.yaml	WhatsNewTourEnded	您可以从“帮助 > 应用引导教程”菜单再次开始本教程。
+menus.yaml	Are you sure you want to remove image from the menu?	确定要从菜单中删除图片吗？
+menus.yaml	Clip value can't edit	无法编辑剪辑的值
+menus.yaml	Menu is a link to Clip. You can't edit the label directly	该菜单链接到剪辑，无法直接编辑标签
+menus.yaml	Menu label cannot be empty.	菜单标签不能为空。
+menus.yaml	Menu label is too long. Max length is	菜单标签太长。最大长度为
+navbar.yaml	Hide Title Bar	隐藏标题栏
+settings.yaml	Password is incorrect	密码不正确
+settings.yaml	copy	复制
+settings2.yaml	Add Ctrl, Alt or Cmd/Win.	请同时按下 Ctrl、Alt 或 Cmd/Win。
+settings2.yaml	Allow a smaller window	允许更小的窗口
+settings2.yaml	Another app or the system already uses this hotkey.	其他应用或系统已在使用此热键。
+settings2.yaml	Ask, and confirm with a second click	询问，再次点击确认
+settings2.yaml	Ask, and ignore double clicks	询问，并忽略双击
+settings2.yaml	Auto-close window after action	操作后自动关闭窗口
+settings2.yaml	Board Sizes Reset	重置面板大小
+settings2.yaml	Compact Window	紧凑窗口
+settings2.yaml	Configure which items to preserve when clearing clipboard history (both manual and auto-clear operations).	配置清除剪贴板历史记录时要保留的项目（包括手动和自动清除）。
+settings2.yaml	Copy items only (no auto-paste)	仅复制项目（不自动粘贴）
+settings2.yaml	Could not save this setting.	无法保存此设置。
+settings2.yaml	Delete history items without asking	删除历史记录时不询问
+settings2.yaml	Delete the oldest items when the clipboard history has more than this number. Pinned and starred items are only kept if that is turned on below, and then they do not count.	历史记录超过此数量时，删除最旧的项目。只有在下方开启保留时，置顶和加星的项目才会保留，且不计入数量。
+settings2.yaml	Do not open links with a click	点击时不打开链接
+settings2.yaml	Down to 300 × 400, when only the clipboard history panel is shown	仅显示剪贴板历史记录时，最小可到 300 × 400
+settings2.yaml	Find settings	查找设置
+settings2.yaml	Help improve PasteBar by sharing which features you use, along with your app version, operating system and an identifier that stays the same for this device. Clipboard contents and search text are never sent. You can turn this off at any time.	分享您使用了哪些功能，以及应用版本、操作系统和此设备的固定标识符，帮助改进 PasteBar。剪贴板内容和搜索文本绝不会发送。您可以随时关闭此功能。
+settings2.yaml	Hide the bar below the clipboard history	隐藏剪贴板历史记录下方的栏
+settings2.yaml	Hide the search above the clipboard history	隐藏剪贴板历史记录上方的搜索框
+settings2.yaml	Hide the times between history items	隐藏历史记录之间的时间
+settings2.yaml	Hide the title bar	隐藏标题栏
+settings2.yaml	Hide the window with Escape	按 Esc 键隐藏窗口
+settings2.yaml	Hotkey does not work	热键无效
+settings2.yaml	Keep multiple clips open	同时打开多个剪辑
+settings2.yaml	Keep saved clips open on any board when you open another one. When this is off, opening a clip closes the one that was open before.	打开其他剪辑时，任何面板上已打开的剪辑都会保持打开。关闭此选项后，打开一个剪辑会关闭之前打开的剪辑。
+settings2.yaml	Maximum Number of History Items	历史记录的最大数量
+settings2.yaml	Move the mouse to the bottom of the history to show it. It also comes back while you drag or select items.	将鼠标移到历史记录底部即可显示。拖动或选择项目时也会重新显示。
+settings2.yaml	Move the mouse to the top edge of the window to show it. Drag an empty place, such as between the panels, to move the window.	将鼠标移到窗口上边缘即可显示。拖动面板之间等空白处即可移动窗口。
+settings2.yaml	Move the mouse to the top of the history to show it. It stays while you search, and is hidden again when the search is empty.	将鼠标移到历史记录顶部即可显示。搜索时保持显示，搜索内容为空时再次隐藏。
+settings2.yaml	No settings found	未找到设置
+settings2.yaml	Number of items	项目数量
+settings2.yaml	Open menus, searches and selections are closed first	会先关闭打开的菜单、搜索和选择
+settings2.yaml	Other apps need this hotkey. Please use another one.	其他应用需要此热键，请换一个。
+settings2.yaml	PasteBar already uses this hotkey.	PasteBar 已在使用此热键。
+settings2.yaml	Press Escape to cancel	按 Escape 取消
+settings2.yaml	Question before deleting	删除前询问
+settings2.yaml	Reset Board Sizes to Default	恢复默认大小
+settings2.yaml	Saves space in the window	节省窗口空间
+settings2.yaml	Set system OS hotkeys to show/hide the main app window and quick paste window. Supports up to 3-key combinations.	设置系统热键以显示/隐藏主应用窗口和快速粘贴窗口。支持最多 3 键组合。
+settings2.yaml	Set the pinned board and the boards in all tabs back to their default sizes	将固定面板和所有标签页中的面板恢复为默认大小
+settings2.yaml	Show the number of hidden lines on the right	在右侧显示隐藏的行数
+settings2.yaml	Skip a Second Copy of the Same Text	跳过同一文本的第二次复制
+settings2.yaml	So that it does not cover the start of the last line	这样不会遮住最后一行的开头
+settings2.yaml	Some apps, such as Joplin, copy a text twice: as plain text, and right after that with Markdown signs. When this is on, the second one is not added to the history.	Joplin 等应用会将文本复制两次：先是纯文本，紧接着是带 Markdown 符号的文本。开启后，第二次复制不会添加到历史记录。
+settings2.yaml	The boards have their default sizes again	面板已恢复默认大小
+settings2.yaml	The second click on Delete confirms it. A double click can do that by accident. Without a question, only history items are deleted. Clips, boards and menu items always ask.	再次点击“删除”即为确认，双击时可能会误删。不询问时只会直接删除历史记录。剪辑、面板和菜单项始终会询问。
+settings2.yaml	This deletes the {{number}} oldest items from the clipboard history now. This cannot be undone.	现在将从历史记录中删除最旧的 {{number}} 个项目。此操作无法撤销。
+settings2.yaml	This hotkey cannot be read. Please set it again.	无法识别此热键，请重新设置。
+settings2.yaml	This key cannot be used.	无法使用此按键。
+settings2.yaml	This sets the default icon type for new clips with notes. You can customize individual clips via the context menu.	设置带有笔记的新剪辑的默认图标类型。您可以通过右键菜单自定义单个剪辑。
+settings2.yaml	Try again	重试
+settings2.yaml	Turn on “{{name}}” first	请先开启“{{name}}”
+settings2.yaml	Usage statistics	使用情况统计
+settings2.yaml	When enabled, clicking menu items will only copy content to clipboard instead of auto-pasting. This gives you more control over when and where content is pasted.	启用后，单击菜单项只会将内容复制到剪贴板，而不会自动粘贴。这样您可以更好地控制粘贴的时间和位置。
+settings2.yaml	When enabled, clicking or pressing Enter on items in Quick Paste window will only copy them to clipboard without automatically pasting.	启用后，在快速粘贴窗口中单击项目或按 Enter 键只会将其复制到剪贴板，而不会自动粘贴。
+settings2.yaml	When enabled, links, emails and videos look and act like plain text in the Quick Paste window. A click only selects or pastes the item. Hold Ctrl, or Command on a Mac, to open them.	启用后，链接、邮箱和视频在快速粘贴窗口中与普通文本相同。点击只会选择或粘贴该项目。按住 Ctrl（Mac 上为 Command）可打开它们。
+settings2.yaml	When enabled, single click will copy/paste items in Quick Paste window. If global single click is also enabled, both settings work together.	启用后，在快速粘贴窗口中单击即可复制/粘贴项目。如果同时启用了全局单击，两项设置将共同生效。
+settings2.yaml	When enabled, the Quick Paste window will automatically close after copying or pasting an item.	启用后，复制或粘贴项目后快速粘贴窗口将自动关闭。
+specialCopyPaste.yaml	None	无
+templates.yaml	Date and Time in Clips	剪辑中的日期和时间
+templates.yaml	Date format	日期格式
+templates.yaml	Time format	时间格式
+templates.yaml	Write one of these words in a text clip, a template or a menu item, and the current date or time is filled in when you copy it. You can add a format after a colon. Clips with code and history items are not changed.	在文本剪辑、模板或菜单项中写入以下任一词语，复制时会填入当前日期或时间。可在冒号后添加格式。代码剪辑和历史记录不会更改。
+tours.yaml	HISTORY_PANEL_TOUR:::1:::popover:::description	使用搜索功能快速找到剪贴板历史中的特定项目。按项目类型（如文本、图像或链接）筛选结果，轻松定位所需内容。再次复制找到的项目或将其保存到面板。按 <b>Ctrl+F</b>（Mac 上按 <b>Cmd+F</b>）开始搜索，或在用键盘选中项目时直接输入。
+tours.yaml	HISTORY_PANEL_TOUR:::3:::popover:::description	在剪贴板历史和粘贴菜单之间切换，轻松管理和访问您的内容。此栏可以隐藏，将鼠标移到<b>历史记录底部</b>时才显示。您可以在用户偏好设置中更改。
+tours.yaml	NAVBAR_TOUR:::4:::popover:::description	点击此图标以在单独的窗口中打开或关闭剪贴板历史。使用此功能可以独立于主窗口管理您的剪贴板历史。窗口会保持分开，直到您将其合并，每个窗口都会记住自己的大小和位置。
+tours.yaml	SETTINGS_TOUR:::0:::element	#app-settings-find_tour
+tours.yaml	SETTINGS_TOUR:::0:::popover:::description	输入一个词即可查找任何设置，可以用英语或您的语言。<b>点击</b>结果即可前往该设置。
+tours.yaml	SETTINGS_TOUR:::0:::popover:::title	查找设置
+tours.yaml	SETTINGS_TOUR:::1:::element	#app-settings-history_tour
+tours.yaml	SETTINGS_TOUR:::1:::popover:::description	调整剪贴板历史设置以自定义 PasteBar 如何捕获和管理您复制的内容。启用或禁用自动更新、自动星标、链接预览、停用词列表、编程语言自动检测等功能，以获得个性化体验。您还可以限制历史记录保留的项目数量。
+tours.yaml	SETTINGS_TOUR:::1:::popover:::title	剪贴板历史记录设置
+tours.yaml	SETTINGS_TOUR:::2:::element	#app-settings-collections_tour
+tours.yaml	SETTINGS_TOUR:::2:::popover:::description	使用管理收藏来组织和自定义您的收藏。添加新收藏、编辑现有收藏，并在它们之间切换以适应您的工作流程。通过将相关的剪辑、面板和标签分组来高效管理您的内容。
+tours.yaml	SETTINGS_TOUR:::2:::popover:::title	管理收藏集设置
+tours.yaml	SETTINGS_TOUR:::3:::element	#app-settings-preferences_tour
+tours.yaml	SETTINGS_TOUR:::3:::popover:::description	调整字体大小，切换颜色主题，更改界面语言，并配置自动启动选项。交换面板布局，在导航栏上显示收藏名称，并管理剪辑注释弹出窗口。使用紧凑窗口选项节省空间，并在剪辑中填入当前日期和时间。
+tours.yaml	SETTINGS_TOUR:::3:::popover:::title	用户首选项
+tours.yaml	SETTINGS_TOUR:::4:::element	#app-settings-backup-restore_tour
+tours.yaml	SETTINGS_TOUR:::4:::popover:::description	为您的剪辑和历史记录创建备份，并在需要时恢复。您也可以只将设置保存到文件，在另一台电脑上使用。
+tours.yaml	SETTINGS_TOUR:::4:::popover:::title	备份和恢复
+tours.yaml	SETTINGS_TOUR:::5:::element	#app-settings-security_tour
+tours.yaml	SETTINGS_TOUR:::5:::popover:::alignment	start
+tours.yaml	SETTINGS_TOUR:::5:::popover:::description	配置安全设置以保护您的数据。设置锁屏密码和恢复密码。在锁屏时控制剪贴板历史的捕获，并在不活动时启用自动锁定。调整这些设置以增强 PasteBar 应用程序的安全性。
+tours.yaml	SETTINGS_TOUR:::5:::popover:::prefferedSide	right
+tours.yaml	SETTINGS_TOUR:::5:::popover:::title	安全设置
+tours.yaml	SETTINGS_TOUR:::6:::element	#app-settings-back_tour
+tours.yaml	SETTINGS_TOUR:::6:::popover:::alignment	start
+tours.yaml	SETTINGS_TOUR:::6:::popover:::description	点击从设置返回到主应用程序视图。
+tours.yaml	SETTINGS_TOUR:::6:::popover:::prefferedSide	right
+tours.yaml	SETTINGS_TOUR:::6:::popover:::title	返回主屏幕
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::text	不再因为 PasteBar 同时读取剪贴板而失败。
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::title	在其他应用中复制
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::text	有图片时，现在也能将 PasteBar 的数据移动或复制到其他文件夹。
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::title	移动您的数据
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::text	即使面板上有很多剪辑，拖动时也会立即移动。
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::title	流畅的拖动
+tours.yaml	WHATS_NEW_0_8_FIXES:::heading	此版本还修复了
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::text	全局热键适用于所有键盘布局；如果其他应用已占用某个热键，PasteBar 会告诉您。
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::title	可靠的热键
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::text	PasteBar 锁定时，无法再使用 Quick Paste 和历史窗口。
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::title	更安全的锁定屏幕
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::text	打开速度快得多，会保留您立即输入的字母，并在正确的显示器上打开。
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::title	更快的 Quick Paste
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::text	使用 Quick Paste 后，PasteBar 不再崩溃。
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::title	macOS 26 Tahoe
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::text	PasteBar 不再以极小的尺寸打开、出现在错误的位置，或每次都变高一点。
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::title	窗口保持原样
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::element	#history-find_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::description	按 <b>Ctrl+F</b>（Mac 上按 <b>Cmd+F</b>）搜索历史记录。也可以用键盘选中一个项目，然后直接输入。用<b>方向键</b>浏览找到的项目，按 <b>Enter</b> 使用其中一个，之后搜索会被清空。
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::title	用键盘查找
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::element	#tabs-history_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::description	现在此栏可以隐藏，将鼠标移到<b>历史记录底部</b>时才显示。您可以在用户偏好设置中更改，也可以隐藏顶部的搜索。
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::title	为历史记录留出更多空间
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::element	#navbar-toggle-history-split
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::description	在独立窗口中打开历史记录和面板。现在它们会<b>保持分开，直到您将其合并</b>，每个窗口都会记住自己的大小和位置。您也可以从 PasteBar 图标的菜单中打开它们。
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::title	独立窗口
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::element	#app-settings-find_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::meta:::path	/app-settings/history
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::alignment	start
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::description	输入一个词即可查找任何设置，可以用英语或您的语言。<b>点击</b>结果即可前往该设置。
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::prefferedSide	right
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::title	查找设置
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::element	[data-setting="isHistoryLimitEnabled"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::meta:::path	/app-settings/history
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::description	选择历史记录保留多少个项目。超出时会<b>删除最旧的项目</b>。此功能默认关闭，由您决定是否开启。
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::title	限制历史记录数量
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::element	#CompactWindow
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::meta:::path	/app-settings/preferences
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::description	这些选项可以节省空间：隐藏标题栏或时间、用 <b>Escape</b> 关闭窗口，或允许更小的窗口。
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::title	紧凑窗口
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::element	[data-setting="isDatePlaceholdersEnabled"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::meta:::path	/app-settings/preferences
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::description	在剪辑、模板和菜单项中加入<b>当前日期和时间</b>。PasteBar 会在您复制或粘贴时自动填入。
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::title	剪辑中的日期和时间
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::element	[data-setting="Export and Import Settings"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::meta:::path	/app-settings/backup-restore
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::description	将设置保存到文件，在另一台电脑上使用。此文件<b>不包含</b>您的剪辑和历史记录。
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::title	带上您的设置
+updater.yaml	Download Error! Try again	下载错误！请重试

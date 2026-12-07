@@ -1,0 +1,243 @@
+file	key	text
+backuprestore.yaml	A file with your settings and hotkeys for another computer, without clips and history. The passcode and protected collections are not in it.	Файл с вашими настройками и горячими клавишами для другого компьютера, без клипов и истории. Код доступа и защищённые коллекции в него не входят.
+backuprestore.yaml	Anyone who has the file can read your masked words, excluded words and apps, and global templates.	Любой, у кого есть этот файл, может прочитать ваши скрываемые слова, исключённые слова и приложения, а также глобальные шаблоны.
+backuprestore.yaml	Could not determine backup folder location from path {{path}}	Не удалось определить папку резервных копий по пути {{path}}
+backuprestore.yaml	Export Settings	Экспорт настроек
+backuprestore.yaml	Export and Import Settings	Экспорт и импорт настроек
+backuprestore.yaml	Failed to derive a valid backup folder location.	Не удалось получить допустимое расположение папки резервных копий.
+backuprestore.yaml	Failed to export the settings	Не удалось экспортировать настройки
+backuprestore.yaml	Failed to import the settings	Не удалось импортировать настройки
+backuprestore.yaml	Import Settings	Импорт настроек
+backuprestore.yaml	Settings exported	Настройки экспортированы
+backuprestore.yaml	Settings file	Файл настроек
+backuprestore.yaml	This replaces your settings with the ones in the file and restarts PasteBar.	Ваши настройки будут заменены настройками из файла, и PasteBar перезапустится.
+backuprestore.yaml	With these settings, old clipboard history items are deleted automatically.	С этими настройками старые записи истории буфера обмена удаляются автоматически.
+collections.yaml	Title too short	Слишком короткое название
+common.yaml	 This permission ensures PasteBar can access the clipboard and perform copy and paste operations across applications.	 Это разрешение позволяет PasteBar обращаться к буферу обмена и выполнять копирование и вставку в разных приложениях.
+common.yaml	Clear found results	Очистить результаты поиска
+common.yaml	Click the button below, then turn on PasteBar in	Нажмите кнопку ниже, затем включите PasteBar в
+common.yaml	Confirm Passcode Reset	Подтвердите сброс кода доступа
+common.yaml	Delay	Задержка
+common.yaml	Errors:::Cant save image file	Невозможно сохранить файл изображения
+common.yaml	Errors:::Cant save to file	Невозможно сохранить в файл
+common.yaml	Errors:::Failed to save file	Не удалось сохранить файл
+common.yaml	Errors:::Failed to save image file	Не удалось сохранить файл изображения
+common.yaml	Found	Найдено
+common.yaml	Found Masked Words	Найдены скрытые слова
+common.yaml	Join Windows	Объединить окна
+common.yaml	New	Новый
+common.yaml	None	Нет
+common.yaml	Provided link {{clipValue}} might be invalid!	Указанная ссылка {{clipValue}} может быть недействительной!
+common.yaml	Provided path {{clipValue}} might be invalid!	Указанный путь {{clipValue}} может быть недействительным!
+common.yaml	Rule Type	Тип правила
+common.yaml	Run in {{pastingCountDown}}...	Запуск через {{pastingCountDown}}...
+common.yaml	Starred	Избранное
+common.yaml	System Settings -> Privacy & Security -> Device Control and Data Access	Системные настройки -> Конфиденциальность и безопасность -> Управление устройством и доступ к данным
+common.yaml	Type:::Image Base64	Изображение Base64
+common.yaml	Type:::Separator	Разделитель
+common.yaml	Type:::Submenu	Подменю
+contextMenus.yaml	Edit Image	Редактировать изображение
+dashboard.yaml	API Key's Value	Значение ключа API
+dashboard.yaml	Confirm to remove rules	Подтвердите удаление правил
+dashboard.yaml	Disabled field {{name}}	Отключенное поле {{name}}
+dashboard.yaml	Error	Ошибка
+dashboard.yaml	Errors:::Your request has filters error, confirm you want to save as is.	В запросе есть ошибка фильтров. Подтвердите, что хотите сохранить его как есть.
+dashboard.yaml	Errors:::Your template has errors, confirm you want to save as is.	В шаблоне есть ошибки. Подтвердите, что хотите сохранить его как есть.
+dashboard.yaml	Filtered	Отфильтровано
+dashboard.yaml	Filtered Response	Отфильтрованный ответ
+dashboard.yaml	Filters	Фильтры
+dashboard.yaml	First Only	Только первый
+dashboard.yaml	Found {{foundCount}} results	Найдено результатов: {{foundCount}}
+dashboard.yaml	Full	Полностью
+dashboard.yaml	Full Body Response	Полное тело ответа
+dashboard.yaml	Label Offset	Смещение метки
+dashboard.yaml	Last Only	Только последний
+dashboard.yaml	Limit	Лимит
+dashboard.yaml	No body returned for response	Ответ не содержит тела
+dashboard.yaml	RETURN_POSITION_TYPES:::All	Все
+dashboard.yaml	Remove	Удалить
+dashboard.yaml	Remove all double quotes	Удалить все двойные кавычки
+dashboard.yaml	Replace Value	Заменить значение
+dashboard.yaml	Request error	Ошибка запроса
+dashboard.yaml	Request url is valid	URL запроса действителен
+dashboard.yaml	Request url might not be valid	URL запроса может быть недействительным
+dashboard.yaml	Return Count Limit	Ограничение числа результатов
+dashboard.yaml	Return Result As	Вернуть результат как
+dashboard.yaml	Return Type	Тип результата
+dashboard.yaml	ReturnSeparator:::Comma	Запятая
+dashboard.yaml	ReturnSeparator:::New Line	Новая строка
+dashboard.yaml	ReturnSeparator:::Pipe	Вертикальная черта
+dashboard.yaml	ReturnSeparator:::Semicolon	Точка с запятой
+dashboard.yaml	ReturnSeparator:::Space	Пробел
+dashboard.yaml	ReturnSeparator:::Tab	Табуляция
+dashboard.yaml	ReturnType:::Array	Массив
+dashboard.yaml	ReturnType:::Text	Текст
+dashboard.yaml	Scrapping Rules	Правила скрейпинга
+dashboard.yaml	Text Separator	Разделитель текста
+dashboard.yaml	{{count}} fields found in template but missing from fields definition.	Полей в шаблоне без определения: {{count}}.
+help.yaml	Backup and Restore Settings	Резервное копирование и восстановление
+help.yaml	Find a Setting	Поиск настроек
+help.yaml	Learn About TalkBar	Узнать о TalkBar
+help.yaml	Maybe Later	Не сейчас
+help.yaml	What's New in PasteBar	Что нового в PasteBar
+help.yaml	What's New in {{version}}	Что нового в {{version}}
+help.yaml	WhatsNewTourDescription	PasteBar обновлён. Хотите пройти короткий тур по новым функциям?
+help.yaml	WhatsNewTourEnded	Этот тур можно снова запустить в меню «Помощь» > «Туры по приложению».
+menus.yaml	Are you sure you want to remove image from the menu?	Вы действительно хотите удалить изображение из меню?
+menus.yaml	Clip value can't edit	Значение клипа нельзя изменить
+menus.yaml	Menu is a link to Clip. You can't edit the label directly	Это меню связано с клипом. Название нельзя изменить напрямую
+menus.yaml	Menu label cannot be empty.	Название меню не может быть пустым.
+menus.yaml	Menu label is too long. Max length is	Название меню слишком длинное. Максимальная длина:
+navbar.yaml	Hide Title Bar	Скрыть заголовок
+settings.yaml	Password is incorrect	Неверный пароль
+settings.yaml	copy	скопировать
+settings2.yaml	Add Ctrl, Alt or Cmd/Win.	Добавьте Ctrl, Alt или Cmd/Win.
+settings2.yaml	Allow a smaller window	Разрешить окно меньшего размера
+settings2.yaml	Another app or the system already uses this hotkey.	Другое приложение или система уже использует это сочетание.
+settings2.yaml	Ask, and confirm with a second click	Спрашивать и подтверждать вторым щелчком
+settings2.yaml	Ask, and ignore double clicks	Спрашивать и не учитывать двойные щелчки
+settings2.yaml	Auto-close window after action	Автоматически закрывать окно после действия
+settings2.yaml	Board Sizes Reset	Сброс размеров досок
+settings2.yaml	Compact Window	Компактное окно
+settings2.yaml	Copy items only (no auto-paste)	Только копировать элементы (без автовставки)
+settings2.yaml	Could not save this setting.	Не удалось сохранить эту настройку.
+settings2.yaml	Delete history items without asking	Удалять записи истории без вопроса
+settings2.yaml	Delete the oldest items when the clipboard history has more than this number. Pinned and starred items are only kept if that is turned on below, and then they do not count.	Удалять самые старые записи, когда в истории их больше этого числа. Закреплённые и отмеченные звёздочкой записи остаются, только если это включено ниже, и тогда они не учитываются.
+settings2.yaml	Do not open links with a click	Не открывать ссылки щелчком
+settings2.yaml	Down to 300 × 400, when only the clipboard history panel is shown	До 300 × 400, когда показана только история буфера обмена
+settings2.yaml	Find settings	Поиск настроек
+settings2.yaml	Help improve PasteBar by sharing which features you use, along with your app version, operating system and an identifier that stays the same for this device. Clipboard contents and search text are never sent. You can turn this off at any time.	Помогите улучшить PasteBar, отправляя сведения о том, какими функциями вы пользуетесь, а также версию приложения, операционную систему и идентификатор, который не меняется на этом устройстве. Содержимое буфера обмена и текст поиска никогда не отправляются. Это можно отключить в любой момент.
+settings2.yaml	Hide the bar below the clipboard history	Скрыть панель под историей буфера обмена
+settings2.yaml	Hide the search above the clipboard history	Скрыть поиск над историей буфера обмена
+settings2.yaml	Hide the times between history items	Скрыть время между записями истории
+settings2.yaml	Hide the title bar	Скрыть строку заголовка
+settings2.yaml	Hide the window with Escape	Скрывать окно клавишей Escape
+settings2.yaml	Hotkey does not work	Горячая клавиша не работает
+settings2.yaml	Keep multiple clips open	Несколько открытых клипов
+settings2.yaml	Keep saved clips open on any board when you open another one. When this is off, opening a clip closes the one that was open before.	Сохранённые клипы остаются открытыми на любой доске, когда вы открываете другой. Если выключено, при открытии клипа предыдущий закрывается.
+settings2.yaml	Maximum Number of History Items	Максимальное число записей истории
+settings2.yaml	Move the mouse to the bottom of the history to show it. It also comes back while you drag or select items.	Наведите мышь на нижний край истории, чтобы показать её. Она также появляется, когда вы перетаскиваете или выбираете записи.
+settings2.yaml	Move the mouse to the top edge of the window to show it. Drag an empty place, such as between the panels, to move the window.	Чтобы показать её, подведите мышь к верхнему краю окна. Чтобы переместить окно, потяните за пустое место, например между панелями.
+settings2.yaml	Move the mouse to the top of the history to show it. It stays while you search, and is hidden again when the search is empty.	Наведите мышь на верхний край истории, чтобы показать его. Он остаётся, пока вы ищете, и снова скрывается, когда поиск пуст.
+settings2.yaml	No settings found	Настройки не найдены
+settings2.yaml	Number of items	Число записей
+settings2.yaml	Open menus, searches and selections are closed first	Сначала закрываются открытые меню, поиск и выделение
+settings2.yaml	Other apps need this hotkey. Please use another one.	Это сочетание нужно другим приложениям. Выберите другое.
+settings2.yaml	PasteBar already uses this hotkey.	PasteBar уже использует это сочетание.
+settings2.yaml	Press Escape to cancel	Нажмите Escape для отмены
+settings2.yaml	Question before deleting	Вопрос перед удалением
+settings2.yaml	Reset Board Sizes to Default	Вернуть размеры по умолчанию
+settings2.yaml	Saves space in the window	Экономит место в окне
+settings2.yaml	Set system OS hotkeys to show/hide the main app window and quick paste window. Supports up to 3-key combinations.	Установить системные горячие клавиши для показа/скрытия главного окна и окна быстрой вставки. Поддерживает комбинации до 3 клавиш.
+settings2.yaml	Set the pinned board and the boards in all tabs back to their default sizes	Вернуть закреплённой доске и доскам во всех вкладках размеры по умолчанию
+settings2.yaml	Show the number of hidden lines on the right	Показывать число скрытых строк справа
+settings2.yaml	Skip a Second Copy of the Same Text	Пропускать вторую копию того же текста
+settings2.yaml	So that it does not cover the start of the last line	Чтобы не закрывать начало последней строки
+settings2.yaml	Some apps, such as Joplin, copy a text twice: as plain text, and right after that with Markdown signs. When this is on, the second one is not added to the history.	Некоторые приложения, например Joplin, копируют текст дважды: как обычный текст и сразу после этого с разметкой Markdown. Если включено, вторая копия не попадает в историю.
+settings2.yaml	The boards have their default sizes again	У досок снова размеры по умолчанию
+settings2.yaml	The second click on Delete confirms it. A double click can do that by accident. Without a question, only history items are deleted. Clips, boards and menu items always ask.	Второй щелчок по «Удалить» подтверждает удаление. При двойном щелчке это может случиться случайно. Без вопроса удаляются только записи истории. Для клипов, досок и пунктов меню вопрос задаётся всегда.
+settings2.yaml	This deletes the {{number}} oldest items from the clipboard history now. This cannot be undone.	Сейчас будут удалены самые старые записи истории (количество: {{number}}). Отменить это нельзя.
+settings2.yaml	This hotkey cannot be read. Please set it again.	Не удалось прочитать это сочетание. Задайте его снова.
+settings2.yaml	This key cannot be used.	Эту клавишу нельзя использовать.
+settings2.yaml	Try again	Повторить
+settings2.yaml	Turn on “{{name}}” first	Сначала включите «{{name}}»
+settings2.yaml	Usage statistics	Статистика использования
+settings2.yaml	When enabled, links, emails and videos look and act like plain text in the Quick Paste window. A click only selects or pastes the item. Hold Ctrl, or Command on a Mac, to open them.	Если включено, ссылки, адреса почты и видео в окне быстрой вставки ведут себя как обычный текст. Щелчок только выбирает или вставляет запись. Чтобы открыть их, удерживайте Ctrl, а на Mac — Command.
+settings2.yaml	When enabled, the Quick Paste window will automatically close after copying or pasting an item.	Если включено, окно быстрой вставки автоматически закроется после копирования или вставки элемента.
+specialCopyPaste.yaml	None	Нет
+templates.yaml	Date and Time in Clips	Дата и время в клипах
+templates.yaml	Date format	Формат даты
+templates.yaml	Time format	Формат времени
+templates.yaml	Write one of these words in a text clip, a template or a menu item, and the current date or time is filled in when you copy it. You can add a format after a colon. Clips with code and history items are not changed.	Напишите одно из этих слов в текстовом клипе, шаблоне или пункте меню, и при копировании подставится текущая дата или время. После двоеточия можно указать формат. Клипы с кодом и записи истории не меняются.
+tours.yaml	HISTORY_PANEL_TOUR:::1:::popover:::description	Используйте поиск для быстрого нахождения нужных элементов в истории буфера обмена. Фильтруйте результат по типам (текст, изображения или ссылки), чтобы легко найти нужное. Копируйте найденный элемент или сохраните его на доску в виде клипа. Нажмите <b>Ctrl+F</b> (<b>Cmd+F</b> на Mac), чтобы начать поиск, или просто начните печатать, когда элемент выбран с клавиатуры.
+tours.yaml	HISTORY_PANEL_TOUR:::3:::popover:::description	Переключайтесь между видами истории буфера обмена и меню вставки для легкого управления и доступа к вашему контенту. Эта панель может быть скрыта, пока вы не подведёте мышь к <b>нижнему краю истории</b>. Это можно изменить в пользовательских настройках.
+tours.yaml	NAVBAR_TOUR:::3:::popover:::alignment	center
+tours.yaml	NAVBAR_TOUR:::4:::popover:::description	Нажмите на эту иконку, чтобы открыть или закрыть отдельное окно с историей буфера обмена. Используйте эту функцию, чтобы управлять историей буфера обмена независимо от основного окна. Окна остаются отдельными, пока вы их не объедините, и каждое помнит свой размер и положение.
+tours.yaml	SETTINGS_TOUR:::0:::element	#app-settings-find_tour
+tours.yaml	SETTINGS_TOUR:::0:::popover:::description	Введите слово, чтобы найти любую настройку, на английском или на вашем языке. <b>Нажмите</b> на результат, чтобы перейти к настройке.
+tours.yaml	SETTINGS_TOUR:::0:::popover:::title	Поиск настроек
+tours.yaml	SETTINGS_TOUR:::1:::element	#app-settings-history_tour
+tours.yaml	SETTINGS_TOUR:::1:::popover:::description	Настройте параметры истории буфера обмена, чтобы изменить, как PasteBar захватывает и управляет скопированным контентом. Включите или отключите функции, такие как автообновление, автоматическое закрепление, предварительный просмотр ссылок, список стоп-слов и автоопределение языков программирования для вашего удобства. Можно также ограничить число элементов в истории.
+tours.yaml	SETTINGS_TOUR:::1:::popover:::title	Настройки истории буфера обмена
+tours.yaml	SETTINGS_TOUR:::2:::element	#app-settings-collections_tour
+tours.yaml	SETTINGS_TOUR:::2:::popover:::description	Используйте настройки управления коллекциями для организации и настройки ваших коллекций. Добавляйте новые коллекции, редактируйте существующие и переключайтесь между ними как вам удобнее. Управляйте своим контентом, группируя связанные между собой клипы, доски и вкладки.
+tours.yaml	SETTINGS_TOUR:::2:::popover:::title	Настройки управления коллекциями
+tours.yaml	SETTINGS_TOUR:::3:::element	#app-settings-preferences_tour
+tours.yaml	SETTINGS_TOUR:::3:::popover:::description	Настройте размер шрифта, переключите цветовые темы, измените язык интерфейса и настройте параметры автозапуска. Переключайте макеты панелей, показывайте названия коллекций на панели навигации и управляйте всплывающими подсказками клипов. Экономьте место с параметрами компактного окна и подставляйте в клипы текущие дату и время.
+tours.yaml	SETTINGS_TOUR:::3:::popover:::title	Пользовательские настройки
+tours.yaml	SETTINGS_TOUR:::4:::element	#app-settings-backup-restore_tour
+tours.yaml	SETTINGS_TOUR:::4:::popover:::description	Создайте резервную копию клипов и истории и восстановите её при необходимости. Можно также сохранить в файл только настройки и использовать их на другом компьютере.
+tours.yaml	SETTINGS_TOUR:::4:::popover:::title	Резервное копирование и восстановление
+tours.yaml	SETTINGS_TOUR:::5:::element	#app-settings-security_tour
+tours.yaml	SETTINGS_TOUR:::5:::popover:::alignment	start
+tours.yaml	SETTINGS_TOUR:::5:::popover:::description	Настройте параметры безопасности для защиты ваших данных. Установите пароль для экрана блокировки и пароль для восстановления. Управляйте захватом истории буфера обмена с экрана блокировки и настройте автоматическую блокировку при отсутствтии активности. Настройте эти параметры для повышения безопасности вашего приложения PasteBar.
+tours.yaml	SETTINGS_TOUR:::5:::popover:::prefferedSide	right
+tours.yaml	SETTINGS_TOUR:::5:::popover:::title	Настройки безопасности
+tours.yaml	SETTINGS_TOUR:::6:::element	#app-settings-back_tour
+tours.yaml	SETTINGS_TOUR:::6:::popover:::alignment	start
+tours.yaml	SETTINGS_TOUR:::6:::popover:::description	Нажмите, чтобы вернуться из настроек на главный экран приложения.
+tours.yaml	SETTINGS_TOUR:::6:::popover:::prefferedSide	right
+tours.yaml	SETTINGS_TOUR:::6:::popover:::title	Вернуться на главный экран
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::text	Больше не срывается из-за того, что PasteBar в этот момент читает буфер обмена.
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::title	Копирование в других приложениях
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::text	Перемещение и копирование данных PasteBar в другую папку теперь работает и с изображениями.
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::title	Перенос данных
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::text	Клипы начинают двигаться сразу, даже на досках с большим числом клипов.
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::title	Плавное перетаскивание
+tours.yaml	WHATS_NEW_0_8_FIXES:::heading	Также исправлено в этой версии
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::text	Глобальные горячие клавиши работают с любой раскладкой, и PasteBar сообщает, если их уже использует другое приложение.
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::title	Надёжные горячие клавиши
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::text	Quick Paste и окно истории больше нельзя использовать, пока PasteBar заблокирован.
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::title	Надёжная блокировка экрана
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::text	Открывается намного быстрее, сохраняет сразу набранные буквы и появляется на нужном мониторе.
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::title	Быстрый Quick Paste
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::text	PasteBar больше не закрывается с ошибкой после использования Quick Paste.
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::title	macOS 26 Tahoe
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::text	PasteBar больше не открывается очень маленьким, не на своём месте или каждый раз чуть выше.
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::title	Окна остаются такими, как были
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::element	#history-find_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::description	Нажмите <b>Ctrl+F</b> (<b>Cmd+F</b> на Mac), чтобы искать в истории. Или выберите элемент с клавиатуры и просто начните печатать. Переходите по найденному <b>стрелками</b> и нажмите <b>Enter</b>, чтобы использовать элемент. После этого поиск очистится.
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::title	Поиск с клавиатуры
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::element	#tabs-history_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::description	Теперь эта панель может быть скрыта, пока вы не подведёте мышь к <b>нижнему краю истории</b>. Это можно изменить в пользовательских настройках. Там же можно скрыть и поиск сверху.
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::title	Больше места для истории
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::element	#navbar-toggle-history-split
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::description	Откройте историю и доски в отдельных окнах. Теперь они <b>остаются отдельными, пока вы их не объедините</b>, и каждое окно помнит свой размер и положение. Их можно открыть и из меню значка PasteBar.
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::title	Отдельные окна
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::element	#app-settings-find_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::meta:::path	/app-settings/history
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::alignment	start
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::description	Введите слово, чтобы найти любую настройку, на английском или на вашем языке. <b>Нажмите</b> на результат, чтобы перейти к настройке.
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::prefferedSide	right
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::title	Поиск настроек
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::element	[data-setting="isHistoryLimitEnabled"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::meta:::path	/app-settings/history
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::description	Выберите, сколько элементов хранить в истории. Когда их больше, <b>самые старые удаляются</b>. Это выключено, пока вы сами не включите.
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::title	Ограничение истории
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::element	#CompactWindow
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::meta:::path	/app-settings/preferences
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::description	Эти параметры экономят место. Скройте заголовок окна или время, закрывайте окно клавишей <b>Escape</b> или разрешите окно меньшего размера.
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::title	Компактное окно
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::element	[data-setting="isDatePlaceholdersEnabled"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::meta:::path	/app-settings/preferences
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::description	Вставляйте <b>текущие дату и время</b> в клипы, шаблоны и элементы меню. PasteBar подставит их при копировании или вставке.
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::title	Дата и время в клипах
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::element	[data-setting="Export and Import Settings"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::meta:::path	/app-settings/backup-restore
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::description	Сохраните настройки в файл и используйте их на другом компьютере. Клипов и истории в этом файле <b>нет</b>.
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::title	Перенос настроек
+updater.yaml	Download Error! Try again	Ошибка загрузки! Попробуйте ещё раз

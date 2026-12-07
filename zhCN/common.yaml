@@ -101,9 +101,12 @@ Errors:
   Error loading link: 加载链接错误
   Cant save to file: 无法保存到文件
   'Something went wrong! {{err}} Please try again.': 出错了！{{err}} 请重试。
+  'Failed to save file': '保存文件失败'
+  'Cant save file': '无法保存文件'
+  'Failed to save image file': '保存图片文件失败'
+  'Cant save image file': '无法保存图片文件'
 Expand Edit: 展开编辑
 'Expires on {{proExpiresOn}}': 于 {{proExpiresOn}} 过期
-'? Field <b>{{Clipboard}}</b> has been found in the template. This allows you to copy text to the clipboard, and it will be inserted into the template': 在模板中找到字段 <b>{{Clipboard}}</b>。这允许您将文本复制到剪贴板，然后将其插入模板中。
 Field is not found in the template: 在模板中未找到字段
 Find Clip: 查找剪辑
 Find History: 查找历史
@@ -119,6 +122,7 @@ Image size in pixels: 图片大小（像素）
 In View: 查看中
 In View Edit: 查看中编辑
 Inactive: 非活动
+Join Windows: 合并窗口
 Large View: 大视图
 Large View Edit: 大视图编辑
 Later: 稍后
@@ -172,6 +176,7 @@ Pause Playing: 暂停播放
 Pin Selected: 固定所选
 Pinned: 已固定
 Play: 播放
+Click the button below, then turn on PasteBar in: "点击下方按钮，然后在以下位置开启 PasteBar："
 Please add PasteBar to the list of apps in: 请将 PasteBar 添加到以下应用列表中
 Please confirm your action!: 请确认您的操作！
 Press: 按下
@@ -239,6 +244,7 @@ Stay in touch: 保持联系
 Success!: 操作成功！
 Swap Panels Layout: 交换面板布局
 System Settings -> Privacy & Security -> Accessibility: 系统设置 -> 隐私与安全 -> 辅助功能
+System Settings -> Privacy & Security -> Device Control and Data Access: 系统设置 -> 隐私与安全 -> 设备控制和数据访问
 Thank you for reporting the error.: 感谢您报告错误。
 Thank you for using Pro: 感谢您使用专业版
 Thank you!: 谢谢！
@@ -292,6 +298,8 @@ Type:
   Video: 视频
   Web Request (HTTP): Web 请求 (HTTP)
   Web Scraper / Parser: Web 抓取器/解析器
+  'Separator': '分隔线'
+  'Image Base64': 'Base64 图片'
 TypeMenu:
   Clip Type: 剪辑类型
   Code Snippet: 代码片段
@@ -353,3 +361,17 @@ Confirm Add To Protected Collections: 确认添加到受保护的集合
 Confirm Disable PIN Protection: 确认禁用PIN保护
 Confirm Remove From Protected Collections: 确认从受保护的集合中移除
 Confirm Enable PIN Protection: 确认启用PIN保护
+'Error': '错误'
+'Clear found results': '清除搜索结果'
+'System Preferences -> Security & Privacy -> Accessibility': '系统偏好设置 -> 安全性与隐私 -> 辅助功能'
+'Something goes wrong! Please try again.': '出错了！请重试。'
+'Found Masked Words': '发现已遮盖的词语'
+'New': '新建'
+'Starred': '已加星标'
+'Run in {{pastingCountDown}}...': '{{pastingCountDown}} 秒后运行...'
+'Provided link {{clipValue}} might be invalid!': '提供的链接 {{clipValue}} 可能无效！'
+'Provided path {{clipValue}} might be invalid!': '提供的路径 {{clipValue}} 可能无效！'
+'Rule Type': '规则类型'
+'Found': '已找到'
+'Delay': '延迟'
+'None': '无'

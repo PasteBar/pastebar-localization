@@ -1,0 +1,225 @@
+file	key	text
+backuprestore.yaml	A file with your settings and hotkeys for another computer, without clips and history. The passcode and protected collections are not in it.	Un file con le tue impostazioni e scorciatoie per un altro computer, senza clip e cronologia. Il codice di accesso e le raccolte protette non sono inclusi.
+backuprestore.yaml	Anyone who has the file can read your masked words, excluded words and apps, and global templates.	Chi ha il file può leggere le parole mascherate, le parole e le app escluse e i modelli globali.
+backuprestore.yaml	Could not determine backup folder location from path {{path}}	Impossibile determinare la posizione della cartella di backup dal percorso {{path}}
+backuprestore.yaml	Export Settings	Esporta impostazioni
+backuprestore.yaml	Export and Import Settings	Esporta e importa le impostazioni
+backuprestore.yaml	Failed to derive a valid backup folder location.	Impossibile ottenere una posizione valida per la cartella di backup.
+backuprestore.yaml	Failed to export the settings	Impossibile esportare le impostazioni
+backuprestore.yaml	Failed to import the settings	Impossibile importare le impostazioni
+backuprestore.yaml	Import Settings	Importa impostazioni
+backuprestore.yaml	Settings exported	Impostazioni esportate
+backuprestore.yaml	Settings file	File delle impostazioni
+backuprestore.yaml	This replaces your settings with the ones in the file and restarts PasteBar.	Questo sostituisce le tue impostazioni con quelle del file e riavvia PasteBar.
+backuprestore.yaml	With these settings, old clipboard history items are deleted automatically.	Con queste impostazioni, i vecchi elementi della cronologia degli appunti vengono eliminati automaticamente.
+collections.yaml	Title too short	Titolo troppo corto
+common.yaml	Clear found results	Cancella risultati trovati
+common.yaml	Click the button below, then turn on PasteBar in	Fai clic sul pulsante qui sotto, poi attiva PasteBar in
+common.yaml	Confirm Passcode Reset	Conferma reimpostazione codice
+common.yaml	Delay	Ritardo
+common.yaml	Error	Errore
+common.yaml	Errors:::Cant save image file	Impossibile salvare il file immagine
+common.yaml	Errors:::Cant save to file	Impossibile salvare nel file
+common.yaml	Errors:::Failed to save file	Salvataggio del file non riuscito
+common.yaml	Errors:::Failed to save image file	Salvataggio del file immagine non riuscito
+common.yaml	Found	Trovato
+common.yaml	Found Masked Words	Parole mascherate trovate
+common.yaml	Join Windows	Unisci finestre
+common.yaml	New	Nuovo
+common.yaml	None	Nessuno
+common.yaml	Provided link {{clipValue}} might be invalid!	Il link fornito {{clipValue}} potrebbe non essere valido!
+common.yaml	Provided path {{clipValue}} might be invalid!	Il percorso fornito {{clipValue}} potrebbe non essere valido!
+common.yaml	Run in {{pastingCountDown}}...	Esecuzione tra {{pastingCountDown}}...
+common.yaml	Starred	Preferito
+common.yaml	System Settings -> Privacy & Security -> Device Control and Data Access	Impostazioni di Sistema -> Privacy e sicurezza -> Controllo del dispositivo e accesso ai dati
+common.yaml	Type:::Image Base64	Immagine Base64
+common.yaml	Type:::Separator	Separatore
+common.yaml	Type:::Submenu	Sottomenu
+contextMenus.yaml	Edit Image	Modifica immagine
+dashboard.yaml	API Key's Value	Valore della chiave API
+dashboard.yaml	Disabled field {{name}}	Campo disabilitato {{name}}
+dashboard.yaml	Error	Errore
+dashboard.yaml	Errors:::Your request has filters error, confirm you want to save as is.	La richiesta contiene errori nei filtri, conferma di volerla salvare così com'è.
+dashboard.yaml	Errors:::Your template has errors, confirm you want to save as is.	Il modello contiene errori, conferma di volerlo salvare così com'è.
+dashboard.yaml	Filtered	Filtrato
+dashboard.yaml	Filtered Response	Risposta filtrata
+dashboard.yaml	Filters	Filtri
+dashboard.yaml	Found {{foundCount}} results	Trovati {{foundCount}} risultati
+dashboard.yaml	Full	Completo
+dashboard.yaml	Full Body Response	Corpo completo della risposta
+dashboard.yaml	Label Offset	Scostamento etichetta
+dashboard.yaml	Last Only	Solo l'ultimo
+dashboard.yaml	No body returned for response	La risposta non ha contenuto
+dashboard.yaml	RETURN_POSITION_TYPES:::All	Tutti
+dashboard.yaml	Remove all double quotes	Rimuovi tutte le virgolette doppie
+dashboard.yaml	Replace Value	Sostituisci valore
+dashboard.yaml	Request error	Errore della richiesta
+dashboard.yaml	Request url is valid	L'URL della richiesta è valido
+dashboard.yaml	Request url might not be valid	L'URL della richiesta potrebbe non essere valido
+dashboard.yaml	{{count}} fields found in template but missing from fields definition.	{{count}} campi trovati nel modello ma non definiti.
+help.yaml	Backup and Restore Settings	Backup e ripristino
+help.yaml	Find a Setting	Trovare un'impostazione
+help.yaml	Learn About TalkBar	Scopri TalkBar
+help.yaml	Maybe Later	Forse più tardi
+help.yaml	What's New in PasteBar	Novità di PasteBar
+help.yaml	What's New in {{version}}	Novità di {{version}}
+help.yaml	WhatsNewTourDescription	PasteBar è stato aggiornato. Vuoi fare un breve tour delle nuove funzioni?
+help.yaml	WhatsNewTourEnded	Puoi avviare di nuovo questo tour dal menu Aiuto > Tour Guidati dell'App.
+menus.yaml	Are you sure you want to remove image from the menu?	Vuoi davvero rimuovere l'immagine dal menu?
+menus.yaml	Clip value can't edit	Il valore del clip non può essere modificato
+menus.yaml	Menu is a link to Clip. You can't edit the label directly	Il menu è un collegamento a un clip. Non puoi modificare direttamente l'etichetta
+menus.yaml	Menu label cannot be empty.	L'etichetta del menu non può essere vuota.
+menus.yaml	Menu label is too long. Max length is	L'etichetta del menu è troppo lunga. La lunghezza massima è
+navbar.yaml	Hide Title Bar	Nascondi barra del titolo
+settings.yaml	Password is incorrect	La password non è corretta
+settings.yaml	copy	copiare
+settings2.yaml	Add Ctrl, Alt or Cmd/Win.	Aggiungi Ctrl, Alt o Cmd/Win.
+settings2.yaml	Allow a smaller window	Consenti una finestra più piccola
+settings2.yaml	Another app or the system already uses this hotkey.	Un’altra app o il sistema usa già questa combinazione.
+settings2.yaml	Ask, and confirm with a second click	Chiedi e conferma con un secondo clic
+settings2.yaml	Ask, and ignore double clicks	Chiedi e ignora i doppi clic
+settings2.yaml	Board Sizes Reset	Ripristino delle dimensioni delle bacheche
+settings2.yaml	Compact Window	Finestra compatta
+settings2.yaml	Could not save this setting.	Impossibile salvare questa impostazione.
+settings2.yaml	Delete history items without asking	Elimina gli elementi della cronologia senza chiedere
+settings2.yaml	Delete the oldest items when the clipboard history has more than this number. Pinned and starred items are only kept if that is turned on below, and then they do not count.	Elimina gli elementi più vecchi quando la cronologia supera questo numero. Gli elementi fissati e preferiti restano solo se l'opzione qui sotto è attiva, e in quel caso non vengono contati.
+settings2.yaml	Do not open links with a click	Non aprire i link con un clic
+settings2.yaml	Down to 300 × 400, when only the clipboard history panel is shown	Fino a 300 × 400, quando è visibile solo la cronologia degli appunti
+settings2.yaml	Find settings	Cerca impostazioni
+settings2.yaml	Help improve PasteBar by sharing which features you use, along with your app version, operating system and an identifier that stays the same for this device. Clipboard contents and search text are never sent. You can turn this off at any time.	Aiuta a migliorare PasteBar condividendo le funzioni che usi, insieme alla versione dell'app, al sistema operativo e a un identificatore che resta lo stesso per questo dispositivo. Il contenuto degli appunti e il testo cercato non vengono mai inviati. Puoi disattivare questa opzione in qualsiasi momento.
+settings2.yaml	Hide the bar below the clipboard history	Nascondi la barra sotto la cronologia degli appunti
+settings2.yaml	Hide the search above the clipboard history	Nascondi la ricerca sopra la cronologia degli appunti
+settings2.yaml	Hide the times between history items	Nascondi gli orari tra gli elementi della cronologia
+settings2.yaml	Hide the title bar	Nascondi la barra del titolo
+settings2.yaml	Hide the window with Escape	Nascondi la finestra con Esc
+settings2.yaml	Hotkey does not work	Il tasto di scelta rapida non funziona
+settings2.yaml	Keep multiple clips open	Mantieni aperte più clip
+settings2.yaml	Keep saved clips open on any board when you open another one. When this is off, opening a clip closes the one that was open before.	Le clip salvate restano aperte su qualsiasi bacheca quando ne apri un'altra. Se l'opzione è disattivata, aprire una clip chiude quella aperta in precedenza.
+settings2.yaml	Left-click toggles app visibility	Il clic sinistro mostra o nasconde l'app
+settings2.yaml	Left-clicking the tray icon shows or hides the main application window	Fare clic con il tasto sinistro sull'icona della barra di sistema mostra o nasconde la finestra principale dell'applicazione
+settings2.yaml	Maximum Number of History Items	Numero massimo di elementi della cronologia
+settings2.yaml	Move the mouse to the bottom of the history to show it. It also comes back while you drag or select items.	Sposta il mouse in fondo alla cronologia per mostrarla. Ritorna anche mentre trascini o selezioni elementi.
+settings2.yaml	Move the mouse to the top edge of the window to show it. Drag an empty place, such as between the panels, to move the window.	Sposta il mouse sul bordo superiore della finestra per mostrarla. Trascina uno spazio vuoto, ad esempio tra i pannelli, per spostare la finestra.
+settings2.yaml	Move the mouse to the top of the history to show it. It stays while you search, and is hidden again when the search is empty.	Sposta il mouse in cima alla cronologia per mostrarla. Resta mentre cerchi e si nasconde di nuovo quando la ricerca è vuota.
+settings2.yaml	No settings found	Nessuna impostazione trovata
+settings2.yaml	Number of items	Numero di elementi
+settings2.yaml	Open menus, searches and selections are closed first	Prima vengono chiusi menu, ricerche e selezioni aperti
+settings2.yaml	Other apps need this hotkey. Please use another one.	Altre app hanno bisogno di questa combinazione. Usane un’altra.
+settings2.yaml	PasteBar already uses this hotkey.	PasteBar usa già questa combinazione.
+settings2.yaml	Press Escape to cancel	Premi Esc per annullare
+settings2.yaml	Prevents the context menu from appearing when left-clicking the tray icon	Impedisce la visualizzazione del menu contestuale quando si fa clic con il tasto sinistro sull'icona della barra di sistema
+settings2.yaml	Question before deleting	Domanda prima di eliminare
+settings2.yaml	Reset Board Sizes to Default	Ripristina le dimensioni predefinite
+settings2.yaml	Saves space in the window	Risparmia spazio nella finestra
+settings2.yaml	Set system OS hotkeys to show/hide the main app window and quick paste window. Supports up to 3-key combinations.	Imposta i tasti di scelta rapida del sistema per mostrare/nascondere la finestra principale e la finestra incolla rapido. Supporta combinazioni fino a 3 tasti.
+settings2.yaml	Set the pinned board and the boards in all tabs back to their default sizes	Riporta la bacheca appuntata e le bacheche di tutte le schede alle dimensioni predefinite
+settings2.yaml	Show the number of hidden lines on the right	Mostra a destra il numero di righe nascoste
+settings2.yaml	Skip a Second Copy of the Same Text	Ignora una seconda copia dello stesso testo
+settings2.yaml	So that it does not cover the start of the last line	Così non copre l'inizio dell'ultima riga
+settings2.yaml	Some apps, such as Joplin, copy a text twice: as plain text, and right after that with Markdown signs. When this is on, the second one is not added to the history.	Alcune app, come Joplin, copiano un testo due volte: come testo semplice e subito dopo con i segni Markdown. Se l'opzione è attiva, il secondo non viene aggiunto alla cronologia.
+settings2.yaml	The boards have their default sizes again	Le bacheche hanno di nuovo le dimensioni predefinite
+settings2.yaml	The second click on Delete confirms it. A double click can do that by accident. Without a question, only history items are deleted. Clips, boards and menu items always ask.	Il secondo clic su Elimina conferma l'eliminazione. Con un doppio clic può succedere per sbaglio. Senza domanda vengono eliminati solo gli elementi della cronologia. Per clip, bacheche e voci di menu viene sempre chiesto.
+settings2.yaml	This deletes the {{number}} oldest items from the clipboard history now. This cannot be undone.	Ora verranno eliminati gli elementi più vecchi della cronologia (numero: {{number}}). L'operazione non può essere annullata.
+settings2.yaml	This hotkey cannot be read. Please set it again.	Questa combinazione non è leggibile. Impostala di nuovo.
+settings2.yaml	This key cannot be used.	Questo tasto non può essere usato.
+settings2.yaml	Tray Icon Behavior on Windows	Comportamento dell'icona nella barra di sistema su Windows
+settings2.yaml	Try again	Riprova
+settings2.yaml	Turn on “{{name}}” first	Attiva prima «{{name}}»
+settings2.yaml	Usage statistics	Statistiche di utilizzo
+settings2.yaml	When enabled, links, emails and videos look and act like plain text in the Quick Paste window. A click only selects or pastes the item. Hold Ctrl, or Command on a Mac, to open them.	Se attivo, link, email e video si comportano come testo semplice nella finestra Incolla rapido. Un clic seleziona o incolla soltanto l'elemento. Tieni premuto Ctrl, o Comando su un Mac, per aprirli.
+specialCopyPaste.yaml	None	Nessuno
+templates.yaml	Date and Time in Clips	Data e ora nelle clip
+templates.yaml	Date format	Formato della data
+templates.yaml	Time format	Formato dell'ora
+templates.yaml	Write one of these words in a text clip, a template or a menu item, and the current date or time is filled in when you copy it. You can add a format after a colon. Clips with code and history items are not changed.	Scrivi una di queste parole in una clip di testo, un modello o una voce di menu: quando la copi viene inserita la data o l'ora attuale. Puoi aggiungere un formato dopo i due punti. Le clip con codice e gli elementi della cronologia non vengono modificati.
+tours.yaml	HISTORY_PANEL_TOUR:::1:::popover:::description	Usa la ricerca per trovare rapidamente elementi specifici nella tua cronologia degli appunti. Filtra i risultati per tipo (testo, immagini o link) per localizzare facilmente ciò di cui hai bisogno. Copia di nuovo un elemento trovato o salvalo nella bacheca. Premi <b>Ctrl+F</b> (<b>Cmd+F</b> su Mac) per cercare, oppure inizia a scrivere quando un elemento è selezionato con la tastiera.
+tours.yaml	HISTORY_PANEL_TOUR:::3:::popover:::description	Passa tra le viste Cronologia Appunti e Menu Incolla per una facile gestione e accesso ai tuoi contenuti. Questa barra può restare nascosta finché non sposti il mouse <b>in fondo alla cronologia</b>. Puoi cambiarlo nelle preferenze utente.
+tours.yaml	NAVBAR_TOUR:::4:::popover:::description	Clicca su questa icona per aprire o chiudere la cronologia degli appunti in una finestra separata. Usa questa funzione per gestire la tua cronologia degli appunti indipendentemente dalla finestra principale. Le finestre restano separate finché non le unisci, e ognuna ricorda dimensione e posizione.
+tours.yaml	SETTINGS_TOUR:::0:::element	#app-settings-find_tour
+tours.yaml	SETTINGS_TOUR:::0:::popover:::description	Scrivi una parola per trovare un'impostazione, in inglese o nella tua lingua. <b>Fai clic</b> su un risultato per andare all'impostazione.
+tours.yaml	SETTINGS_TOUR:::0:::popover:::title	Trovare un'impostazione
+tours.yaml	SETTINGS_TOUR:::1:::element	#app-settings-history_tour
+tours.yaml	SETTINGS_TOUR:::1:::popover:::description	Regola le impostazioni della cronologia degli appunti per personalizzare il modo in cui PasteBar cattura e gestisce il contenuto copiato. Abilita o disabilita funzioni come l'aggiornamento automatico, l'aggiunta automatica ai preferiti, l'anteprima dei link, l'elenco delle parole da ignorare e il rilevamento automatico del linguaggio di programmazione per un'esperienza personalizzata. Puoi anche limitare quanti elementi conserva la cronologia.
+tours.yaml	SETTINGS_TOUR:::1:::popover:::title	Impostazioni Cronologia Appunti
+tours.yaml	SETTINGS_TOUR:::2:::element	#app-settings-collections_tour
+tours.yaml	SETTINGS_TOUR:::2:::popover:::description	Usa la Gestione Collezioni per organizzare e personalizzare le tue collezioni. Aggiungi nuove collezioni, modifica quelle esistenti e passa tra di esse per adattarle al tuo flusso di lavoro. Gestisci efficacemente il tuo contenuto raggruppando clip, bacheche e schede correlate.
+tours.yaml	SETTINGS_TOUR:::2:::popover:::title	Impostazioni Gestione Collezioni
+tours.yaml	SETTINGS_TOUR:::3:::element	#app-settings-preferences_tour
+tours.yaml	SETTINGS_TOUR:::3:::popover:::description	Regola la dimensione del carattere, cambia i temi colore, modifica la lingua dell'interfaccia e configura le opzioni di avvio automatico. Scambia i layout dei pannelli, mostra i nomi delle collezioni sulla barra di navigazione e gestisci i popup delle note dei clip. Risparmia spazio con le opzioni della finestra compatta e inserisci la data e l'ora attuali nelle clip.
+tours.yaml	SETTINGS_TOUR:::3:::popover:::title	Preferenze Utente
+tours.yaml	SETTINGS_TOUR:::4:::element	#app-settings-backup-restore_tour
+tours.yaml	SETTINGS_TOUR:::4:::popover:::description	Crea un backup delle clip e della cronologia, e ripristinalo quando ti serve. Puoi anche salvare solo le impostazioni in un file e usarle su un altro computer.
+tours.yaml	SETTINGS_TOUR:::4:::popover:::title	Backup e ripristino
+tours.yaml	SETTINGS_TOUR:::5:::element	#app-settings-security_tour
+tours.yaml	SETTINGS_TOUR:::5:::popover:::alignment	start
+tours.yaml	SETTINGS_TOUR:::5:::popover:::description	Configura le tue impostazioni di sicurezza per proteggere i tuoi dati. Imposta un codice di accesso per la schermata di blocco e una password di recupero. Controlla la cattura della cronologia degli appunti dalla schermata di blocco e abilita il blocco automatico in caso di inattività. Regola queste impostazioni per migliorare la sicurezza della tua applicazione PasteBar.
+tours.yaml	SETTINGS_TOUR:::5:::popover:::prefferedSide	right
+tours.yaml	SETTINGS_TOUR:::5:::popover:::title	Impostazioni di Sicurezza
+tours.yaml	SETTINGS_TOUR:::6:::element	#app-settings-back_tour
+tours.yaml	SETTINGS_TOUR:::6:::popover:::alignment	start
+tours.yaml	SETTINGS_TOUR:::6:::popover:::description	Clicca per tornare dalle impostazioni alla vista principale dell'applicazione.
+tours.yaml	SETTINGS_TOUR:::6:::popover:::prefferedSide	right
+tours.yaml	SETTINGS_TOUR:::6:::popover:::title	Torna alla Schermata Principale
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::text	La copia non fallisce più perché PasteBar legge gli appunti nello stesso momento.
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::title	Copiare in altre app
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::text	Spostare o copiare i dati di PasteBar in un'altra cartella ora funziona anche con le immagini.
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::title	Spostare i dati
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::text	Le clip si muovono subito, anche nelle bacheche con molte clip.
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::title	Trascinamento fluido
+tours.yaml	WHATS_NEW_0_8_FIXES:::heading	Corretto anche in questa versione
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::text	I tasti di scelta rapida globali funzionano con tutti i layout di tastiera, e PasteBar ti avvisa quando un'altra app ne usa già uno.
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::title	Tasti di scelta rapida affidabili
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::text	Quick Paste e la finestra della cronologia non si possono più usare mentre PasteBar è bloccato.
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::title	Schermata di blocco più sicura
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::text	Si apre molto più in fretta, conserva le lettere scritte subito e si apre sul monitor giusto.
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::title	Quick Paste più veloce
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::text	PasteBar non si arresta più in modo anomalo dopo l'uso di Quick Paste.
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::title	macOS 26 Tahoe
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::text	PasteBar non si apre più molto piccolo, nel posto sbagliato o un po' più alto ogni volta.
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::title	Le finestre restano come le hai lasciate
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::element	#history-find_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::description	Premi <b>Ctrl+F</b> (<b>Cmd+F</b> su Mac) per cercare nella cronologia. Oppure seleziona un elemento con la tastiera e inizia a scrivere. Scorri i risultati con i <b>tasti freccia</b> e premi <b>Invio</b> per usarne uno. Poi la ricerca viene svuotata.
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::title	Cercare con la tastiera
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::element	#tabs-history_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::description	Questa barra ora può restare nascosta finché non sposti il mouse <b>in fondo alla cronologia</b>. Puoi cambiarlo nelle preferenze utente, e nascondere anche la ricerca in alto.
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::title	Più spazio per la cronologia
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::element	#navbar-toggle-history-split
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::description	Apri la cronologia e le bacheche in finestre separate. Ora <b>restano separate finché non le unisci</b>, e ogni finestra ricorda dimensione e posizione. Puoi aprirle anche dal menu dell'icona di PasteBar.
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::title	Finestre separate
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::element	#app-settings-find_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::meta:::path	/app-settings/history
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::alignment	start
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::description	Scrivi una parola per trovare un'impostazione, in inglese o nella tua lingua. <b>Fai clic</b> su un risultato per andare all'impostazione.
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::prefferedSide	right
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::title	Trovare un'impostazione
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::element	[data-setting="isHistoryLimitEnabled"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::meta:::path	/app-settings/history
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::description	Scegli quanti elementi conserva la cronologia. Quando sono di più, i <b>più vecchi vengono eliminati</b>. È disattivato finché non lo attivi.
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::title	Limitare la cronologia
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::element	#CompactWindow
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::meta:::path	/app-settings/preferences
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::description	Queste opzioni fanno risparmiare spazio. Nascondi la barra del titolo o gli orari, chiudi la finestra con <b>Esc</b> o consenti una finestra più piccola.
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::title	Finestra compatta
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::element	[data-setting="isDatePlaceholdersEnabled"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::meta:::path	/app-settings/preferences
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::description	Inserisci la <b>data e l'ora attuali</b> in clip, modelli ed elementi del menu. PasteBar le compila quando copi o incolli.
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::title	Data e ora nelle clip
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::element	[data-setting="Export and Import Settings"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::meta:::path	/app-settings/backup-restore
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::description	Salva le impostazioni in un file e usale su un altro computer. Le clip e la cronologia <b>non</b> sono in questo file.
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::title	Porta con te le impostazioni
+updater.yaml	Download Error! Try again	Errore di download! Riprova
