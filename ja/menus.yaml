@@ -21,10 +21,15 @@ New Disabled Menu: 新しい無効メニュー
 New Menu: 新しいメニュー
 New Submenu: 新しいサブメニュー
 No Menu Items: メニュー項目なし
-No {{hasActive}} menu items in: {{hasActive}}のメニュー項目がありません
+No {{hasActive}} menu items in: '{{hasActive}}メニュー項目なし：'
 Select item to add a menu after: 追加する位置の項目を選択
 Separator: セパレーター
 Submenu: サブメニュー
 Toggle inactive menu items: 非アクティブメニュー項目の切り替え
-active: アクティブ
+active: アクティブな
 menu items in: メニュー項目
+Are you sure you want to remove image from the menu?: メニューから画像を削除してもよろしいですか？
+Clip value can't edit: クリップの値は編集できません
+Menu is a link to Clip. You can't edit the label directly: このメニューはクリップへのリンクです。ラベルを直接編集することはできません
+Menu label cannot be empty.: メニューラベルを空にすることはできません。
+Menu label is too long. Max length is: 'メニューラベルが長すぎます。最大文字数:'

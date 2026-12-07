@@ -24,6 +24,7 @@ Open PasteBar: PasteBarを開く
 Options: オプション
 Player: プレイヤー
 Show Always on Top: 常に最前面に表示
+Hide Title Bar: タイトルバーを隠す
 Show Both Panels: 両方のパネルを表示
 Show Clips Panel Only: クリップパネルのみ表示
 Show Collections Name: コレクション名を表示
@@ -40,5 +41,5 @@ Window:
   Close Window: ウィンドウを閉じる
   Maximize Window: ウィンドウを最大化
   Minimize Window: ウィンドウを最小化
-  Pin Window: ウィンドウをピン留め
-  UnPin Window: ウィンドウのピンを外す
+  Pin Window: 最前面に固定
+  UnPin Window: 最前面固定を解除

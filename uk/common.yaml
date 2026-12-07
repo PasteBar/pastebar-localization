@@ -106,6 +106,10 @@ Errors:
   Error loading link: Помилка завантаження посилання
   Cant save file: Неможливо зберегти файл
   Something went wrong! {{err}} Please try again.: Щось пішло не так! {{err}} Будь ласка, спробуйте ще раз.
+  'Failed to save file': 'Не вдалося зберегти файл'
+  'Failed to save image file': 'Не вдалося зберегти файл зображення'
+  'Cant save image file': 'Неможливо зберегти файл зображення'
+  'Cant save to file': 'Неможливо зберегти у файл'
 Expand Edit: Розгорнути редагування
 ? Field <b>{{Clipboard}}</b> has been found in the template. This allows you to copy text to the clipboard, and it will be inserted into the template
 : Поле <b>{{Clipboard}}</b> знайдено в шаблоні. Це дозволяє копіювати текст до буфера обміну, і він буде вставлений у шаблон
@@ -125,6 +129,7 @@ Image size: Розмір зображення
 Image size in pixels: Розмір зображення в пікселях
 In View: у перегляді
 Inactive: Неактивно
+Join Windows: "Об'єднати вікна"
 Large View: Збільшений вигляд
 Later: Не зараз
 Light: Світлий
@@ -182,6 +187,7 @@ Pinned_one: Закріплений
 Pinned_two: Закріплених
 Pinned_zero: Закріплених
 Play: Грати
+Click the button below, then turn on PasteBar in: "Натисніть кнопку нижче, потім увімкніть PasteBar у"
 Please add PasteBar to the list of apps in: Будь ласка, додайте PasteBar до списку додатків в
 Please confirm your action!: Будь ласка, підтвердіть свою дію!
 Press: Натиснути
@@ -252,6 +258,7 @@ Success!: Готово!
 Swap Panels Layout: Поміняти панелі місцями
 System Preferences -> Security & Privacy -> Accessibility: Системні налаштування -> Безпека та конфіденційність -> Спеціальні можливості
 System Settings -> Privacy & Security -> Accessibility: Системні налаштування -> Конфіденційність та безпека -> Спеціальні можливості
+System Settings -> Privacy & Security -> Device Control and Data Access: Системні налаштування -> Приватність і безпека -> Керування пристроями й доступ до даних
 Tab: Tab
 Thank you for reporting the error.: Дякуємо, що повідомили нам про помилку.
 Thank you for using Pro: Дякуємо, що обрали Pro
@@ -307,6 +314,9 @@ Type:
   Video: Відео
   Web Request (HTTP): Веб-запит (HTTP)
   Web Scraper / Parser: Веб-скрапер / парсер
+  'Separator': 'Роздільник'
+  'Image Base64': 'Зображення Base64'
+  'Submenu': 'Підменю'
 TypeMenu:
   Clip Type: Тип кліпу
   Code Snippet: Фрагмент коду
@@ -364,3 +374,15 @@ seconds: секунди
 show less: показати менше
 www.site: www.pastebar.app
 Введіть PIN для доступу до захищеної колекції: Введіть PIN для доступу до захищеної колекції
+'Confirm Passcode Reset': 'Підтвердіть скидання коду доступу'
+'Error': 'Помилка'
+'Clear found results': 'Очистити результати пошуку'
+'Found Masked Words': 'Знайдено приховані слова'
+'New': 'Новий'
+'Starred': 'Обране'
+'Run in {{pastingCountDown}}...': 'Запуск через {{pastingCountDown}}...'
+'Provided link {{clipValue}} might be invalid!': 'Вказане посилання {{clipValue}} може бути недійсним!'
+'Provided path {{clipValue}} might be invalid!': 'Вказаний шлях {{clipValue}} може бути недійсним!'
+'Found': 'Знайдено'
+'Delay': 'Затримка'
+'None': 'Немає'

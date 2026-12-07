@@ -1,0 +1,273 @@
+file	key	text
+backuprestore.yaml	A file with your settings and hotkeys for another computer, without clips and history. The passcode and protected collections are not in it.	Um arquivo com suas configurações e teclas de atalho para outro computador, sem clipes e histórico. A senha numérica e as coleções protegidas não estão nele.
+backuprestore.yaml	Anyone who has the file can read your masked words, excluded words and apps, and global templates.	Qualquer pessoa que tiver o arquivo poderá ler suas palavras mascaradas, palavras e aplicativos excluídos e modelos globais.
+backuprestore.yaml	Could not determine backup folder location from path {{path}}	Não foi possível determinar o local da pasta de backup a partir do caminho {{path}}
+backuprestore.yaml	Export Settings	Exportar Configurações
+backuprestore.yaml	Export and Import Settings	Exportar e Importar Configurações
+backuprestore.yaml	Failed to derive a valid backup folder location.	Não foi possível obter um local válido para a pasta de backup.
+backuprestore.yaml	Failed to export the settings	Falha ao exportar as configurações
+backuprestore.yaml	Failed to import the settings	Falha ao importar as configurações
+backuprestore.yaml	Import Settings	Importar Configurações
+backuprestore.yaml	Settings exported	Configurações exportadas
+backuprestore.yaml	Settings file	Arquivo de configurações
+backuprestore.yaml	This replaces your settings with the ones in the file and restarts PasteBar.	Isso substituirá suas configurações pelas do arquivo e reiniciará o PasteBar.
+backuprestore.yaml	With these settings, old clipboard history items are deleted automatically.	Com essas configurações, os itens antigos do histórico da área de transferência são excluídos automaticamente.
+calendar.yaml	last	Há no máximo 1
+calendar.yaml	last2	última
+calendar.yaml	last3	Há no máximo
+collections.yaml	Add default menu, tab and board	Adicionar menu, aba e painel padrão
+collections.yaml	Title too short	Título muito curto
+common.yaml	Clear found results	Limpar resultados encontrados
+common.yaml	Click the button below, then turn on PasteBar in	Clique no botão abaixo e ative o PasteBar em
+common.yaml	Clipboard History	Histórico
+common.yaml	Delay	Atraso
+common.yaml	Deselect pinned	Desmarcar fixados
+common.yaml	Done Adding	Concluir adição
+common.yaml	Done Edit	Concluir edição
+common.yaml	Done Reorder	Concluir reordenação
+common.yaml	Errors:::Cant save file	Não foi possível salvar o arquivo
+common.yaml	Errors:::Cant save image file	Não foi possível salvar o arquivo de imagem
+common.yaml	Errors:::Failed to save file	Falha ao salvar o arquivo
+common.yaml	Errors:::Failed to save image file	Falha ao salvar o arquivo de imagem
+common.yaml	Found	Encontrado
+common.yaml	Found Masked Words	Palavras Mascaradas Encontradas
+common.yaml	Join Windows	Juntar Janelas
+common.yaml	Maximum length	Máximo
+common.yaml	Minimum length	Mínimo
+common.yaml	New	Novo
+common.yaml	None	Nenhum
+common.yaml	Pin Selected	Fixar selecionados
+common.yaml	Provided link {{clipValue}} might be invalid!	O link informado {{clipValue}} pode ser inválido!
+common.yaml	Provided path {{clipValue}} might be invalid!	O caminho informado {{clipValue}} pode ser inválido!
+common.yaml	Remove Selected Star	Remover estrela dos selecionados
+common.yaml	Repeat off	Repetição desativada
+common.yaml	Rule Type	Tipo de Regra
+common.yaml	Run in {{pastingCountDown}}...	Executar em {{pastingCountDown}}...
+common.yaml	Select Language	Selecionar Linguagem
+common.yaml	Select pinned	Selecionar fixados
+common.yaml	Something goes wrong! Please try again.	Algo deu errado! Por favor, tente novamente.
+common.yaml	Star Selected	Marcar seleção com estrela
+common.yaml	Starred	Com Estrela
+common.yaml	System Preferences -> Security & Privacy -> Accessibility	Preferências do Sistema -> Segurança e Privacidade -> Acessibilidade
+common.yaml	System Settings -> Privacy & Security -> Device Control and Data Access	Ajustes do Sistema -> Privacidade e Segurança -> Controle de Dispositivos e Acesso a Dados
+common.yaml	Type:::Auto Fill	Autopreenchimento
+common.yaml	Type:::AutoFill	Autopreenchimento
+common.yaml	Type:::Image Base64	Imagem Base64
+common.yaml	Type:::Scraper	Extrator
+common.yaml	Type:::Separator	Separador
+common.yaml	Type:::Web Scraper / Parser	Extrator e analisador web
+common.yaml	TypeMenu:::Form Auto Fill	Autopreencher formulário
+common.yaml	TypeMenu:::Select Language	Selecionar Linguagem
+common.yaml	TypeMenu:::Web Scraper / Parser	Extrator e analisador web
+common.yaml	UnPin Selected	Desafixar selecionados
+common.yaml	found	na busca
+contextMenus.yaml	AddTo:::Add to Exclude and Delete	Ignorar este aplicativo e excluir o item
+contextMenus.yaml	Detected Language	Linguagem Detectada
+contextMenus.yaml	Edit Image	Editar Imagem
+contextMenus.yaml	Star	Marcar com estrela
+dashboard.yaml	API Key's Value	Valor da Chave de API
+dashboard.yaml	Add Key Press	Adicionar tecla
+dashboard.yaml	All (No Limit)	Todos (Sem Limite)
+dashboard.yaml	Auto update is Off	Atualização automática desativada
+dashboard.yaml	Basic Password	Senha
+dashboard.yaml	Basic Username	Nome de usuário
+dashboard.yaml	Confirm to remove rules	Confirme para remover as regras
+dashboard.yaml	Disabled field {{name}}	Campo desativado {{name}}
+dashboard.yaml	Done Create Clip	Concluir criação
+dashboard.yaml	Done Edit	Concluir edição
+dashboard.yaml	Done Edit Tabs	Concluir edição das abas
+dashboard.yaml	Done Organize	Concluir organização
+dashboard.yaml	Error	Erro
+dashboard.yaml	Errors:::Your request has filters error, confirm you want to save as is.	Sua requisição tem erros nos filtros. Confirme que deseja salvá-la assim mesmo.
+dashboard.yaml	Errors:::Your template has errors, confirm you want to save as is.	Seu modelo tem erros. Confirme que deseja salvá-lo assim mesmo.
+dashboard.yaml	Filtered	Filtrada
+dashboard.yaml	Filtered Response	Resposta Filtrada
+dashboard.yaml	Filters	Filtros
+dashboard.yaml	First Only	Apenas o Primeiro
+dashboard.yaml	Found {{foundCount}} results	{{foundCount}} resultados encontrados
+dashboard.yaml	Full	Completa
+dashboard.yaml	Full Body Response	Resposta com Corpo Completo
+dashboard.yaml	History capture is off	Captura desativada
+dashboard.yaml	Key Press	Enviar tecla
+dashboard.yaml	Key Press After Paste	Enviar tecla após colar
+dashboard.yaml	Label Offset	Deslocamento do Rótulo
+dashboard.yaml	Last Only	Apenas o Último
+dashboard.yaml	Limit	Limite
+dashboard.yaml	No Clipboard History	Histórico vazio
+dashboard.yaml	No body returned for response	Nenhum corpo retornado na resposta
+dashboard.yaml	RETURN_POSITION_TYPES:::All	Todos
+dashboard.yaml	RULES_TYPES:::RegEx Group Match	Capturar grupo via regex
+dashboard.yaml	RegEx Match Group	Capturar grupo via regex
+dashboard.yaml	Remove	Remover
+dashboard.yaml	Remove all double quotes	Remover todas as aspas duplas
+dashboard.yaml	Replace Value	Substituir Valor
+dashboard.yaml	Request error	Erro na requisição
+dashboard.yaml	Request url is valid	A URL da requisição é válida
+dashboard.yaml	Request url might not be valid	A URL da requisição pode não ser válida
+dashboard.yaml	Return Count Limit	Limite de Resultados
+dashboard.yaml	Return Result As	Retornar Resultado Como
+dashboard.yaml	Return Type	Tipo de Retorno
+dashboard.yaml	ReturnSeparator:::Comma	Vírgula
+dashboard.yaml	ReturnSeparator:::New Line	Nova Linha
+dashboard.yaml	ReturnSeparator:::Pipe	Barra Vertical
+dashboard.yaml	ReturnSeparator:::Semicolon	Ponto e Vírgula
+dashboard.yaml	ReturnSeparator:::Space	Espaço
+dashboard.yaml	ReturnSeparator:::Tab	Tabulação
+dashboard.yaml	ReturnType:::Array	Lista
+dashboard.yaml	ReturnType:::Text	Texto
+dashboard.yaml	SEPARATOR_TYPES:::Pipe (	Barra vertical (|)
+dashboard.yaml	Scrapping Rules	Regras de Scraping
+dashboard.yaml	Text Separator	Separador de Texto
+dashboard.yaml	Type:::Scraper	Extrator
+dashboard.yaml	Use double curly brackets for {{field name}}. Use {{clipboard}} to add current clipboard value.	Use chaves duplas para {{field name}}. Use {{clipboard}} para inserir o conteúdo atual da área de transferência.
+dashboard.yaml	{{count}} fields found in template but missing from fields definition.	{{count}} campos encontrados no modelo mas ausentes na definição de campos.
+dashboard.yaml	{{count}} fields found in template but missing from fields definition._one	{{count}} campo encontrado no modelo, mas ausente na definição de campos.
+dashboard.yaml	{{count}} fields not found in the template._one	{{count}} campo não encontrado no modelo.
+help.yaml	Backup and Restore Settings	Configurações de Backup e Restauração
+help.yaml	Board Panel	Painel de clipes
+help.yaml	Board Panel Header	Cabeçalho do painel de clipes
+help.yaml	Clipboard History Item	Item do histórico
+help.yaml	Clipboard History Panel	Painel do histórico
+help.yaml	Find a Setting	Encontrar uma Configuração
+help.yaml	Learn About TalkBar	Conheça o TalkBar
+help.yaml	Maybe Later	Talvez Depois
+help.yaml	What's New in PasteBar	Novidades do PasteBar
+help.yaml	What's New in {{version}}	Novidades da versão {{version}}
+help.yaml	WhatsNewTourDescription	O PasteBar foi atualizado. Gostaria de fazer um tour rápido pelos novos recursos?
+help.yaml	WhatsNewTourEnded	Você pode iniciar este tour novamente pelo menu Ajuda > Tours Guiados do Aplicativo.
+history.yaml	Do you want to remove all recent clipboard history older than {{olderThen}} {{durationType}}	Deseja excluir os itens do histórico atualizados há menos de {{olderThen}} {{durationType}}?
+history.yaml	Filters:::App Filters	Aplicativos
+history.yaml	Filters:::Language Filters	Linguagens
+history.yaml	{{isAll}} Clipboard History	Histórico: {{isAll}}
+menus.yaml	Are you sure you want to remove image from the menu?	Tem certeza de que deseja remover a imagem do menu?
+menus.yaml	Clip value can't edit	O valor do clipe não pode ser editado
+menus.yaml	Menu is a link to Clip. You can't edit the label directly	O menu é um link para um clipe. Você não pode editar o rótulo diretamente
+menus.yaml	Menu label cannot be empty.	O rótulo do menu não pode ficar vazio.
+menus.yaml	Menu label is too long. Max length is	O rótulo do menu é muito longo. O comprimento máximo é
+navbar.yaml	Hide Title Bar	Ocultar Barra de Título
+settings.yaml	An error occurred during directory processing.	Ocorreu um erro ao processar o diretório.
+settings.yaml	An error occurred during directory selection or setup.	Ocorreu um erro ao selecionar ou configurar o diretório.
+settings.yaml	Auto-Preview Link on Hover	Prévia do link ao passar o mouse
+settings.yaml	Auto-Star on Double Copy	Marcar com estrela ao copiar duas vezes
+settings.yaml	Clipboard History Settings	Configurações do histórico
+settings.yaml	Drag and drop to prioritize languages for detection. The higher a language is in the list, the higher its detection priority.	Arraste as linguagens de programação para definir a ordem de detecção. As primeiras da lista têm prioridade.
+settings.yaml	Enable Clip Title Hover Show with Delay	Mostrar notas do clipe ao passar o mouse
+settings.yaml	Failed to apply custom database location.	Falha ao aplicar o local personalizado do banco de dados.
+settings.yaml	Failed to create directory. Please check permissions and try again.	Falha ao criar o diretório. Verifique as permissões e tente novamente.
+settings.yaml	Found existing "pastebar-data" folder. The application will use this folder to store data.	Uma pasta "pastebar-data" existente foi encontrada. O aplicativo usará esta pasta para armazenar os dados.
+settings.yaml	Invalid directory selected.	O diretório selecionado é inválido.
+settings.yaml	Password is incorrect	A senha está incorreta
+settings.yaml	Please select a directory first.	Selecione um diretório primeiro.
+settings.yaml	Please select a new directory different from the current one.	Selecione um novo diretório diferente do atual.
+settings.yaml	Prioritize Language Detection	Prioridade das Linguagens de Programação
+settings.yaml	Stop Words List	Palavras que impedem a captura
+settings.yaml	To ensure the best detection accuracy, please select up to 7 languages. Limiting choices improves precision.	Selecione até 7 linguagens de programação. Limitar as opções melhora a precisão da detecção.
+settings.yaml	Words or sentences listed below will not be captured in clipboard history if found in the copied text. Case insensitive.	Se o texto copiado contiver uma das palavras ou frases abaixo, ele será ignorado por inteiro e não aparecerá no histórico. A busca não diferencia maiúsculas de minúsculas.
+settings.yaml	copy	copiar
+settings2.yaml	Add Ctrl, Alt or Cmd/Win.	Adicione Ctrl, Alt ou Cmd/Win.
+settings2.yaml	Allow a smaller window	Permitir uma janela menor
+settings2.yaml	Another app or the system already uses this hotkey.	Outro aplicativo ou o sistema já usa esta tecla de atalho.
+settings2.yaml	App restart required	Reinício necessário
+settings2.yaml	Ask, and confirm with a second click	Perguntar e confirmar com um segundo clique
+settings2.yaml	Ask, and ignore double clicks	Perguntar e ignorar cliques duplos
+settings2.yaml	Board Sizes Reset	Redefinir Tamanhos dos Painéis
+settings2.yaml	Boards, saved clips and menu items panel visible	Exibe os painéis, os clipes salvos e os itens de menu
+settings2.yaml	Click Set/Change button to start recording	Clique em Definir ou Mudar para começar a gravar o atalho
+settings2.yaml	Compact Window	Janela Compacta
+settings2.yaml	Could not save this setting.	Não foi possível salvar esta configuração.
+settings2.yaml	Delete history items without asking	Excluir itens do histórico sem perguntar
+settings2.yaml	Delete the oldest items when the clipboard history has more than this number. Pinned and starred items are only kept if that is turned on below, and then they do not count.	Exclui os itens mais antigos quando o histórico da área de transferência tiver mais do que este número. Itens fixados e com estrela só são mantidos se isso estiver ativado abaixo e, nesse caso, não são contados.
+settings2.yaml	Do not open links with a click	Não abrir links com um clique
+settings2.yaml	Down to 300 × 400, when only the clipboard history panel is shown	Até 300 × 400, quando apenas o painel do histórico da área de transferência é exibido
+settings2.yaml	Find settings	Encontrar configurações
+settings2.yaml	Help improve PasteBar by sharing which features you use, along with your app version, operating system and an identifier that stays the same for this device. Clipboard contents and search text are never sent. You can turn this off at any time.	Ajude a melhorar o PasteBar compartilhando quais recursos você usa, junto com a versão do aplicativo, o sistema operacional e um identificador que permanece o mesmo neste dispositivo. O conteúdo da área de transferência e os textos de pesquisa nunca são enviados. Você pode desativar isso a qualquer momento.
+settings2.yaml	Hide the bar below the clipboard history	Ocultar a barra abaixo do histórico da área de transferência
+settings2.yaml	Hide the search above the clipboard history	Ocultar a pesquisa acima do histórico da área de transferência
+settings2.yaml	Hide the times between history items	Ocultar os horários entre os itens do histórico
+settings2.yaml	Hide the title bar	Ocultar a barra de título
+settings2.yaml	Hide the window with Escape	Ocultar a janela com Escape
+settings2.yaml	Hotkey does not work	A tecla de atalho não funciona
+settings2.yaml	Keep multiple clips open	Manter vários clipes abertos
+settings2.yaml	Keep saved clips open on any board when you open another one. When this is off, opening a clip closes the one that was open before.	Mantém os clipes salvos abertos em qualquer painel quando você abre outro. Quando desativado, abrir um clipe fecha o que estava aberto antes.
+settings2.yaml	Maximum Number of History Items	Número Máximo de Itens no Histórico
+settings2.yaml	Move the mouse to the bottom of the history to show it. It also comes back while you drag or select items.	Mova o mouse até a parte de baixo do histórico para mostrá-la. Ela também volta enquanto você arrasta ou seleciona itens.
+settings2.yaml	Move the mouse to the top edge of the window to show it. Drag an empty place, such as between the panels, to move the window.	Mova o mouse até a borda superior da janela para mostrá-la. Arraste um espaço vazio, como entre os painéis, para mover a janela.
+settings2.yaml	Move the mouse to the top of the history to show it. It stays while you search, and is hidden again when the search is empty.	Mova o mouse até o topo do histórico para mostrá-la. Ela permanece enquanto você pesquisa e é ocultada novamente quando a pesquisa estiver vazia.
+settings2.yaml	No settings found	Nenhuma configuração encontrada
+settings2.yaml	Number of items	Número de itens
+settings2.yaml	Open menus, searches and selections are closed first	Menus abertos, pesquisas e seleções são fechados primeiro
+settings2.yaml	Other apps need this hotkey. Please use another one.	Outros aplicativos precisam desta tecla de atalho. Use outra.
+settings2.yaml	PasteBar already uses this hotkey.	O PasteBar já usa esta tecla de atalho.
+settings2.yaml	Press Escape to cancel	Pressione Escape para cancelar
+settings2.yaml	Preview Max Lines	Máximo de linhas
+settings2.yaml	Question before deleting	Pergunta antes de excluir
+settings2.yaml	Reset Board Sizes to Default	Redefinir Tamanhos dos Painéis para o Padrão
+settings2.yaml	Saves space in the window	Economiza espaço na janela
+settings2.yaml	Set the pinned board and the boards in all tabs back to their default sizes	Volta o painel de fixados e os painéis de todas as abas aos seus tamanhos padrão
+settings2.yaml	Show Boards and Clips Panel Only	Mostrar apenas painéis de clipes
+settings2.yaml	Show the number of hidden lines on the right	Mostrar o número de linhas ocultas à direita
+settings2.yaml	Skip a Second Copy of the Same Text	Ignorar uma Segunda Cópia do Mesmo Texto
+settings2.yaml	So that it does not cover the start of the last line	Para que não cubra o início da última linha
+settings2.yaml	Some apps, such as Joplin, copy a text twice: as plain text, and right after that with Markdown signs. When this is on, the second one is not added to the history.	Alguns aplicativos, como o Joplin, copiam um texto duas vezes: como texto simples e, logo em seguida, com os sinais de Markdown. Quando ativado, a segunda cópia não é adicionada ao histórico.
+settings2.yaml	The boards have their default sizes again	Os painéis voltaram aos seus tamanhos padrão
+settings2.yaml	The second click on Delete confirms it. A double click can do that by accident. Without a question, only history items are deleted. Clips, boards and menu items always ask.	O segundo clique em Excluir confirma a exclusão. Um clique duplo pode fazer isso por acidente. Sem a pergunta, apenas itens do histórico são excluídos. Clipes, painéis e itens de menu sempre perguntam.
+settings2.yaml	This deletes the {{number}} oldest items from the clipboard history now. This cannot be undone.	Isso excluirá agora os {{number}} itens mais antigos do histórico da área de transferência. Esta ação não pode ser desfeita.
+settings2.yaml	This hotkey cannot be read. Please set it again.	Não foi possível ler esta tecla de atalho. Defina-a novamente.
+settings2.yaml	This key cannot be used.	Esta tecla não pode ser usada.
+settings2.yaml	Try again	Tentar novamente
+settings2.yaml	Turn on “{{name}}” first	Ative “{{name}}” primeiro
+settings2.yaml	Usage statistics	Estatísticas de uso
+settings2.yaml	When enabled, links, emails and videos look and act like plain text in the Quick Paste window. A click only selects or pastes the item. Hold Ctrl, or Command on a Mac, to open them.	Quando ativado, links, e-mails e vídeos aparecem e funcionam como texto simples na janela de Colagem Rápida. Um clique apenas seleciona ou cola o item. Segure Ctrl, ou Command no Mac, para abri-los.
+specialCopyPaste.yaml	JSON Stringify	Serializar em JSON
+specialCopyPaste.yaml	None	Nenhum
+templates.yaml	Date and Time in Clips	Data e Hora nos Clipes
+templates.yaml	Date format	Formato de data
+templates.yaml	Time format	Formato de hora
+templates.yaml	Write one of these words in a text clip, a template or a menu item, and the current date or time is filled in when you copy it. You can add a format after a colon. Clips with code and history items are not changed.	Escreva uma destas palavras em um clipe de texto, um modelo ou um item de menu, e a data ou hora atual será preenchida quando você copiá-lo. Você pode adicionar um formato após dois-pontos. Clipes com código e itens do histórico não são alterados.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::4:::popover:::description	Neste painel, você pode organizar seus clipes salvos para acessá-los rapidamente. <b>Arraste e solte</b> itens do histórico da área de transferência. Use os painéis para organizar seu conteúdo por categoria.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::4:::popover:::title	Painel de clipes
+tours.yaml	DASHBOARD_CLIPS_TOUR:::5:::popover:::description	<b>Clique duas vezes</b> no cabeçalho para expandir o painel de clipes ou <b>clique com o botão direito</b> para ver opções de personalização e gerenciamento do painel.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::5:::popover:::title	Cabeçalho do painel de clipes
+tours.yaml	HISTORY_PANEL_TOUR:::0:::popover:::title	Painel do histórico
+tours.yaml	HISTORY_PANEL_TOUR:::2:::popover:::description	Cada item no seu histórico representa conteúdo que você copiou anteriormente. <b>Clique duas vezes</b> em um item ou clique no ícone para copiá-lo de volta para a área de transferência. <b>Pressione e arraste</b> para criar um clipe salvo no painel de clipes. <b>Clique com o botão direito</b> em um item para ver mais opções no menu de contexto.
+tours.yaml	HISTORY_PANEL_TOUR:::2:::popover:::title	Item do histórico
+tours.yaml	SETTINGS_TOUR:::0:::popover:::description	Digite uma palavra para encontrar qualquer configuração, em inglês ou no seu idioma. <b>Clique</b> em um resultado para ir até a configuração.
+tours.yaml	SETTINGS_TOUR:::0:::popover:::title	Encontrar uma Configuração
+tours.yaml	SETTINGS_TOUR:::1:::popover:::title	Configurações do histórico
+tours.yaml	SETTINGS_TOUR:::4:::popover:::description	Crie um backup dos seus clipes e do histórico e restaure-o quando precisar. Você também pode salvar apenas suas configurações em um arquivo e usá-las em outro computador.
+tours.yaml	SETTINGS_TOUR:::4:::popover:::title	Configurações de Backup e Restauração
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::text	Não falha mais porque o PasteBar está lendo a área de transferência ao mesmo tempo.
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::title	Copiar em outros aplicativos
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::text	Mover ou copiar os dados do PasteBar para outra pasta agora funciona quando você tem imagens.
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::title	Mover seus dados
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::text	Os clipes começam a se mover imediatamente, mesmo em painéis com muitos clipes.
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::title	Arrastar sem travamentos
+tours.yaml	WHATS_NEW_0_8_FIXES:::heading	Também Corrigido Nesta Versão
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::text	As teclas de atalho globais funcionam com todos os layouts de teclado, e o PasteBar avisa quando outro aplicativo já usa uma delas.
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::title	Teclas de atalho confiáveis
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::text	A Colagem Rápida e a janela do histórico não podem mais ser usadas enquanto o PasteBar está bloqueado.
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::title	Tela de bloqueio mais segura
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::text	Abre muito mais rápido, mantém as letras que você digita imediatamente e abre no monitor certo.
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::title	Colagem Rápida Mais Rápida
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::text	O PasteBar não trava mais depois que você usa a Colagem Rápida.
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::title	macOS 26 Tahoe
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::text	O PasteBar não abre mais muito pequeno, no lugar errado ou um pouco mais alto a cada vez.
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::title	As janelas ficam como você as deixou
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::description	Pressione <b>Ctrl+F</b> (<b>Cmd+F</b> no Mac) para pesquisar no seu histórico. Ou selecione um item com o teclado e simplesmente comece a digitar. Percorra os itens encontrados com as <b>teclas de seta</b> e pressione <b>Enter</b> para usar um deles. A pesquisa é então limpa.
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::title	Encontrar com o Teclado
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::description	Esta barra agora pode ficar oculta até você mover o mouse para a <b>parte de baixo do histórico</b>. Você pode mudar isso nas Preferências do Usuário e também ocultar a pesquisa no topo.
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::title	Mais Espaço para o Seu Histórico
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::description	Abra seu histórico e seus painéis em janelas separadas. Agora elas <b>permanecem separadas até você juntá-las</b>, e cada janela lembra seu tamanho e sua posição. Você também pode abri-las pelo menu do ícone do PasteBar.
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::title	Janelas Separadas
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::description	Digite uma palavra para encontrar qualquer configuração, em inglês ou no seu idioma. <b>Clique</b> em um resultado para ir até a configuração.
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::title	Encontrar uma Configuração
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::description	Escolha quantos itens o seu histórico mantém. Quando houver mais, os <b>itens mais antigos são excluídos</b>. Isso fica desativado até você ativar.
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::title	Limite o Seu Histórico
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::description	Estas opções economizam espaço. Oculte a barra de título ou os horários, feche a janela com <b>Escape</b> ou permita uma janela menor.
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::title	Janela Compacta
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::description	Coloque a <b>data e a hora atuais</b> em clipes, modelos e itens de menu. O PasteBar as preenche quando você copia ou cola.
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::title	Data e Hora nos Clipes
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::description	Salve suas configurações em um arquivo e use-as em outro computador. Seus clipes e seu histórico <b>não</b> estão neste arquivo.
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::title	Leve Suas Configurações com Você
+updater.yaml	Check for Update	Buscar atualizações
+updater.yaml	Download Error! Try again	Erro no download! Tente novamente

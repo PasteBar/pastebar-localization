@@ -1,0 +1,249 @@
+file	key	text
+backuprestore.yaml	A file with your settings and hotkeys for another computer, without clips and history. The passcode and protected collections are not in it.	別のコンピューターで使うための、設定とホットキーを含むファイルです。クリップと履歴は含まれません。パスコードと保護されたコレクションも含まれません。
+backuprestore.yaml	Anyone who has the file can read your masked words, excluded words and apps, and global templates.	このファイルを持っている人は誰でも、マスク対象の単語、除外した単語とアプリ、グローバルテンプレートを読むことができます。
+backuprestore.yaml	Could not determine backup folder location from path {{path}}	パス {{path}} からバックアップフォルダーの場所を特定できませんでした
+backuprestore.yaml	Export Settings	設定をエクスポート
+backuprestore.yaml	Export and Import Settings	設定のエクスポートとインポート
+backuprestore.yaml	Failed to derive a valid backup folder location.	有効なバックアップフォルダーの場所を取得できませんでした。
+backuprestore.yaml	Failed to export the settings	設定のエクスポートに失敗しました
+backuprestore.yaml	Failed to import the settings	設定のインポートに失敗しました
+backuprestore.yaml	Import Settings	設定をインポート
+backuprestore.yaml	Settings exported	設定をエクスポートしました
+backuprestore.yaml	Settings file	設定ファイル
+backuprestore.yaml	This replaces your settings with the ones in the file and restarts PasteBar.	現在の設定をファイル内の設定に置き換え、PasteBarを再起動します。
+backuprestore.yaml	With these settings, old clipboard history items are deleted automatically.	この設定では、古いクリップボード履歴の項目が自動的に削除されます。
+calendar.yaml	Month	ヶ月
+calendar.yaml	last	過去1
+calendar.yaml	last2	過去1
+calendar.yaml	last3	過去
+calendar.yaml	older then	経過期間 >
+collections.yaml	Title too short	タイトルが短すぎます
+common.yaml	Clear found results	検索結果をクリア
+common.yaml	Click the button below, then turn on PasteBar in	下のボタンをクリックし、次の場所でPasteBarをオンにしてください:
+common.yaml	Clip Boards	クリップのボード
+common.yaml	Copied	コピー済み
+common.yaml	Copy of 	コピー： 
+common.yaml	Delay	遅延
+common.yaml	Deselect pinned	ピン留め項目の選択を解除
+common.yaml	Errors:::Cant save file	ファイルを保存できません
+common.yaml	Errors:::Cant save image file	画像ファイルを保存できません
+common.yaml	Errors:::Failed to save file	ファイルの保存に失敗しました
+common.yaml	Errors:::Failed to save image file	画像ファイルの保存に失敗しました
+common.yaml	Found	検索結果
+common.yaml	Found Masked Words	マスク対象の単語が見つかりました
+common.yaml	Join Windows	ウィンドウを結合
+common.yaml	New	新規
+common.yaml	None	なし
+common.yaml	Pasted	ペースト済み
+common.yaml	Permission Check Failed: PasteBar has not been successfully added to Accessibility settings. Please grant the required permissions and click Done again.	権限の確認に失敗しました: PasteBarはアクセシビリティ設定に追加されていません。必要な権限を許可してから、もう一度「完了」をクリックしてください。
+common.yaml	Press	キー入力：
+common.yaml	Provided link {{clipValue}} might be invalid!	指定されたリンク {{clipValue}} は無効な可能性があります！
+common.yaml	Provided path {{clipValue}} might be invalid!	指定されたパス {{clipValue}} は無効な可能性があります！
+common.yaml	Remove Selected Star	選択項目のスターを外す
+common.yaml	Repeat 1	1曲リピート
+common.yaml	Rule Type	ルールの種類
+common.yaml	Run in {{pastingCountDown}}...	{{pastingCountDown}}秒後に実行...
+common.yaml	Select is empty	選択肢がありません
+common.yaml	Something goes wrong! Please try again.	問題が発生しました。もう一度お試しください。
+common.yaml	Star Selected	選択項目にスターを付ける
+common.yaml	Starred	スター付き
+common.yaml	Stay in touch	公式SNS・連絡先
+common.yaml	System Preferences -> Security & Privacy -> Accessibility	システム環境設定 -> セキュリティとプライバシー -> アクセシビリティ
+common.yaml	System Settings -> Privacy & Security -> Device Control and Data Access	システム設定 -> プライバシーとセキュリティ -> デバイスの制御とデータへのアクセス
+common.yaml	Type:::Image Base64	画像 Base64
+common.yaml	Type:::Separator	セパレーター
+common.yaml	UnPin All	全ピン解除
+common.yaml	found	件
+contextMenus.yaml	AddTo:::Add to Exclude and Delete	このアプリを除外し、項目を削除
+contextMenus.yaml	AddTo:::Add to Filter by Source	このアプリで絞り込む
+contextMenus.yaml	Edit Image	画像を編集
+contextMenus.yaml	End	末尾へ
+contextMenus.yaml	Start	先頭へ
+contextMenus.yaml	UnPin Clip	ピン留め解除
+contextMenus.yaml	not a code	テキストに変更
+dashboard.yaml	API Key's Value	APIキーの値
+dashboard.yaml	Add Open URL	開くURLを追加
+dashboard.yaml	All (No Limit)	すべて（上限なし）
+dashboard.yaml	Clear All Fields	全項目をクリア
+dashboard.yaml	Confirm to remove rules	ルールを削除するには確認してください
+dashboard.yaml	Disabled field {{name}}	無効なフィールド {{name}}
+dashboard.yaml	Error	エラー
+dashboard.yaml	Errors:::Your request has filters error, confirm you want to save as is.	リクエストのフィルターにエラーがあります。このまま保存してよいか確認してください。
+dashboard.yaml	Errors:::Your template has errors, confirm you want to save as is.	テンプレートにエラーがあります。このまま保存してよいか確認してください。
+dashboard.yaml	Filtered	フィルター済み
+dashboard.yaml	Filtered Response	フィルター済みレスポンス
+dashboard.yaml	Filters	フィルター
+dashboard.yaml	First Only	最初のみ
+dashboard.yaml	Found {{foundCount}} results	検索結果 {{foundCount}}件
+dashboard.yaml	Full	全体
+dashboard.yaml	Full Body Response	レスポンス本文全体
+dashboard.yaml	Key Press After	ペースト後のキー入力
+dashboard.yaml	Label Offset	ラベルのオフセット
+dashboard.yaml	Label on Left	ラベルを左に配置
+dashboard.yaml	Last Only	最後のみ
+dashboard.yaml	Limit	上限
+dashboard.yaml	No body returned for response	レスポンスに本文がありません
+dashboard.yaml	Press	キー入力：
+dashboard.yaml	RETURN_POSITION_TYPES:::All	すべて
+dashboard.yaml	Remove	削除
+dashboard.yaml	Remove all double quotes	すべてのダブルクォートを削除
+dashboard.yaml	Replace Value	置換後の文字列
+dashboard.yaml	Request error	リクエストエラー
+dashboard.yaml	Request url is valid	リクエストURLは有効です
+dashboard.yaml	Request url might not be valid	リクエストURLが無効な可能性があります
+dashboard.yaml	Return Count Limit	返す件数の上限
+dashboard.yaml	Return Result As	結果の返し方
+dashboard.yaml	Return Type	戻り値の種類
+dashboard.yaml	ReturnSeparator:::Comma	カンマ
+dashboard.yaml	ReturnSeparator:::New Line	改行
+dashboard.yaml	ReturnSeparator:::Pipe	パイプ
+dashboard.yaml	ReturnSeparator:::Semicolon	セミコロン
+dashboard.yaml	ReturnSeparator:::Space	スペース
+dashboard.yaml	ReturnSeparator:::Tab	タブ
+dashboard.yaml	ReturnType:::Array	配列
+dashboard.yaml	ReturnType:::Text	テキスト
+dashboard.yaml	Scrapping Rules	スクレイピングルール
+dashboard.yaml	Text Separator	テキストの区切り文字
+dashboard.yaml	{{count}} fields found in template but missing from fields definition.	テンプレート内に{{count}}個のフィールドがありますが、フィールド定義にありません。
+dashboard.yaml	{{count}} fields found in template but missing from fields definition._other	テンプレート内の{{count}}個のフィールドが未定義です。
+help.yaml	Backup and Restore Settings	バックアップと復元の設定
+help.yaml	Find a Setting	設定を検索
+help.yaml	Great job! You have completed this tour. Ready to see more? Click <i>Skip</i> if you want to explore on your own. All tours always available from the <strong>Help > App Guided Tours</strong> menu in the navbar.	このツアーを完了しました。次のツアーに進みますか？ご自身で操作を試す場合は<i>スキップ</i>をクリックしてください。すべてのツアーはナビゲーションバーの<strong>ヘルプ > アプリガイドツアー</strong>メニューからいつでも利用できます。
+help.yaml	Learn About TalkBar	TalkBarについて
+help.yaml	Maybe Later	後で
+help.yaml	What's New in PasteBar	PasteBarの新機能
+help.yaml	What's New in {{version}}	{{version}}の新機能
+help.yaml	WhatsNewTourDescription	PasteBarが更新されました。新機能の短いツアーをご覧になりますか？
+help.yaml	WhatsNewTourEnded	このツアーは「ヘルプ > アプリガイドツアー」メニューからいつでも再開できます。
+history.yaml	Do you want to remove all recent clipboard history older than {{olderThen}} {{durationType}}	過去{{olderThen}}{{durationType}}のクリップボード履歴を削除しますか？
+history.yaml	{{isAll}} Clipboard History	クリップボード履歴を{{isAll}}
+menus.yaml	Are you sure you want to remove image from the menu?	メニューから画像を削除してもよろしいですか？
+menus.yaml	Clip value can't edit	クリップの値は編集できません
+menus.yaml	Menu is a link to Clip. You can't edit the label directly	このメニューはクリップへのリンクです。ラベルを直接編集することはできません
+menus.yaml	Menu label cannot be empty.	メニューラベルを空にすることはできません。
+menus.yaml	Menu label is too long. Max length is	メニューラベルが長すぎます。最大文字数:
+menus.yaml	No {{hasActive}} menu items in	{{hasActive}}メニュー項目なし：
+menus.yaml	active	アクティブな
+navbar.yaml	Hide Title Bar	タイトルバーを隠す
+navbar.yaml	Window:::Pin Window	最前面に固定
+navbar.yaml	Window:::UnPin Window	最前面固定を解除
+settings.yaml	<strong>{{screenLockPassCodeLength}}</strong> digits passcode is set.	<strong>{{screenLockPassCodeLength}}</strong>桁のパスコードが設定されています。
+settings.yaml	An error occurred during directory processing.	フォルダーの処理中にエラーが発生しました。
+settings.yaml	An error occurred during directory selection or setup.	フォルダーの選択または設定中にエラーが発生しました。
+settings.yaml	Auto-delete clipboard history after	履歴の自動削除までの期間
+settings.yaml	Enable Clip Title Hover Show with Delay	ホバー時にクリップのノートを表示
+settings.yaml	Failed to apply custom database location.	カスタムデータベースの場所を適用できませんでした。
+settings.yaml	Failed to create directory. Please check permissions and try again.	フォルダーを作成できませんでした。権限を確認してもう一度お試しください。
+settings.yaml	Found existing "pastebar-data" folder. The application will use this folder to store data.	既存の"pastebar-data"フォルダーが見つかりました。アプリはこのフォルダーにデータを保存します。
+settings.yaml	Invalid directory selected.	無効なフォルダーが選択されました。
+settings.yaml	Password is incorrect	パスワードが間違っています
+settings.yaml	Please select a directory first.	先にフォルダーを選択してください。
+settings.yaml	Please select a new directory different from the current one.	現在のフォルダーとは別の新しいフォルダーを選択してください。
+settings.yaml	copy	コピー
+settings2.yaml	Add Ctrl, Alt or Cmd/Win.	Ctrl、AltまたはCmd/Winを追加してください。
+settings2.yaml	Allow a smaller window	ウィンドウの最小サイズを縮小
+settings2.yaml	Another app or the system already uses this hotkey.	このホットキーは他のアプリまたはシステムで既に使用されています。
+settings2.yaml	App restart required	要再起動
+settings2.yaml	Ask, and confirm with a second click	確認し、2回目のクリックで確定
+settings2.yaml	Ask, and ignore double clicks	確認し、ダブルクリックは無視
+settings2.yaml	Board Sizes Reset	ボードサイズのリセット
+settings2.yaml	Compact Window	コンパクトウィンドウ
+settings2.yaml	Copy only from menu items	メニュー項目はコピーのみ
+settings2.yaml	Could not save this setting.	この設定を保存できませんでした。
+settings2.yaml	Delete history items without asking	確認せずに履歴項目を削除
+settings2.yaml	Delete the oldest items when the clipboard history has more than this number. Pinned and starred items are only kept if that is turned on below, and then they do not count.	クリップボード履歴がこの数を超えたら、最も古い項目を削除します。ピン留めとスター付きの項目は、下の設定がオンの場合にのみ保持され、その場合は数に含まれません。
+settings2.yaml	Do not open links with a click	クリックでリンクを開かない
+settings2.yaml	Down to 300 × 400, when only the clipboard history panel is shown	クリップボード履歴パネルのみ表示している場合、300 × 400まで
+settings2.yaml	Find settings	設定を検索
+settings2.yaml	Help improve PasteBar by sharing which features you use, along with your app version, operating system and an identifier that stays the same for this device. Clipboard contents and search text are never sent. You can turn this off at any time.	使用している機能を、アプリのバージョン、OS、このデバイスで変わらない識別子とともに共有して、PasteBarの改善にご協力ください。クリップボードの内容や検索テキストが送信されることはありません。いつでもオフにできます。
+settings2.yaml	Hide the bar below the clipboard history	クリップボード履歴の下のバーを隠す
+settings2.yaml	Hide the search above the clipboard history	クリップボード履歴の上の検索を隠す
+settings2.yaml	Hide the times between history items	履歴項目の間の時刻を隠す
+settings2.yaml	Hide the title bar	タイトルバーを隠す
+settings2.yaml	Hide the window with Escape	Escでウィンドウを隠す
+settings2.yaml	Hotkey does not work	ホットキーが機能しません
+settings2.yaml	Keep multiple clips open	複数のクリップを開いたままにする
+settings2.yaml	Keep saved clips open on any board when you open another one. When this is off, opening a clip closes the one that was open before.	別のクリップを開いても、どのボードの保存クリップも開いたままにします。オフの場合、クリップを開くと前に開いていたクリップが閉じます。
+settings2.yaml	Maximum Number of History Items	履歴項目の最大数
+settings2.yaml	Move the mouse to the bottom of the history to show it. It also comes back while you drag or select items.	表示するには、マウスを履歴の下端に移動します。項目のドラッグ中や選択中にも表示されます。
+settings2.yaml	Move the mouse to the top edge of the window to show it. Drag an empty place, such as between the panels, to move the window.	表示するには、マウスをウィンドウの上端に移動します。ウィンドウを移動するには、パネルの間などの空いている場所をドラッグします。
+settings2.yaml	Move the mouse to the top of the history to show it. It stays while you search, and is hidden again when the search is empty.	表示するには、マウスを履歴の上端に移動します。検索中は表示されたままで、検索が空になると再び隠れます。
+settings2.yaml	No settings found	設定が見つかりません
+settings2.yaml	Number of items	項目数
+settings2.yaml	Open menus, searches and selections are closed first	開いているメニュー、検索、選択が先に閉じられます
+settings2.yaml	Other apps need this hotkey. Please use another one.	このホットキーは他のアプリで必要です。別のホットキーを使用してください。
+settings2.yaml	PasteBar already uses this hotkey.	このホットキーはPasteBarで既に使用されています。
+settings2.yaml	Press Escape to cancel	Escキーでキャンセル
+settings2.yaml	Question before deleting	削除前の確認
+settings2.yaml	Reset Board Sizes to Default	ボードサイズをデフォルトにリセット
+settings2.yaml	Saves space in the window	ウィンドウのスペースを節約します
+settings2.yaml	Set the pinned board and the boards in all tabs back to their default sizes	ピン留めボードとすべてのタブのボードをデフォルトのサイズに戻します
+settings2.yaml	Show the number of hidden lines on the right	隠れた行数を右側に表示
+settings2.yaml	Skip a Second Copy of the Same Text	同じテキストの2回目のコピーをスキップ
+settings2.yaml	So that it does not cover the start of the last line	最後の行の先頭が隠れないようにします
+settings2.yaml	Some apps, such as Joplin, copy a text twice: as plain text, and right after that with Markdown signs. When this is on, the second one is not added to the history.	Joplinなど一部のアプリは、テキストを2回コピーします。まずプレーンテキストとして、その直後にMarkdown記号付きで。オンにすると、2回目のコピーは履歴に追加されません。
+settings2.yaml	The boards have their default sizes again	ボードがデフォルトのサイズに戻りました
+settings2.yaml	The second click on Delete confirms it. A double click can do that by accident. Without a question, only history items are deleted. Clips, boards and menu items always ask.	「削除」を2回クリックすると確定します。ダブルクリックで誤って確定してしまうことがあります。確認なしで削除されるのは履歴項目だけです。クリップ、ボード、メニュー項目は常に確認します。
+settings2.yaml	This deletes the {{number}} oldest items from the clipboard history now. This cannot be undone.	クリップボード履歴から最も古い{{number}}個の項目を今すぐ削除します。この操作は元に戻せません。
+settings2.yaml	This hotkey cannot be read. Please set it again.	このホットキーを読み取れません。もう一度設定してください。
+settings2.yaml	This key cannot be used.	このキーは使用できません。
+settings2.yaml	Try again	再試行
+settings2.yaml	Turn on “{{name}}” first	先に「{{name}}」をオンにしてください
+settings2.yaml	Usage statistics	利用統計
+settings2.yaml	When enabled, links, emails and videos look and act like plain text in the Quick Paste window. A click only selects or pastes the item. Hold Ctrl, or Command on a Mac, to open them.	有効にすると、クイックペーストウィンドウではリンク、メール、動画がプレーンテキストのように表示され、動作します。クリックすると項目の選択またはペーストのみを行います。開くにはCtrl（MacではCommand）を押しながらクリックします。
+specialCopyPaste.yaml	CSV to Markdown Table	CSV → Markdown表
+specialCopyPaste.yaml	HTML to Plain Text	HTML → プレーンテキスト
+specialCopyPaste.yaml	HTML to React Component	HTML→Reactコンポーネント
+specialCopyPaste.yaml	JSON to Markdown Table	JSON → Markdown表
+specialCopyPaste.yaml	Markdown to Text	Markdown → テキスト
+specialCopyPaste.yaml	None	なし
+specialCopyPaste.yaml	Text Case	大文字・小文字変換
+specialCopyPaste.yaml	Trim White Space	前後の空白を削除
+templates.yaml	Date and Time in Clips	クリップ内の日付と時刻
+templates.yaml	Date format	日付の書式
+templates.yaml	Time format	時刻の書式
+templates.yaml	Write one of these words in a text clip, a template or a menu item, and the current date or time is filled in when you copy it. You can add a format after a colon. Clips with code and history items are not changed.	テキストクリップ、テンプレート、メニュー項目にこれらの単語のいずれかを書くと、コピー時に現在の日付または時刻が入力されます。コロンの後に書式を追加できます。コードを含むクリップと履歴項目は変更されません。
+tours.yaml	NAVBAR_TOUR:::2:::popover:::description	「表示」メニューでは、クリップボード履歴とペーストメニューを切り替えたり、カラーテーマ、UIのフォントサイズ、言語などの設定を変更したりできます。
+tours.yaml	NAVBAR_TOUR:::2:::popover:::title	「表示」メニュー
+tours.yaml	SETTINGS_TOUR:::0:::popover:::description	単語を入力すると、英語またはお使いの言語であらゆる設定を検索できます。結果を<b>クリック</b>するとその設定に移動します。
+tours.yaml	SETTINGS_TOUR:::0:::popover:::title	設定を検索
+tours.yaml	SETTINGS_TOUR:::4:::popover:::description	クリップと履歴のバックアップを作成し、必要なときに復元できます。設定だけをファイルに保存して、別のコンピューターで使うこともできます。
+tours.yaml	SETTINGS_TOUR:::4:::popover:::title	バックアップと復元の設定
+tours.yaml	SETTINGS_TOUR:::5:::popover:::description	ロック画面のパスコードと復旧用パスワードを設定してデータを保護できます。ロック画面から履歴キャプチャを切り替えたり、一定時間操作がないときに自動ロックするよう設定したりできます。
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::text	PasteBarが同時にクリップボードを読み取っていることが原因で失敗することはなくなりました。
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::title	他のアプリでのコピー
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::text	画像がある場合でも、PasteBarのデータを別のフォルダーに移動またはコピーできるようになりました。
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::title	データの移動
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::text	クリップの多いボードでも、クリップがすぐに動き始めます。
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::title	スムーズなドラッグ
+tours.yaml	WHATS_NEW_0_8_FIXES:::heading	このバージョンでのその他の修正
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::text	グローバルホットキーがすべてのキーボード配列で機能し、他のアプリが既に使用している場合はPasteBarがお知らせします。
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::title	確実に動くホットキー
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::text	PasteBarがロックされている間は、クイックペーストと履歴ウィンドウを使用できなくなりました。
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::title	より安全なロック画面
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::text	開くのが大幅に速くなり、入力した文字をすぐに受け付け、正しいモニターで開くようになりました。
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::title	より速いクイックペースト
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::text	クイックペーストを使用した後にPasteBarがクラッシュすることはなくなりました。
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::title	macOS 26 Tahoe
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::text	PasteBarが極端に小さく開いたり、間違った場所に開いたり、開くたびに少しずつ高くなったりすることはなくなりました。
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::title	ウィンドウは閉じたときのまま
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::description	<b>Ctrl+F</b>（Macでは<b>Cmd+F</b>）を押すと履歴を検索できます。または、キーボードで項目を選択してそのまま入力を始めます。見つかった項目は<b>矢印キー</b>で移動し、<b>Enter</b>を押すと使用できます。その後、検索はクリアされます。
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::title	キーボードで検索
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::description	このバーは、マウスを<b>履歴の下端</b>に移動するまで隠せるようになりました。ユーザー設定で変更でき、上部の検索を隠すこともできます。
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::title	履歴のためのスペースを拡大
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::description	履歴とボードを別々のウィンドウで開けます。ウィンドウは<b>結合するまで別々のまま</b>になり、それぞれのサイズと位置が記憶されます。PasteBarアイコンのメニューから開くこともできます。
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::title	別々のウィンドウ
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::description	単語を入力すると、英語またはお使いの言語であらゆる設定を検索できます。結果を<b>クリック</b>するとその設定に移動します。
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::title	設定を検索
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::description	履歴に保持する項目の数を選べます。それを超えると、<b>最も古い項目が削除</b>されます。オンにするまでは無効です。
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::title	履歴の件数を制限
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::description	スペースを節約するオプションです。タイトルバーや時刻を隠したり、<b>Esc</b>でウィンドウを閉じたり、ウィンドウをより小さくしたりできます。
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::title	コンパクトウィンドウ
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::description	クリップ、テンプレート、メニュー項目に<b>現在の日付と時刻</b>を入れられます。コピーまたはペーストするときにPasteBarが入力します。
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::title	クリップ内の日付と時刻
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::description	設定をファイルに保存して、別のコンピューターで使用できます。クリップと履歴はこのファイルに<b>含まれません</b>。
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::title	設定を持ち運ぶ
+updater.yaml	Download Error! Try again	ダウンロードエラー！もう一度お試しください
+updater.yaml	Install Update	更新を適用
+updater.yaml	No Update Available	最新版です
+updater.yaml	Restart to Update	PasteBarを再起動

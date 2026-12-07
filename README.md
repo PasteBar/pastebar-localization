@@ -3,6 +3,31 @@
 
 Welcome to the PasteBar localization repository! This repository contains all the YAML files used for internationalizing the PasteBar application. We appreciate contributions to help improve the existing translations or add new languages. Follow the steps below to get started.
 
+## Languages
+
+The texts are the same as in PasteBar 0.8.0. All fourteen languages have all texts.
+
+| Folder | Language | Notes |
+|---|---|---|
+| `en` | English | The source texts |
+| `de` | German | |
+| `esES` | Spanish | |
+| `fr` | French | |
+| `it` | Italian | |
+| `ru` | Russian | |
+| `tr` | Turkish | |
+| `uk` | Ukrainian | |
+| `zhCN` | Simplified Chinese | |
+| `zhTW` | Traditional Chinese | Translated by 3134q108-del |
+| `ja` | Japanese | Translated by dai (#7) |
+| `ptBR` | Brazilian Portuguese | Translated by gabrln (#8) |
+| `id` | Indonesian | Translated by agrinfauzi (#9) |
+| `nl` | Dutch | Translated by jediha (#11) |
+
+The texts added to PasteBar after a language was translated were filled in by machine translation and checked for meaning and length. They are listed in `review/<folder>.tsv`, see [review/README.md](review/README.md). Corrections by native speakers are very welcome.
+
+Folder names are the language codes that PasteBar uses, without a dash: `esES`, `zhCN`, `ptBR`.
+
 ## How to Contribute
 
 ### 1. Fork the Repository
@@ -48,10 +73,10 @@ Use your favorite text editor to make the necessary changes. After making the ne
 
 To add a completely new language, follow these steps:
 
-1. Copy the `en` folder to create a new folder for the language you want to add. Use the appropriate language code as the folder name.
+1. Copy the `en` folder to create a new folder for the language you want to add. Use the language code without a dash as the folder name, for example `ptBR` or `esES`.
 
 ```bash
-cp -r en es-ES
+cp -r en ptPT
 ```
 
 1. Translate the content (values only) in the YAML files to the desired language inside all the `.yaml` files in the newly created folder.
@@ -71,10 +96,10 @@ Months: Meses
 
 If you are adding a new translation to the repository, make sure to also add a section for your language in the `services/translations/translations.yaml` file. This will ensure that native menus are localized properly.
 
-Example for adding Spanish (es-ES):
+Example for adding Spanish (esES):
 
 ```yaml
-es-ES:
+esES:
   add_first_item_here: Añadir menú aquí
   disable_history_capture: Desactivar captura del portapapeles
   enable_history_capture: Activar captura del portapapeles
@@ -86,7 +111,7 @@ es-ES:
   quit: Salir
 ```
 
-Make sure to follow the structure used for other languages and keep the translation keys consistent.
+Make sure to follow the structure used for other languages and keep the translation keys consistent. The example shows only some of the keys: copy all 17 keys of the `en` section, as PasteBar needs every one of them for the tray menu.
 
 ### 6. Commit Your Changes
 

@@ -1,0 +1,233 @@
+file	key	text
+backuprestore.yaml	A file with your settings and hotkeys for another computer, without clips and history. The passcode and protected collections are not in it.	File berisi pengaturan dan tombol cepat Anda untuk komputer lain, tanpa klip dan riwayat. Kode sandi dan koleksi yang dilindungi tidak termasuk di dalamnya.
+backuprestore.yaml	Anyone who has the file can read your masked words, excluded words and apps, and global templates.	Siapa pun yang memiliki file ini dapat membaca kata yang disamarkan, kata dan aplikasi yang dikecualikan, serta templat global Anda.
+backuprestore.yaml	Could not determine backup folder location from path {{path}}	Tidak dapat menentukan lokasi folder cadangan dari jalur {{path}}
+backuprestore.yaml	Export Settings	Ekspor Pengaturan
+backuprestore.yaml	Export and Import Settings	Ekspor dan Impor Pengaturan
+backuprestore.yaml	Failed to derive a valid backup folder location.	Gagal menentukan lokasi folder cadangan yang valid.
+backuprestore.yaml	Failed to export the settings	Gagal mengekspor pengaturan
+backuprestore.yaml	Failed to import the settings	Gagal mengimpor pengaturan
+backuprestore.yaml	Import Settings	Impor Pengaturan
+backuprestore.yaml	Restore from {{filename}}? This will replace all current data.	Pulihkan dari {{filename}}? Ini akan mengganti semua data saat ini.
+backuprestore.yaml	Settings exported	Pengaturan diekspor
+backuprestore.yaml	Settings file	File pengaturan
+backuprestore.yaml	This replaces your settings with the ones in the file and restarts PasteBar.	Ini mengganti pengaturan Anda dengan pengaturan dari file dan memulai ulang PasteBar.
+backuprestore.yaml	With these settings, old clipboard history items are deleted automatically.	Dengan pengaturan ini, item riwayat papan klip yang lama dihapus secara otomatis.
+collections.yaml	Title too short	Judul terlalu pendek
+common.yaml	Clear found results	Hapus hasil pencarian
+common.yaml	Click the button below, then turn on PasteBar in	Klik tombol di bawah, lalu aktifkan PasteBar di
+common.yaml	Clip Boards	Papan Klip Tersimpan
+common.yaml	Delay	Tunda
+common.yaml	Delay Next	Jeda Antaritem
+common.yaml	Deselect All	Kosongkan Pilihan
+common.yaml	Found	Ditemukan
+common.yaml	Found Masked Words	Ditemukan Kata yang Disamarkan
+common.yaml	Hide Muli Select	Tutup Mode Pilih Beberapa Item
+common.yaml	Join Windows	Gabungkan Jendela
+common.yaml	Lines Wrap	Lipat baris
+common.yaml	Multi Select	Pilih Beberapa Item
+common.yaml	New	Baru
+common.yaml	Next Delay	Jeda Antaritem
+common.yaml	No Key Press	Tanpa Tekan Tombol
+common.yaml	No Wrap	Tanpa lipat baris
+common.yaml	None	Tidak ada
+common.yaml	Nothing found	Tidak ada hasil
+common.yaml	Provided link {{clipValue}} might be invalid!	Tautan {{clipValue}} mungkin tidak valid!
+common.yaml	Provided path {{clipValue}} might be invalid!	Jalur {{clipValue}} mungkin tidak valid!
+common.yaml	Remove Selected Star	Hapus Bintang dari Item Terpilih
+common.yaml	Repeat off	Tanpa pengulangan
+common.yaml	Rule Type	Jenis Aturan
+common.yaml	Run in {{pastingCountDown}}...	Jalankan dalam {{pastingCountDown}}...
+common.yaml	Sequence Copy	Salin Berurutan
+common.yaml	Sequence Copy Paste	Salin/Tempel Berurutan
+common.yaml	Sequence Delay Next	Jeda Antaritem
+common.yaml	Sequence Next Delay	Jeda Antaritem
+common.yaml	Sequence Paste	Tempel Berurutan
+common.yaml	Sequence Reverse Order	Balik Urutan
+common.yaml	Something goes wrong! Please try again.	Terjadi kesalahan! Silakan coba lagi.
+common.yaml	Star Selected	Bintangi Item Terpilih
+common.yaml	Starred	Berbintang
+common.yaml	System Preferences -> Security & Privacy -> Accessibility	Preferensi Sistem -> Keamanan & Privasi -> Aksesibilitas
+common.yaml	System Settings -> Privacy & Security -> Device Control and Data Access	Pengaturan Sistem -> Privasi & Keamanan -> Kontrol Perangkat dan Akses Data
+common.yaml	Type:::AutoFill	Isi Otomatis
+common.yaml	Type:::Scraper	Pengekstrak Data
+common.yaml	Type:::Web Scraper / Parser	Pengekstrak / Pengurai Web
+common.yaml	TypeMenu:::Web Scraper / Parser	Pengekstrak / Pengurai Web
+common.yaml	UnPin All	Lepas Semua
+common.yaml	show less	ciutkan
+contextMenus.yaml	AddTo:::Add to Exclude and Delete	Kecualikan Aplikasi dan Hapus Item
+contextMenus.yaml	AddTo:::Add to Filter by Source	Filter menurut Sumber Ini
+contextMenus.yaml	Edit Image	Edit Gambar
+contextMenus.yaml	Hide Subtitle	Sembunyikan Subjudul
+contextMenus.yaml	Show Subtitle	Tampilkan Subjudul
+contextMenus.yaml	Star	Bintangi
+contextMenus.yaml	Start	Awal
+dashboard.yaml	API Key's Value	Nilai Kunci API
+dashboard.yaml	Add Scraping Rule	Tambah Aturan Ekstraksi
+dashboard.yaml	All (No Limit)	Semua (Tanpa Batas)
+dashboard.yaml	Bearer Token	Token Bearer
+dashboard.yaml	Command:::output	keluaran
+dashboard.yaml	Confirm to remove Auth	Hapus autentikasi?
+dashboard.yaml	Confirm to remove rules	Konfirmasi untuk menghapus aturan
+dashboard.yaml	Disabled field {{name}}	Bidang {{name}} dinonaktifkan
+dashboard.yaml	Edit subtitle	Edit subjudul
+dashboard.yaml	Enter board subtitle or description	Masukkan subjudul atau deskripsi papan
+dashboard.yaml	Error	Kesalahan
+dashboard.yaml	Filtered	Terfilter
+dashboard.yaml	Filtered Response	Respons Terfilter
+dashboard.yaml	Filters	Filter
+dashboard.yaml	First Only	Hanya Pertama
+dashboard.yaml	Found {{foundCount}} results	Ditemukan {{foundCount}} hasil
+dashboard.yaml	Full	Lengkap
+dashboard.yaml	Full Body Response	Respons Lengkap
+dashboard.yaml	Label Offset	Jarak Label
+dashboard.yaml	Last Only	Hanya Terakhir
+dashboard.yaml	Limit	Batas
+dashboard.yaml	No body returned for response	Respons tidak berisi body
+dashboard.yaml	Remove	Hapus
+dashboard.yaml	Remove all double quotes	Hapus semua tanda kutip ganda
+dashboard.yaml	Replace Value	Nilai Pengganti
+dashboard.yaml	Request error	Kesalahan permintaan
+dashboard.yaml	Request url is valid	URL permintaan valid
+dashboard.yaml	Request url might not be valid	URL permintaan mungkin tidak valid
+dashboard.yaml	Return Count Limit	Batas Jumlah Hasil
+dashboard.yaml	Return Result As	Kembalikan Hasil Sebagai
+dashboard.yaml	Return Type	Jenis Hasil
+dashboard.yaml	ReturnSeparator:::Pipe	Garis Vertikal
+dashboard.yaml	SEPARATOR_TYPES:::Pipe (	Garis Vertikal (|)
+dashboard.yaml	Scrapping Rules	Aturan Ekstraksi
+dashboard.yaml	Subtitle	Subjudul
+dashboard.yaml	Text Separator	Pemisah Teks
+dashboard.yaml	Type:::Scraper	Pengekstrak Data
+dashboard.yaml	Unsaved subtitle	Subjudul belum disimpan
+dashboard.yaml	Use double curly brackets for {{field name}}. Use {{clipboard}} to add current clipboard value.	Gunakan kurung kurawal ganda untuk {{field name}}. Gunakan {{clipboard}} untuk menyisipkan isi papan klip saat ini.
+dashboard.yaml	{{count}} fields found in template but missing from fields definition.	{{count}} bidang ditemukan di templat tetapi tidak ada dalam definisi bidang.
+help.yaml	Backup and Restore Settings	Pengaturan Cadangkan dan Pulihkan
+help.yaml	Find a Setting	Cari Pengaturan
+help.yaml	Learn About TalkBar	Pelajari Tentang TalkBar
+help.yaml	Maybe Later	Nanti Saja
+help.yaml	Resizable Panel View	Atur Ukuran Panel
+help.yaml	Toggle Inactive Menu Items	Tampilkan/Sembunyikan Item Menu Nonaktif
+help.yaml	What's New in PasteBar	Yang Baru di PasteBar
+help.yaml	What's New in {{version}}	Yang Baru di {{version}}
+help.yaml	WhatsNewTourDescription	PasteBar telah diperbarui. Ingin mengikuti tur singkat tentang fitur-fitur barunya?
+help.yaml	WhatsNewTourEnded	Anda dapat memulai tur ini lagi dari menu Bantuan > Tur Terpandu Aplikasi.
+history.yaml	Capture History	Rekam Riwayat
+history.yaml	Do you want to remove all recent clipboard history older than {{olderThen}} {{durationType}}	Hapus semua item riwayat papan klip dari {{olderThen}} {{durationType}} terakhir?
+history.yaml	Enable Capture History	Aktifkan Perekaman Riwayat
+menus.yaml	Are you sure you want to remove image from the menu?	Apakah Anda yakin ingin menghapus gambar dari menu?
+menus.yaml	Clip value can't edit	Nilai klip tidak dapat diedit
+menus.yaml	Menu is a link to Clip. You can't edit the label directly	Menu ini adalah tautan ke Klip. Anda tidak dapat mengedit labelnya secara langsung
+menus.yaml	Menu label cannot be empty.	Label menu tidak boleh kosong.
+menus.yaml	Menu label is too long. Max length is	Label menu terlalu panjang. Panjang maksimum adalah
+menus.yaml	Toggle inactive menu items	Tampilkan/sembunyikan item menu nonaktif
+navbar.yaml	Hide Title Bar	Sembunyikan Bilah Judul
+settings.yaml	<strong>{{screenLockPassCodeLength}}</strong> digits passcode is set.	Kode sandi <strong>{{screenLockPassCodeLength}}</strong> digit telah diatur.
+settings.yaml	An error occurred during directory processing.	Terjadi kesalahan saat memproses direktori.
+settings.yaml	An error occurred during directory selection or setup.	Terjadi kesalahan saat memilih atau menyiapkan direktori.
+settings.yaml	Auto-Preview Link on Hover	Pratinjau Otomatis saat Tautan Disorot
+settings.yaml	Capture History	Rekam Riwayat
+settings.yaml	Capture History Text Length Limits	Batas Panjang Teks yang Direkam
+settings.yaml	Create a preview card on link hover in the clipboard history. This allows you to preview the link before opening or pasting it.	Saat penunjuk berada di atas tautan dalam riwayat papan klip, kartu pratinjau akan muncul. Anda dapat melihat pratinjau tautan sebelum membuka atau menempelkannya.
+settings.yaml	Enable Clip Title Hover Show with Delay	Tampilkan Catatan Klip saat Disorot
+settings.yaml	Failed to apply custom database location.	Gagal menerapkan lokasi basis data kustom.
+settings.yaml	Failed to create directory. Please check permissions and try again.	Gagal membuat direktori. Periksa izin dan coba lagi.
+settings.yaml	Found existing "pastebar-data" folder. The application will use this folder to store data.	Ditemukan folder "pastebar-data" yang sudah ada. Aplikasi akan menggunakan folder ini untuk menyimpan data.
+settings.yaml	Invalid directory selected.	Direktori yang dipilih tidak valid.
+settings.yaml	Password is incorrect	Kata sandi salah
+settings.yaml	Please select a directory first.	Pilih direktori terlebih dahulu.
+settings.yaml	Please select a new directory different from the current one.	Pilih direktori baru yang berbeda dari direktori saat ini.
+settings.yaml	Stop Words List	Daftar Kata Pengecualian
+settings.yaml	Words or sentences listed below will not be captured in clipboard history if found in the copied text. Case insensitive.	Teks yang disalin tidak akan masuk ke riwayat papan klip jika mengandung kata atau kalimat dalam daftar ini. Huruf besar dan kecil dianggap sama.
+settings.yaml	copy	menyalin
+settings2.yaml	Add Ctrl, Alt or Cmd/Win.	Tambahkan Ctrl, Alt, atau Cmd/Win.
+settings2.yaml	Allow a smaller window	Izinkan jendela yang lebih kecil
+settings2.yaml	Another app or the system already uses this hotkey.	Aplikasi lain atau sistem sudah menggunakan tombol cepat ini.
+settings2.yaml	App restart required	Perlu mulai ulang
+settings2.yaml	Ask, and confirm with a second click	Tanyakan, dan konfirmasi dengan klik kedua
+settings2.yaml	Ask, and ignore double clicks	Tanyakan, dan abaikan klik ganda
+settings2.yaml	Board Sizes Reset	Atur Ulang Ukuran Papan
+settings2.yaml	Compact Window	Jendela Ringkas
+settings2.yaml	Could not save this setting.	Pengaturan ini tidak dapat disimpan.
+settings2.yaml	Delete history items without asking	Hapus item riwayat tanpa bertanya
+settings2.yaml	Delete the oldest items when the clipboard history has more than this number. Pinned and starred items are only kept if that is turned on below, and then they do not count.	Hapus item terlama saat riwayat papan klip berisi lebih dari jumlah ini. Item yang disematkan dan berbintang hanya disimpan jika opsi tersebut diaktifkan di bawah, dan item tersebut tidak dihitung.
+settings2.yaml	Do not open links with a click	Jangan buka tautan dengan klik
+settings2.yaml	Down to 300 × 400, when only the clipboard history panel is shown	Hingga 300 × 400, saat hanya panel riwayat papan klip yang ditampilkan
+settings2.yaml	Find settings	Cari pengaturan
+settings2.yaml	Help improve PasteBar by sharing which features you use, along with your app version, operating system and an identifier that stays the same for this device. Clipboard contents and search text are never sent. You can turn this off at any time.	Bantu tingkatkan PasteBar dengan membagikan fitur yang Anda gunakan, beserta versi aplikasi, sistem operasi, dan pengenal yang tetap sama untuk perangkat ini. Isi papan klip dan teks pencarian tidak pernah dikirim. Anda dapat menonaktifkannya kapan saja.
+settings2.yaml	Hide the bar below the clipboard history	Sembunyikan bilah di bawah riwayat papan klip
+settings2.yaml	Hide the search above the clipboard history	Sembunyikan pencarian di atas riwayat papan klip
+settings2.yaml	Hide the times between history items	Sembunyikan waktu di antara item riwayat
+settings2.yaml	Hide the title bar	Sembunyikan bilah judul
+settings2.yaml	Hide the window with Escape	Sembunyikan jendela dengan Escape
+settings2.yaml	Hotkey does not work	Tombol cepat tidak berfungsi
+settings2.yaml	Keep Items on Clear	Pertahankan Item saat Riwayat Dihapus
+settings2.yaml	Keep multiple clips open	Biarkan beberapa klip tetap terbuka
+settings2.yaml	Keep saved clips open on any board when you open another one. When this is off, opening a clip closes the one that was open before.	Klip yang disimpan tetap terbuka di papan mana pun saat Anda membuka klip lain. Jika ini nonaktif, membuka sebuah klip akan menutup klip yang terbuka sebelumnya.
+settings2.yaml	Maximum Number of History Items	Jumlah Maksimum Item Riwayat
+settings2.yaml	Move the mouse to the bottom of the history to show it. It also comes back while you drag or select items.	Gerakkan mouse ke bagian bawah riwayat untuk menampilkannya. Bilah juga muncul kembali saat Anda menyeret atau memilih item.
+settings2.yaml	Move the mouse to the top edge of the window to show it. Drag an empty place, such as between the panels, to move the window.	Gerakkan mouse ke tepi atas jendela untuk menampilkannya. Seret area kosong, misalnya di antara panel, untuk memindahkan jendela.
+settings2.yaml	Move the mouse to the top of the history to show it. It stays while you search, and is hidden again when the search is empty.	Gerakkan mouse ke bagian atas riwayat untuk menampilkannya. Pencarian tetap terlihat selama Anda mencari, dan disembunyikan lagi saat pencarian kosong.
+settings2.yaml	No settings found	Tidak ada pengaturan yang ditemukan
+settings2.yaml	Number of items	Jumlah item
+settings2.yaml	Open menus, searches and selections are closed first	Menu, pencarian, dan pilihan yang terbuka ditutup terlebih dahulu
+settings2.yaml	Other apps need this hotkey. Please use another one.	Aplikasi lain memerlukan tombol cepat ini. Silakan gunakan yang lain.
+settings2.yaml	PasteBar already uses this hotkey.	PasteBar sudah menggunakan tombol cepat ini.
+settings2.yaml	Press Escape to cancel	Tekan Escape untuk membatalkan
+settings2.yaml	Question before deleting	Pertanyaan sebelum menghapus
+settings2.yaml	Reset Board Sizes to Default	Atur Ulang Ukuran Papan ke Default
+settings2.yaml	Saves space in the window	Menghemat ruang di jendela
+settings2.yaml	Set system OS hotkeys to show/hide the main app window and quick paste window. Supports up to 3-key combinations.	Atur tombol cepat sistem untuk menampilkan atau menyembunyikan jendela utama dan jendela Tempel Cepat. Setiap kombinasi mendukung maksimal tiga tombol.
+settings2.yaml	Set the pinned board and the boards in all tabs back to their default sizes	Kembalikan papan yang disematkan dan papan di semua tab ke ukuran default
+settings2.yaml	Show Navbar Items Hover	Tampilkan Item saat Bilah Navigasi Disorot
+settings2.yaml	Show Simplified Layout	Gunakan Tata Letak Sederhana
+settings2.yaml	Show navbar elements on hover only	Tampilkan item navigasi hanya saat bilah disorot
+settings2.yaml	Show the number of hidden lines on the right	Tampilkan jumlah baris tersembunyi di sebelah kanan
+settings2.yaml	Skip a Second Copy of the Same Text	Lewati Salinan Kedua dari Teks yang Sama
+settings2.yaml	So that it does not cover the start of the last line	Agar tidak menutupi awal baris terakhir
+settings2.yaml	Some apps, such as Joplin, copy a text twice: as plain text, and right after that with Markdown signs. When this is on, the second one is not added to the history.	Beberapa aplikasi, seperti Joplin, menyalin teks dua kali: sebagai teks biasa, lalu segera setelahnya dengan tanda Markdown. Jika ini aktif, salinan kedua tidak ditambahkan ke riwayat.
+settings2.yaml	The boards have their default sizes again	Papan telah kembali ke ukuran default
+settings2.yaml	The second click on Delete confirms it. A double click can do that by accident. Without a question, only history items are deleted. Clips, boards and menu items always ask.	Klik kedua pada Hapus mengonfirmasi penghapusan. Klik ganda bisa mengonfirmasinya tanpa sengaja. Hanya item riwayat yang bisa dihapus tanpa konfirmasi. Penghapusan klip, papan, dan item menu selalu memerlukan konfirmasi.
+settings2.yaml	This deletes the {{number}} oldest items from the clipboard history now. This cannot be undone.	Ini akan menghapus {{number}} item terlama dari riwayat papan klip sekarang. Tindakan ini tidak dapat dibatalkan.
+settings2.yaml	This hotkey cannot be read. Please set it again.	Tombol cepat ini tidak dapat dibaca. Silakan atur lagi.
+settings2.yaml	This key cannot be used.	Tombol ini tidak dapat digunakan.
+settings2.yaml	Try again	Coba lagi
+settings2.yaml	Turn on “{{name}}” first	Aktifkan “{{name}}” terlebih dahulu
+settings2.yaml	Usage statistics	Statistik penggunaan
+settings2.yaml	When enabled, links, emails and videos look and act like plain text in the Quick Paste window. A click only selects or pastes the item. Hold Ctrl, or Command on a Mac, to open them.	Saat diaktifkan, tautan, email, dan video terlihat dan berperilaku seperti teks biasa di jendela Tempel Cepat. Klik hanya memilih atau menempel item. Tahan Ctrl, atau Command di Mac, untuk membukanya.
+specialCopyPaste.yaml	None	Tidak ada
+specialCopyPaste.yaml	Text Case	Kapitalisasi Huruf
+specialCopyPaste.yaml	Trim White Space	Hapus Spasi di Awal dan Akhir
+specialCopyPaste.yaml	iNVERT cASE	bALIK kAPITALISASI
+templates.yaml	Date and Time in Clips	Tanggal dan Waktu di Klip
+templates.yaml	Date format	Format tanggal
+templates.yaml	Time format	Format waktu
+templates.yaml	Write one of these words in a text clip, a template or a menu item, and the current date or time is filled in when you copy it. You can add a format after a colon. Clips with code and history items are not changed.	Tulis salah satu kata ini di klip teks, templat, atau item menu, dan tanggal atau waktu saat ini akan diisi saat Anda menyalinnya. Anda dapat menambahkan format setelah titik dua. Klip berisi kode dan item riwayat tidak diubah.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::7:::popover:::title	Atur Ukuran Panel
+tours.yaml	HISTORY_PANEL_TOUR:::5:::popover:::title	Atur Ukuran Panel
+tours.yaml	MENU_TOUR:::8:::popover:::title	Tampilkan/Sembunyikan Item Menu Nonaktif
+tours.yaml	MENU_TOUR:::9:::popover:::title	Atur Ukuran Panel
+tours.yaml	SETTINGS_TOUR:::0:::popover:::description	Ketik sebuah kata untuk menemukan pengaturan apa pun, dalam bahasa Inggris atau dalam bahasa Anda. <b>Klik</b> sebuah hasil untuk membuka pengaturan tersebut.
+tours.yaml	SETTINGS_TOUR:::0:::popover:::title	Cari Pengaturan
+tours.yaml	SETTINGS_TOUR:::4:::popover:::description	Buat cadangan klip dan riwayat Anda, lalu pulihkan saat Anda membutuhkannya. Anda juga dapat menyimpan pengaturan saja ke sebuah file dan menggunakannya di komputer lain.
+tours.yaml	SETTINGS_TOUR:::4:::popover:::title	Pengaturan Cadangkan dan Pulihkan
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::description	Tekan <b>Ctrl+F</b> (<b>Cmd+F</b> di Mac) untuk mencari di riwayat Anda. Atau pilih sebuah item dengan keyboard dan langsung mulai mengetik. Telusuri item yang ditemukan dengan <b>tombol panah</b> dan tekan <b>Enter</b> untuk menggunakannya. Pencarian kemudian dihapus.
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::title	Cari dengan Keyboard
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::description	Bilah ini sekarang dapat tersembunyi hingga Anda menggerakkan mouse ke <b>bagian bawah riwayat</b>. Anda dapat mengubahnya di Preferensi Pengguna, dan juga menyembunyikan pencarian di bagian atas.
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::title	Lebih Banyak Ruang untuk Riwayat Anda
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::description	Buka riwayat dan papan Anda di jendela terpisah. Sekarang keduanya <b>tetap terpisah hingga Anda menggabungkannya</b>, dan setiap jendela mengingat ukuran dan posisinya. Anda juga dapat membukanya dari menu ikon PasteBar.
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::title	Jendela Terpisah
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::description	Ketik sebuah kata untuk menemukan pengaturan apa pun, dalam bahasa Inggris atau dalam bahasa Anda. <b>Klik</b> sebuah hasil untuk membuka pengaturan tersebut.
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::title	Cari Pengaturan
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::description	Pilih berapa banyak item yang disimpan oleh riwayat Anda. Jika lebih banyak, <b>item terlama akan dihapus</b>. Fitur ini nonaktif sampai Anda mengaktifkannya.
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::title	Batasi Riwayat Anda
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::description	Opsi-opsi ini menghemat ruang. Sembunyikan bilah judul atau waktu, tutup jendela dengan <b>Escape</b>, atau izinkan jendela yang lebih kecil.
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::title	Jendela Ringkas
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::description	Masukkan <b>tanggal dan waktu saat ini</b> ke dalam klip, templat, dan item menu. PasteBar mengisinya saat Anda menyalin atau menempel.
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::title	Tanggal dan Waktu di Klip
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::description	Simpan pengaturan Anda ke sebuah file dan gunakan di komputer lain. Klip dan riwayat Anda <b>tidak</b> termasuk dalam file ini.
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::title	Bawa Pengaturan Anda
+updater.yaml	Download Error! Try again	Kesalahan Unduhan! Coba lagi
+updater.yaml	No Update Available	Tidak Ada Pembaruan
+updater.yaml	Restart to Finish	Mulai Ulang agar Tuntas
+updater.yaml	Restart to Update	Mulai Ulang PasteBar

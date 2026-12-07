@@ -1,0 +1,1497 @@
+file	key	text
+backuprestore.yaml	A file with your settings and hotkeys for another computer, without clips and history. The passcode and protected collections are not in it.	Een bestand met uw instellingen en sneltoetsen voor een andere computer, zonder clips en geschiedenis. De toegangscode en beveiligde collecties zitten er niet in.
+backuprestore.yaml	Anyone who has the file can read your masked words, excluded words and apps, and global templates.	Iedereen die het bestand heeft, kan uw gemaskeerde woorden, uitgesloten woorden en apps en globale sjablonen lezen.
+backuprestore.yaml	Backup and Restore	Back-up en herstel
+backuprestore.yaml	Could not determine backup folder location from path {{path}}	Kan de locatie van de back-upmap niet bepalen uit het pad {{path}}
+backuprestore.yaml	Export Settings	Instellingen exporteren
+backuprestore.yaml	Export and Import Settings	Instellingen exporteren en importeren
+backuprestore.yaml	Failed to derive a valid backup folder location.	Kan geen geldige locatie voor de back-upmap afleiden.
+backuprestore.yaml	Failed to export the settings	Exporteren van de instellingen mislukt
+backuprestore.yaml	Failed to import the settings	Importeren van de instellingen mislukt
+backuprestore.yaml	Import Settings	Instellingen importeren
+backuprestore.yaml	Settings exported	Instellingen geëxporteerd
+backuprestore.yaml	Settings file	Instellingenbestand
+backuprestore.yaml	This replaces your settings with the ones in the file and restarts PasteBar.	Dit vervangt uw instellingen door die in het bestand en start PasteBar opnieuw.
+backuprestore.yaml	With these settings, old clipboard history items are deleted automatically.	Met deze instellingen worden oude items uit de klembordgeschiedenis automatisch verwijderd.
+calendar.yaml	Hours	uur
+calendar.yaml	Years	jaar
+collections.yaml	Title too short	Titel te kort
+common.yaml	 No	 Nee
+common.yaml	 This permission ensures PasteBar can access the clipboard and perform copy and paste operations across applications.	 Deze toestemming zorgt ervoor dat PasteBar toegang heeft tot het klembord en kan kopiëren en plakken tussen applicaties.
+common.yaml	About PasteBar	Over PasteBar
+common.yaml	Action Menu	Actiemenu
+common.yaml	Add <b>{{Clipboard}}</b> field to template. This allows you to copy text to the clipboard, and it will be inserted into the template	Voeg het veld <b>{{Clipboard}}</b> toe aan het sjabloon. Hiermee kunt u tekst naar het klembord kopiëren, die dan in het sjabloon wordt ingevoegd
+common.yaml	Add Clip	Clip toevoegen
+common.yaml	Add First Option	Eerste optie toevoegen
+common.yaml	Add Link Card	Linkkaart toevoegen
+common.yaml	Add Menu	Menu toevoegen
+common.yaml	Add Option	Optie toevoegen
+common.yaml	Add PasteBar to Accessibility	PasteBar toevoegen aan Toegankelijkheid
+common.yaml	Add To Player	Toevoegen aan speler
+common.yaml	Add to	Toevoegen aan
+common.yaml	Add to Clips	Toevoegen aan clip
+common.yaml	Add to Clips or Menu	Toevoegen aan clips of menu
+common.yaml	Add to Menu	Toevoegen aan menu
+common.yaml	Add to clip or menu	Toevoegen aan clip of menu
+common.yaml	Add to template fields	Toevoegen aan sjabloonvelden
+common.yaml	Added	Toegevoegd
+common.yaml	Adding this file to the player is not recommended unless you trust the source.	Het wordt afgeraden dit bestand aan de speler toe te voegen, tenzij u de bron vertrouwt.
+common.yaml	Allow PasteBar to Copy and Paste from Clipboard	PasteBar toestaan te kopiëren en te plakken via het klembord
+common.yaml	Are you sure you want to delete?	Wilt u dit menu-item verwijderen?
+common.yaml	Are you sure?	Weet u het zeker?
+common.yaml	Attach History Window	Geschiedenisvenster koppelen
+common.yaml	Build on {{buildDate}}	Gebouwd op {{buildDate}}
+common.yaml	Cancel Reset	Resetten annuleren
+common.yaml	Check	Controleren
+common.yaml	Check / Done	Controleren / Klaar
+common.yaml	Check and Close	Controleren en sluiten
+common.yaml	Check and Done	Controleren en klaar
+common.yaml	Clear History	Geschiedenis wissen
+common.yaml	Clear Tracks	Nummers wissen
+common.yaml	Clear found results	Zoekresultaten wissen
+common.yaml	Clear found results and filters	Zoekresultaten en filters wissen
+common.yaml	Click the button below, then turn on PasteBar in	Klik op de knop hieronder en schakel PasteBar daarna in bij
+common.yaml	Click to Confirm	Klik om te bevestigen
+common.yaml	Clip Boards	Clipborden
+common.yaml	Clipboard	Klembord
+common.yaml	Clipboard History	Klembordgeschiedenis
+common.yaml	Clipboard History Only	Alleen klembordgeschiedenis
+common.yaml	Clipboard History Settings	Instellingen klembordgeschiedenis
+common.yaml	Close Edit	Bewerken sluiten
+common.yaml	Close Expand Edit	Uitgebreid bewerken sluiten
+common.yaml	Close Find	Zoeken sluiten
+common.yaml	Close History Window	Geschiedenisvenster sluiten
+common.yaml	Close modal and continue in browser	Venster sluiten en verdergaan in de browser
+common.yaml	Confirm  action	Actie  bevestigen
+common.yaml	Confirm Add To Protected Collections	Toevoegen aan beveiligde collecties bevestigen
+common.yaml	Confirm Delete	Verwijderen bevestigen
+common.yaml	Confirm Disable PIN Protection	Uitschakelen van pincodebeveiliging bevestigen
+common.yaml	Confirm Email	E-mail bevestigen
+common.yaml	Confirm Enable PIN Protection	Inschakelen van pincodebeveiliging bevestigen
+common.yaml	Confirm Passcode	Toegangscode bevestigen
+common.yaml	Confirm Passcode Reset	Resetten van toegangscode bevestigen
+common.yaml	Confirm Password	Wachtwoord bevestigen
+common.yaml	Confirm Password Reset	Resetten van wachtwoord bevestigen
+common.yaml	Confirm Remove	Verwijderen bevestigen
+common.yaml	Confirm Remove From Protected Collections	Verwijderen uit beveiligde collecties bevestigen
+common.yaml	Confirm Your Passcode	Bevestig uw toegangscode
+common.yaml	Contact Form	Contactformulier
+common.yaml	Copied	Gekopieerd
+common.yaml	Copy & Paste	Kopiëren en plakken
+common.yaml	Copy and Paste	Kopiëren en plakken
+common.yaml	Copy of 	Kopie van 
+common.yaml	Copy to Clipboard	Kopiëren naar klembord
+common.yaml	Created	Aangemaakt
+common.yaml	Delay	Vertraging
+common.yaml	Delay Next	Tijd tussen items
+common.yaml	Deselect All	Alles deselecteren
+common.yaml	Deselect pinned	Vastgezette items deselecteren
+common.yaml	Digits Only Passcode	Toegangscode met alleen cijfers
+common.yaml	Done	Klaar
+common.yaml	Done Adding	Klaar met toevoegen
+common.yaml	Done Edit	Klaar met bewerken
+common.yaml	Done Reorder	Klaar met ordenen
+common.yaml	Download mp3	mp3 downloaden
+common.yaml	Drag	Slepen
+common.yaml	Drag to Move	Slepen om te verplaatsen
+common.yaml	Drop To Add	Hier toevoegen
+common.yaml	Drop Zone	Neerzetzone
+common.yaml	Edit Label	Label bewerken
+common.yaml	Email: {{email}}	E-mail: {{email}}
+common.yaml	Empty	Leeg
+common.yaml	Empty Select	Lege keuzelijst
+common.yaml	Enable / Disable	Inschakelen / Uitschakelen
+common.yaml	Enable PasteBar in Accessibility Settings	PasteBar inschakelen in de instellingen voor Toegankelijkheid
+common.yaml	Enter Current Passcode	Voer de huidige toegangscode in
+common.yaml	Enter Digits Only Passcode	Voer een toegangscode met alleen cijfers in
+common.yaml	Enter Email	Voer e-mailadres in
+common.yaml	Enter PIN to Access Protected Collection	Voer de pincode in voor toegang tot de beveiligde collectie
+common.yaml	Enter Passcode	Voer toegangscode in
+common.yaml	Enter Password	Voer wachtwoord in
+common.yaml	Enter Recovery Password	Voer herstelwachtwoord in
+common.yaml	Enter passcode or password to unlock	Voer toegangscode of wachtwoord in om te ontgrendelen
+common.yaml	Errors:::Cant save file	Kan bestand niet opslaan
+common.yaml	Errors:::Cant save image file	Kan afbeeldingsbestand niet opslaan
+common.yaml	Errors:::Cant save to file	Kan niet opslaan naar bestand
+common.yaml	Errors:::Error loading link	Fout bij laden van link
+common.yaml	Errors:::Failed to save file	Opslaan van bestand mislukt
+common.yaml	Errors:::Failed to save image file	Opslaan van afbeeldingsbestand mislukt
+common.yaml	Errors:::Something went wrong! {{err}} Please try again.	Er is iets misgegaan! {{err}} Probeer het opnieuw.
+common.yaml	Expand Edit	Uitgebreid bewerken
+common.yaml	Expires on {{proExpiresOn}}	Verloopt op {{proExpiresOn}}
+common.yaml	Field <b>{{Clipboard}}</b> has been found in the template. This allows you to copy text to the clipboard, and it will be inserted into the template	Het veld <b>{{Clipboard}}</b> is gevonden in het sjabloon. Hiermee kunt u tekst naar het klembord kopiëren, die dan in het sjabloon wordt ingevoegd
+common.yaml	Field is not found in the template	Veld niet gevonden in het sjabloon
+common.yaml	Find Clip	Clip zoeken
+common.yaml	Find History	Geschiedenis doorzoeken
+common.yaml	Found	Gevonden
+common.yaml	Found Masked Words	Gemaskeerde woorden gevonden
+common.yaml	Found in template but missing from fields definition	Gevonden in sjabloon maar ontbreekt in de velddefinities
+common.yaml	Got it	Begrepen
+common.yaml	Hide Muli Select	Meervoudige selectie verbergen
+common.yaml	Hide Pinned Board	Vastgezet bord verbergen
+common.yaml	History	Geschiedenis
+common.yaml	Image	Afbeelding
+common.yaml	Image Scale {{ImageScale}}x	Afbeeldingsschaal {{ImageScale}}x
+common.yaml	Image size	Afbeeldingsgrootte
+common.yaml	Image size in pixels	Afbeeldingsgrootte in pixels
+common.yaml	In View	In weergave
+common.yaml	In View Edit	Bewerken in weergave
+common.yaml	Inactive	Inactief
+common.yaml	Join Windows	Vensters samenvoegen
+common.yaml	Large View	Grote weergave
+common.yaml	Large View Edit	Bewerken in grote weergave
+common.yaml	Light	Licht
+common.yaml	Lines Wrap	Regels afbreken
+common.yaml	Make Active	Actief maken
+common.yaml	Make Disabled	Uitschakelen
+common.yaml	Make Enabled	Inschakelen
+common.yaml	Make Inactive	Inactief maken
+common.yaml	Manage	Beheren
+common.yaml	Maximum height	Maximale hoogte
+common.yaml	Maximum width	Maximale breedte
+common.yaml	Move Down	Omlaag
+common.yaml	Move Up	Omhoog
+common.yaml	Multi Select	Meervoudige selectie
+common.yaml	Name: {{name}}	Naam: {{name}}
+common.yaml	New	Nieuw
+common.yaml	Next Delay	Tijd tussen items
+common.yaml	Next Track	Volgend nummer
+common.yaml	No Key Press	Geen toetsaanslag
+common.yaml	No Wrap	Niet afbreken
+common.yaml	None	Geen
+common.yaml	Not Now	Niet nu
+common.yaml	Not found in the template	Niet gevonden in het sjabloon
+common.yaml	Nothing found	Niets gevonden
+common.yaml	Number of lines	Aantal regels
+common.yaml	Ok, but later	Oké, maar later
+common.yaml	Open Accessibility	Toegankelijkheid openen
+common.yaml	Open History Window	Geschiedenisvenster openen
+common.yaml	Open Window	Venster openen
+common.yaml	Open contact form in browser	Contactformulier openen in browser
+common.yaml	Open payment in browser	Betaling openen in browser
+common.yaml	Options	Opties
+common.yaml	Password	Wachtwoord
+common.yaml	Paste Delay	Plakvertraging
+common.yaml	Paste Menu	Plakmenu
+common.yaml	Paste in {{pastingCountDown}}...	Plakken over {{pastingCountDown}}...
+common.yaml	PasteBar Application Error	PasteBar-applicatiefout
+common.yaml	PasteBar History	PasteBar-geschiedenis
+common.yaml	PasteBar application now can access the clipboard and perform copy and paste operations across applications.	PasteBar heeft nu toegang tot het klembord en kan kopiëren en plakken tussen applicaties.
+common.yaml	PasteBar was successfuly added to Accessibility settings	PasteBar is toegevoegd aan de instellingen voor Toegankelijkheid
+common.yaml	Pasted	Geplakt
+common.yaml	Path	Pad
+common.yaml	Pause	Pauze
+common.yaml	Pause Playing	Afspelen pauzeren
+common.yaml	Permission Check Failed: PasteBar has not been successfully added to Accessibility settings. Please grant the required permissions and click Done again.	Toestemmingscontrole mislukt: PasteBar is niet toegevoegd aan de instellingen voor Toegankelijkheid. Verleen de vereiste toestemmingen en klik nogmaals op Klaar.
+common.yaml	Pin Selected	Selectie vastzetten
+common.yaml	Pinned	Vastgezet
+common.yaml	Play	Afspelen
+common.yaml	Please add PasteBar to the list of apps in	Voeg PasteBar toe aan de lijst met apps in
+common.yaml	Please confirm your action!	Bevestig uw actie!
+common.yaml	Press	Druk op
+common.yaml	Press ESC key to close	Druk op ESC om te sluiten
+common.yaml	Previous Track	Vorig nummer
+common.yaml	Provided link {{clipValue}} might be invalid!	De opgegeven link {{clipValue}} is mogelijk ongeldig!
+common.yaml	Provided path {{clipValue}} might be invalid!	Het opgegeven pad {{clipValue}} is mogelijk ongeldig!
+common.yaml	Quit	Afsluiten
+common.yaml	Rebuild Menu	Menu opnieuw opbouwen
+common.yaml	Recent History	Recente geschiedenis
+common.yaml	Recovery Password	Herstelwachtwoord
+common.yaml	Remove Link Card	Linkkaart verwijderen
+common.yaml	Remove Selected Star	Sterren uit selectie verwijderen
+common.yaml	Remove all fields from template	Alle velden uit sjabloon verwijderen
+common.yaml	Remove all tracks	Alle nummers verwijderen
+common.yaml	Remove current track	Huidig nummer verwijderen
+common.yaml	Remove from Player	Verwijderen uit speler
+common.yaml	Remove from template	Verwijderen uit sjabloon
+common.yaml	Rename	Naam wijzigen
+common.yaml	Renew	Verlengen
+common.yaml	Reorder pinned	Vastgezette items herschikken
+common.yaml	Repeat 1	1 herhalen
+common.yaml	Repeat all	Alles herhalen
+common.yaml	Repeat off	Herhalen uit
+common.yaml	Report and Try Again	Melden en opnieuw proberen
+common.yaml	Reset	Resetten
+common.yaml	Reset Passcode	Toegangscode resetten
+common.yaml	Reset Password	Wachtwoord resetten
+common.yaml	Reset with Passcode	Resetten met toegangscode
+common.yaml	Restart	Opnieuw starten
+common.yaml	Reverse Order	Omgekeerde volgorde
+common.yaml	Rule Type	Regeltype
+common.yaml	Run and Copy Response	Uitvoeren en antwoord kopiëren
+common.yaml	Run and Paste Response	Uitvoeren en antwoord plakken
+common.yaml	Run in {{pastingCountDown}}...	Uitvoeren over {{pastingCountDown}}...
+common.yaml	Running	Bezig
+common.yaml	Save It!	Opslaan!
+common.yaml	Saved	Opgeslagen
+common.yaml	Scroll to Top	Naar boven scrollen
+common.yaml	Second	Seconde
+common.yaml	Seconds	Seconden
+common.yaml	Security Alert: MP3 Verification Failed	Beveiligingswaarschuwing: mp3-verificatie mislukt
+common.yaml	Select	Selecteren
+common.yaml	Select Default Option	Standaardoptie selecteren
+common.yaml	Select Language	Taal selecteren
+common.yaml	Select default	Standaard selecteren
+common.yaml	Select is empty	Keuzelijst is leeg
+common.yaml	Select option	Optie selecteren
+common.yaml	Select pinned	Vastgezette items selecteren
+common.yaml	Separate History Window	Apart geschiedenisvenster
+common.yaml	Sequence Copy	Reeks kopiëren
+common.yaml	Sequence Copy Paste	Reeks kopiëren en plakken
+common.yaml	Sequence Delay Next	Wachttijd tussen items in de reeks
+common.yaml	Sequence Next Delay	Wachttijd tussen items in de reeks
+common.yaml	Sequence Paste	Reeks plakken
+common.yaml	Sequence Reverse Order	Reeks in omgekeerde volgorde
+common.yaml	Set	Instellen
+common.yaml	Set Password	Wachtwoord instellen
+common.yaml	Show Large View	Grote weergave tonen
+common.yaml	Show all	Alles tonen
+common.yaml	Size	Grootte
+common.yaml	Something goes wrong! Please try again.	Er is iets misgegaan! Probeer het opnieuw.
+common.yaml	Source	Bron
+common.yaml	Star	Markeren
+common.yaml	Star Selected	Selectie markeren
+common.yaml	Starred	Gemarkeerd
+common.yaml	Stay here	Hier blijven
+common.yaml	Stay in touch	Blijf op de hoogte
+common.yaml	Success!	Gelukt!
+common.yaml	Swap Panels Layout	Panelen omwisselen
+common.yaml	System Preferences -> Security & Privacy -> Accessibility	Systeemvoorkeuren -> Beveiliging en privacy -> Toegankelijkheid
+common.yaml	System Settings -> Privacy & Security -> Accessibility	Systeeminstellingen -> Privacy en beveiliging -> Toegankelijkheid
+common.yaml	System Settings -> Privacy & Security -> Device Control and Data Access	Systeeminstellingen -> Privacy en beveiliging -> Apparaatbeheer en gegevenstoegang
+common.yaml	Thank you for reporting the error.	Bedankt voor het melden van de fout.
+common.yaml	Thank you for using Pro	Bedankt voor het gebruik van Pro
+common.yaml	Thank you!	Bedankt!
+common.yaml	This permission ensures PasteBar can access the clipboard and perform copy and paste operations across applications.	Deze toestemming zorgt ervoor dat PasteBar toegang heeft tot het klembord en kan kopiëren en plakken tussen applicaties.
+common.yaml	Too long	Te lang
+common.yaml	Too short	Te kort
+common.yaml	Toolbar:::Blank Text Formatting	Lege tekstopmaak
+common.yaml	Toolbar:::Bold Formatting	Vetgedrukte opmaak
+common.yaml	Toolbar:::Bold Text Formatting	Vetgedrukte tekstopmaak
+common.yaml	Toolbar:::Copy and Paste Formatting	Opmaak kopiëren en plakken
+common.yaml	Toolbar:::Header Formatting	Kopopmaak
+common.yaml	Toolbar:::Hightlight Text Formatting	Markeringsopmaak
+common.yaml	Toolbar:::Italic Formatting	Cursieve opmaak
+common.yaml	Toolbar:::Masked Text Formatting	Gemaskeerde tekstopmaak
+common.yaml	Toolbar:::Remove Text Formatting	Tekstopmaak verwijderen
+common.yaml	Trust and Play	Vertrouwen en afspelen
+common.yaml	Type:::Auto Fill	Automatisch invullen
+common.yaml	Type:::AutoFill	Automatisch invullen
+common.yaml	Type:::Code Snippet	Codefragment
+common.yaml	Type:::Command	Opdracht
+common.yaml	Type:::Email	E-mail
+common.yaml	Type:::Empty	Leeg
+common.yaml	Type:::File	Bestand
+common.yaml	Type:::File, Path or App	Bestand, pad of app
+common.yaml	Type:::Form Auto Fill	Formulier automatisch invullen
+common.yaml	Type:::Image	Afbeelding
+common.yaml	Type:::Image Base64	Afbeelding Base64
+common.yaml	Type:::Link or Email	Link of e-mail
+common.yaml	Type:::Path	Pad
+common.yaml	Type:::Plain Text	Platte tekst
+common.yaml	Type:::Request	Verzoek
+common.yaml	Type:::Run Auto Fill	Automatisch invullen uitvoeren
+common.yaml	Type:::Secret	Geheim
+common.yaml	Type:::Separator	Scheidingslijn
+common.yaml	Type:::Shell Command	Shell-opdracht
+common.yaml	Type:::Template	Sjabloon
+common.yaml	Type:::Template Fill	Sjabloon invullen
+common.yaml	Type:::Text	Tekst
+common.yaml	Type:::Trim	Spaties bijsnijden
+common.yaml	Type:::Web Request (HTTP)	Webverzoek (HTTP)
+common.yaml	Type:::Web Scraper / Parser	Webscraper / parser
+common.yaml	TypeMenu:::Clip Type	Cliptype
+common.yaml	TypeMenu:::Code Snippet	Codefragment
+common.yaml	TypeMenu:::File, Path or App	Bestand, pad of app
+common.yaml	TypeMenu:::Form Auto Fill	Formulier automatisch invullen
+common.yaml	TypeMenu:::Image	Afbeelding
+common.yaml	TypeMenu:::Link or Email	Link of e-mail
+common.yaml	TypeMenu:::Link or File, Path or App	Link of bestand, pad of app
+common.yaml	TypeMenu:::Plain Text	Platte tekst
+common.yaml	TypeMenu:::Run, Execute	Uitvoeren
+common.yaml	TypeMenu:::Select Language	Taal selecteren
+common.yaml	TypeMenu:::Shell Command	Shell-opdracht
+common.yaml	TypeMenu:::Template	Sjabloon
+common.yaml	TypeMenu:::Template Fill	Sjabloon invullen
+common.yaml	TypeMenu:::Text Template	Tekstsjabloon
+common.yaml	TypeMenu:::Web Request (HTTP)	Webverzoek (HTTP)
+common.yaml	TypeMenu:::Web Scraper / Parser	Webscraper / parser
+common.yaml	UnPin All	Alles losmaken
+common.yaml	UnPin Selected	Selectie losmaken
+common.yaml	Unlock Application Screen	Applicatiescherm ontgrendelen
+common.yaml	Unlock Pro features	Pro-functies ontgrendelen
+common.yaml	Unlock Screen	Scherm ontgrendelen
+common.yaml	Unlock all features	Alle functies ontgrendelen
+common.yaml	Unsaved label	Niet-opgeslagen label
+common.yaml	Update Error	Updatefout
+common.yaml	Update history list	Geschiedenislijst bijwerken
+common.yaml	Updated	Bijgewerkt
+common.yaml	Upgrade to Pro	Upgraden naar Pro
+common.yaml	Use Passcode	Toegangscode gebruiken
+common.yaml	Use Password	Wachtwoord gebruiken
+common.yaml	Using <b>{{Clipboard}}</b> field, allows you to copy text to the clipboard, and it will be inserted into the template	Met het veld <b>{{Clipboard}}</b> kunt u tekst naar het klembord kopiëren, die dan in het sjabloon wordt ingevoegd
+common.yaml	Verify	Verifiëren
+common.yaml	Verify Current Password	Huidig wachtwoord verifiëren
+common.yaml	Verify Recovery Password	Herstelwachtwoord verifiëren
+common.yaml	Version	Versie
+common.yaml	View	Weergave
+common.yaml	View Edit	Bewerken in weergave
+common.yaml	Views:::Paste Menu	Plakmenu
+common.yaml	We apologize but you found a bug. Please report this issue to us and try again	Excuses, u hebt een fout gevonden. Meld dit probleem aan ons en probeer het opnieuw
+common.yaml	We couldn't confirm this file's safety. Failed ID3 tag verification and integrity check. MP3 files can potentially contain malware. Please be cautious.	We konden de veiligheid van dit bestand niet bevestigen. De verificatie van de ID3-tags en de integriteitscontrole zijn mislukt. Mp3-bestanden kunnen malware bevatten. Wees voorzichtig.
+common.yaml	Yes, activate	Ja, activeren
+common.yaml	chars	tekens
+common.yaml	contact us.	neem contact met ons op.
+common.yaml	found	gevonden
+common.yaml	if this error persists, try to restart the application or	als deze fout blijft optreden, start de applicatie dan opnieuw of
+common.yaml	lines	regels
+common.yaml	menu items in	menu-items in
+common.yaml	minutes	minuten
+common.yaml	only	alleen
+common.yaml	second	seconde
+common.yaml	seconds	seconden
+common.yaml	show less	minder tonen
+common2.yaml	Please select your preferred language	Kies uw voorkeurstaal
+common2.yaml	Start using PasteBar	Aan de slag met PasteBar
+common2.yaml	Submenus will move up one level after delete	Submenu's gaan na het verwijderen één niveau omhoog
+common2.yaml	Welcome to PasteBar	Welkom bij PasteBar
+contextMenus.yaml	Activate	Activeren
+contextMenus.yaml	Add Board	Bord toevoegen
+contextMenus.yaml	Add Clip	Clip toevoegen
+contextMenus.yaml	Add First Tab	Eerste tabblad toevoegen
+contextMenus.yaml	Add Item	Item toevoegen
+contextMenus.yaml	Add Link Card	Linkkaart toevoegen
+contextMenus.yaml	Add New	Nieuw toevoegen
+contextMenus.yaml	Add New After	Nieuw toevoegen na
+contextMenus.yaml	Add New Item	Nieuw item toevoegen
+contextMenus.yaml	Add Tab	Tabblad toevoegen
+contextMenus.yaml	Add to	Toevoegen aan
+contextMenus.yaml	Add to Menu	Toevoegen aan menu
+contextMenus.yaml	AddTo:::Add to Exclude and Delete	App uitsluiten en item verwijderen
+contextMenus.yaml	AddTo:::Add to Filter by Source	Filteren op deze app
+contextMenus.yaml	AddTo:::Add to Ignore	Toevoegen aan negeerlijst
+contextMenus.yaml	AddTo:::Clip on Board	Clip op bord
+contextMenus.yaml	AddTo:::Paste Menu	Plakmenu
+contextMenus.yaml	After	Na
+contextMenus.yaml	After Item	Na item
+contextMenus.yaml	Board Icon	Bordpictogram
+contextMenus.yaml	Clip Icon	Clippictogram
+contextMenus.yaml	Close Edit	Bewerken sluiten
+contextMenus.yaml	Close Rename	Naam wijzigen sluiten
+contextMenus.yaml	Close View	Weergave sluiten
+contextMenus.yaml	Collapse View	Weergave samenvouwen
+contextMenus.yaml	Copy & Paste	Kopiëren en plakken
+contextMenus.yaml	Copy To	Kopiëren naar
+contextMenus.yaml	CopyTo:::Board	Bord
+contextMenus.yaml	CopyTo:::Tab	Tabblad
+contextMenus.yaml	Custom Icon	Aangepast pictogram
+contextMenus.yaml	Delete Board	Bord verwijderen
+contextMenus.yaml	Delete Clip	Clip verwijderen
+contextMenus.yaml	Deselect	Deselecteren
+contextMenus.yaml	Detected Language	Gedetecteerde taal
+contextMenus.yaml	Down	Omlaag
+contextMenus.yaml	Edit Board	Bord bewerken
+contextMenus.yaml	Edit Clip	Clip bewerken
+contextMenus.yaml	Edit Image	Afbeelding bewerken
+contextMenus.yaml	Edit Label	Label bewerken
+contextMenus.yaml	Edit Tabs	Tabbladen bewerken
+contextMenus.yaml	Edit Value	Waarde bewerken
+contextMenus.yaml	End	Einde
+contextMenus.yaml	Expand View	Weergave uitvouwen
+contextMenus.yaml	Hide	Verbergen
+contextMenus.yaml	Hide Details	Details verbergen
+contextMenus.yaml	Hide Subtitle	Ondertitel verbergen
+contextMenus.yaml	Icon Type	Pictogramtype
+contextMenus.yaml	Icon Visibility	Zichtbaarheid pictogram
+contextMenus.yaml	Large View	Grote weergave
+contextMenus.yaml	Link To Clip	Koppeling naar clip
+contextMenus.yaml	Locate Clip	Naar clip gaan
+contextMenus.yaml	Locate Menu	Naar menu-item gaan
+contextMenus.yaml	Make Disabled	Uitschakelen
+contextMenus.yaml	Make Enabled	Inschakelen
+contextMenus.yaml	Make Inactive	Inactief maken
+contextMenus.yaml	Manage	Beheren
+contextMenus.yaml	Mask Secret	Geheim maskeren
+contextMenus.yaml	Menu is Not Active	Menu is niet actief
+contextMenus.yaml	Move Board To	Bord verplaatsen naar
+contextMenus.yaml	Move To	Verplaatsen naar
+contextMenus.yaml	MoveTo:::Board	Bord
+contextMenus.yaml	MoveTo:::Tab	Tabblad
+contextMenus.yaml	Note Icon	Notitiepictogram
+contextMenus.yaml	Note Icon Settings	Instellingen notitiepictogram
+contextMenus.yaml	Note Icon Types Book	Boek
+contextMenus.yaml	Note Icon Types File	Bestand
+contextMenus.yaml	Note Icon Types Message	Bericht
+contextMenus.yaml	Note Icon Types Notebook	Notitieboek
+contextMenus.yaml	Open Link in Browser	Link openen in browser
+contextMenus.yaml	Organize	Ordenen
+contextMenus.yaml	Organize Layout	Indeling ordenen
+contextMenus.yaml	Paste Delay	Plakvertraging
+contextMenus.yaml	Paste Menu	Plakmenu
+contextMenus.yaml	Pin	Vastzetten
+contextMenus.yaml	Position	Positie
+contextMenus.yaml	RESET	RESETTEN
+contextMenus.yaml	Remove Link Card	Linkkaart verwijderen
+contextMenus.yaml	Remove Star	Markering verwijderen
+contextMenus.yaml	Rename	Naam wijzigen
+contextMenus.yaml	Save as File	Opslaan als bestand
+contextMenus.yaml	Save as Image File	Opslaan als afbeeldingsbestand
+contextMenus.yaml	Save as Mp3	Opslaan als mp3
+contextMenus.yaml	Save as Mp3 File	Opslaan als mp3-bestand
+contextMenus.yaml	Save as Text File	Opslaan als tekstbestand
+contextMenus.yaml	Select	Selecteren
+contextMenus.yaml	Select Icon	Pictogram selecteren
+contextMenus.yaml	Separator	Scheidingslijn
+contextMenus.yaml	Show	Tonen
+contextMenus.yaml	Show Large View	Grote weergave tonen
+contextMenus.yaml	Show Note Icon	Notitiepictogram tonen
+contextMenus.yaml	Show Subtitle	Ondertitel tonen
+contextMenus.yaml	Star	Markeren
+contextMenus.yaml	Start	Begin
+contextMenus.yaml	UnPin	Losmaken
+contextMenus.yaml	UnPin Clip	Clip losmaken
+contextMenus.yaml	Unmask Secret	Geheim tonen
+contextMenus.yaml	Up	Omhoog
+contextMenus.yaml	Use Global Setting	Globale instelling gebruiken
+contextMenus.yaml	View	Weergave
+contextMenus.yaml	not a code	geen code
+dashboard.yaml	API Key	API-sleutel
+dashboard.yaml	API Key's Value	Waarde van API-sleutel
+dashboard.yaml	Add Auth	Authenticatie toevoegen
+dashboard.yaml	Add Clipboard Value	Klembordwaarde toevoegen
+dashboard.yaml	Add Custom	Aangepast toevoegen
+dashboard.yaml	Add Custom Field	Aangepast veld toevoegen
+dashboard.yaml	Add Delay Time	Wachttijd toevoegen
+dashboard.yaml	Add First Board	Eerste bord toevoegen
+dashboard.yaml	Add Form Field	Formulierveld toevoegen
+dashboard.yaml	Add Header	Header toevoegen
+dashboard.yaml	Add Key Press	Toetsaanslag toevoegen
+dashboard.yaml	Add Key Press After Paste	Toetsaanslag na plakken toevoegen
+dashboard.yaml	Add Link Card	Linkkaart toevoegen
+dashboard.yaml	Add Open URL	URL openen toevoegen
+dashboard.yaml	Add Output Template	Uitvoersjabloon toevoegen
+dashboard.yaml	Add Regex Match Group Filter	Filter voor regex-matchgroep toevoegen
+dashboard.yaml	Add Request Header	Request-header toevoegen
+dashboard.yaml	Add Response Filter	Antwoordfilter toevoegen
+dashboard.yaml	Add Scraping Rule	Scraping-regel toevoegen
+dashboard.yaml	Add Section	Sectie toevoegen
+dashboard.yaml	Add Tab	Tabblad toevoegen
+dashboard.yaml	Add Template Field	Sjabloonveld toevoegen
+dashboard.yaml	Add a Tab	Een tabblad toevoegen
+dashboard.yaml	Add field {{name}} into the template	Veld {{name}} toevoegen aan het sjabloon
+dashboard.yaml	Add image	Afbeelding toevoegen
+dashboard.yaml	Add note	Notitie toevoegen
+dashboard.yaml	Add to Board	Toevoegen aan bord
+dashboard.yaml	Add {{type}}	{{type}} toevoegen
+dashboard.yaml	All (No Limit)	Alle (geen limiet)
+dashboard.yaml	All field labels must be unique to ensure they are correctly used within the template.	Alle veldlabels moeten uniek zijn, zodat ze correct in het sjabloon worden gebruikt.
+dashboard.yaml	Are you sure you want to delete <strong>{{boardName}}</strong> board?	Weet u zeker dat u het bord <strong>{{boardName}}</strong> wilt verwijderen?
+dashboard.yaml	Are you sure you want to delete <strong>{{tabName}}</strong> tab?	Weet u zeker dat u het tabblad <strong>{{tabName}}</strong> wilt verwijderen?
+dashboard.yaml	Are you sure you want to delete?	Wilt u deze clip verwijderen?
+dashboard.yaml	Are you sure you want to remove image from the clip?	Weet u zeker dat u de afbeelding uit de clip wilt verwijderen?
+dashboard.yaml	Auth	Authenticatie
+dashboard.yaml	Auto update is Off	Automatisch bijwerken is uit
+dashboard.yaml	Basic Auth	Basisauthenticatie
+dashboard.yaml	Basic Password	Wachtwoord
+dashboard.yaml	Basic Username	Gebruikersnaam
+dashboard.yaml	Bearer Token	Bearer-token
+dashboard.yaml	Board Layout Height	Hoogte van bordindeling
+dashboard.yaml	Board Layout Split	Splitsing van bordindeling
+dashboard.yaml	Board Menu	Bordmenu
+dashboard.yaml	Board is Not Empty	Bord is niet leeg
+dashboard.yaml	Boards	Borden
+dashboard.yaml	Border Width	Randbreedte
+dashboard.yaml	CSS Selector	CSS-selector
+dashboard.yaml	Change Layout	Indeling wijzigen
+dashboard.yaml	Change color	Kleur wijzigen
+dashboard.yaml	Clear	Wissen
+dashboard.yaml	Clear All Fields	Alle velden wissen
+dashboard.yaml	Click To Add	Klik om toe te voegen
+dashboard.yaml	Clip Menu	Clipmenu
+dashboard.yaml	Clip Options	Clipopties
+dashboard.yaml	Clipboard	Klembord
+dashboard.yaml	Clips:::Clip Menu	Clipmenu
+dashboard.yaml	Close Edit	Bewerken sluiten
+dashboard.yaml	Command error	Opdrachtfout
+dashboard.yaml	Command:::error	fout
+dashboard.yaml	Command:::output	uitvoer
+dashboard.yaml	Common Fields	Algemene velden
+dashboard.yaml	Confirm Clear All Fields	Wissen van alle velden bevestigen
+dashboard.yaml	Confirm to remove Auth	Authenticatie verwijderen?
+dashboard.yaml	Confirm to remove filters	Filters verwijderen?
+dashboard.yaml	Confirm to remove headers	Headers verwijderen?
+dashboard.yaml	Confirm to remove rules	Bevestig het verwijderen van de regels
+dashboard.yaml	Copy Clip	Clip kopiëren
+dashboard.yaml	Create Board	Bord maken
+dashboard.yaml	Create Tab	Tabblad maken
+dashboard.yaml	Create tab	Tabblad maken
+dashboard.yaml	Delay	Vertraging
+dashboard.yaml	Delete Board	Bord verwijderen
+dashboard.yaml	Delete Clip	Clip verwijderen
+dashboard.yaml	Delete Tab	Tabblad verwijderen
+dashboard.yaml	Delete board	Bord verwijderen
+dashboard.yaml	Delete field	Veld verwijderen
+dashboard.yaml	Delete tab	Tabblad verwijderen
+dashboard.yaml	Detect Template Fields	Sjabloonvelden detecteren
+dashboard.yaml	Detect for Template Fields	Detecteren op sjabloonvelden
+dashboard.yaml	Disabled field {{name}}	Uitgeschakeld veld {{name}}
+dashboard.yaml	Disabled field {{name}} has been found in the template	Uitgeschakeld veld {{name}} is gevonden in het sjabloon
+dashboard.yaml	Done Create Clip	Klaar met clip maken
+dashboard.yaml	Done Edit	Klaar met bewerken
+dashboard.yaml	Done Edit Tabs	Klaar met tabbladen bewerken
+dashboard.yaml	Done Organize	Klaar met ordenen
+dashboard.yaml	Drag & Drop Path	Pad slepen en neerzetten
+dashboard.yaml	Drop To Add	Hier toevoegen
+dashboard.yaml	Drop image file here, or use a separate window for drag and drop.	Zet het afbeeldingsbestand hier neer, of gebruik een apart venster om te slepen en neer te zetten.
+dashboard.yaml	Drop to Pin	Hier vastzetten
+dashboard.yaml	Edit Note	Notitie bewerken
+dashboard.yaml	Edit Template	Sjabloon bewerken
+dashboard.yaml	Edit subtitle	Ondertitel bewerken
+dashboard.yaml	Edit tab name	Naam van tabblad bewerken
+dashboard.yaml	Enable / Disable	Inschakelen / Uitschakelen
+dashboard.yaml	Enable / Disable URL Open	URL openen in- / uitschakelen
+dashboard.yaml	Enter Label	Voer label in
+dashboard.yaml	Enter URL	Voer URL in
+dashboard.yaml	Enter board subtitle or description	Voer een ondertitel of beschrijving voor het bord in
+dashboard.yaml	Enter board title	Bordtitel
+dashboard.yaml	Enter clip name	Voer een clipnaam in
+dashboard.yaml	Enter clip note	Voer een clipnotitie in
+dashboard.yaml	Enter code	Voer code in
+dashboard.yaml	Enter credit card number	Voer creditcardnummer in
+dashboard.yaml	Enter default value	Voer standaardwaarde in
+dashboard.yaml	Enter field value	Voer veldwaarde in
+dashboard.yaml	Enter full path to file, folder or application	Voer het volledige pad naar een bestand, map of applicatie in
+dashboard.yaml	Enter regex for output filer	Voer een regex in voor het uitvoerfilter
+dashboard.yaml	Enter request url	Voer de request-URL in
+dashboard.yaml	Enter secret value	Voer geheime waarde in
+dashboard.yaml	Enter section label	Voer sectielabel in
+dashboard.yaml	Enter select option	Voer keuzeoptie in
+dashboard.yaml	Enter tab name	Tabbladnaam
+dashboard.yaml	Enter template or drag from history	Voer een sjabloon in of sleep uit de geschiedenis
+dashboard.yaml	Enter template value	Voer de sjabloonwaarde in
+dashboard.yaml	Enter value or drag from history	Voer een waarde in of sleep uit de geschiedenis
+dashboard.yaml	Enter web link or email	Voer een weblink of e-mailadres in
+dashboard.yaml	Error	Fout
+dashboard.yaml	Errors:::No fields found in the template.	Geen velden gevonden in het sjabloon.
+dashboard.yaml	Errors:::Please fix output template or confirm to save as is.	Herstel het uitvoersjabloon of bevestig om het zo op te slaan.
+dashboard.yaml	Errors:::Please fix template fields or confirm to save as is.	Herstel de sjabloonvelden of bevestig om het zo op te slaan.
+dashboard.yaml	Errors:::Please fix the problem or confirm to save as is.	Herstel het probleem of bevestig om het zo op te slaan.
+dashboard.yaml	Errors:::Please verify your link for any errors, or confirm to save as is.	Controleer uw link op fouten, of bevestig om het zo op te slaan.
+dashboard.yaml	Errors:::Please verify your path for any errors, or confirm to save as is.	Controleer uw pad op fouten, of bevestig om het zo op te slaan.
+dashboard.yaml	Errors:::Your command runs with errors, confirm you want to save as is.	Uw opdracht geeft fouten. Bevestig dat u het toch zo wilt opslaan.
+dashboard.yaml	Errors:::Your request has filters error, confirm you want to save as is.	Uw verzoek bevat filterfouten. Bevestig dat u het toch zo wilt opslaan.
+dashboard.yaml	Errors:::Your request runs with errors, confirm you want to save as is.	Bij het uitvoeren van uw verzoek zijn fouten opgetreden. Bevestig dat u het toch zo wilt opslaan.
+dashboard.yaml	Errors:::Your template has errors, confirm you want to save as is.	Uw sjabloon bevat fouten. Bevestig dat u het toch zo wilt opslaan.
+dashboard.yaml	FILTERED_TYPES:::Dot Path	Puntpad
+dashboard.yaml	FILTERED_TYPES:::JSON Path	JSON-pad
+dashboard.yaml	FILTERED_TYPES:::RegEx Replace	RegEx vervangen
+dashboard.yaml	FILTERED_TYPES:::Remove Quotes	Aanhalingstekens verwijderen
+dashboard.yaml	Field	Veld
+dashboard.yaml	Field Options	Veldopties
+dashboard.yaml	Field {{name}} has been found in the template	Veld {{name}} is gevonden in het sjabloon
+dashboard.yaml	Fields Value	Veldwaarden
+dashboard.yaml	File, folder or app path does not exist	Pad naar bestand, map of app bestaat niet
+dashboard.yaml	File, folder or app path is valid	Pad naar bestand, map of app is geldig
+dashboard.yaml	File, folder or app path might not be valid	Pad naar bestand, map of app is mogelijk ongeldig
+dashboard.yaml	Fill Template	Sjabloon invullen
+dashboard.yaml	Filter Type	Filtertype
+dashboard.yaml	Filter's Value	Filterwaarde
+dashboard.yaml	Filtered	Gefilterd
+dashboard.yaml	Filtered Response	Gefilterd antwoord
+dashboard.yaml	Filters	Filters
+dashboard.yaml	Find in Clip	Zoeken in clip
+dashboard.yaml	Find in clip	Zoeken in clip
+dashboard.yaml	Find in history	Zoeken in geschiedenis
+dashboard.yaml	First Only	Alleen eerste
+dashboard.yaml	Flex Layout	Flex-indeling
+dashboard.yaml	Form Fields	Formuliervelden
+dashboard.yaml	Found {{foundCount}} results	{{foundCount}} resultaten gevonden
+dashboard.yaml	Full	Volledig
+dashboard.yaml	Full Body Response	Volledige body van antwoord
+dashboard.yaml	General Fields	Algemene velden
+dashboard.yaml	Grid Layout	Rasterindeling
+dashboard.yaml	Hide Label	Label verbergen
+dashboard.yaml	History capture is off	Geschiedenisopname staat uit
+dashboard.yaml	Key Press	Toetsaanslag
+dashboard.yaml	Key Press After	Toetsaanslag achteraf
+dashboard.yaml	Key Press After Paste	Toetsaanslag na plakken
+dashboard.yaml	Key Press After Paste: {{keyPress}}	Toetsaanslag na plakken: {{keyPress}}
+dashboard.yaml	Label Left	Label links
+dashboard.yaml	Label Offset	Labelverschuiving
+dashboard.yaml	Label Top	Label boven
+dashboard.yaml	Label on Left	Label links
+dashboard.yaml	Last Only	Alleen laatste
+dashboard.yaml	Last run	Laatst uitgevoerd
+dashboard.yaml	Last update	Laatst bijgewerkt
+dashboard.yaml	Layout Max Width	Maximale breedte van indeling
+dashboard.yaml	Limit	Limiet
+dashboard.yaml	Mask to hide clipboard value in preview	Maskeren om de klembordwaarde in het voorbeeld te verbergen
+dashboard.yaml	Move Clip	Clip verplaatsen
+dashboard.yaml	Moved Clips Panel	Paneel met verplaatste clips
+dashboard.yaml	New Board	Nieuw bord
+dashboard.yaml	New Clip	Nieuwe clip
+dashboard.yaml	No Boards	Geen borden
+dashboard.yaml	No Clipboard History	Geen klembordgeschiedenis
+dashboard.yaml	No Tabs or Boards	Geen tabbladen of borden
+dashboard.yaml	No body returned for response	Geen body ontvangen in het antwoord
+dashboard.yaml	Number of columns	Aantal kolommen
+dashboard.yaml	Open URL Disable / Enable	URL openen uit- / inschakelen
+dashboard.yaml	Output Template	Uitvoersjabloon
+dashboard.yaml	Panel for moved or copied items from other tabs	Paneel voor items die vanuit andere tabbladen zijn verplaatst of gekopieerd
+dashboard.yaml	Please confirm to save as is.	Bevestig om het zo op te slaan.
+dashboard.yaml	Press	Druk op
+dashboard.yaml	RETURN_POSITION_TYPES:::All	Alle
+dashboard.yaml	RETURN_POSITION_TYPES:::First Only	Alleen eerste
+dashboard.yaml	RETURN_POSITION_TYPES:::Last Only	Alleen laatste
+dashboard.yaml	RULES_TYPES:::CSS Selector	CSS-selector
+dashboard.yaml	RULES_TYPES:::RegEx Find	RegEx zoeken
+dashboard.yaml	RULES_TYPES:::RegEx Group Match	RegEx-groepmatch
+dashboard.yaml	RULES_TYPES:::RegEx Match	RegEx-match
+dashboard.yaml	RULES_TYPES:::RegEx Replace	RegEx vervangen
+dashboard.yaml	RegEx Find	RegEx zoeken
+dashboard.yaml	RegEx Match	RegEx-match
+dashboard.yaml	RegEx Match Group	RegEx-matchgroep
+dashboard.yaml	RegEx Replace	RegEx vervangen
+dashboard.yaml	Regex Match Group Filter	Filter voor regex-matchgroep
+dashboard.yaml	Remove	Verwijderen
+dashboard.yaml	Remove Open URL	URL openen verwijderen
+dashboard.yaml	Remove all double quotes	Alle dubbele aanhalingstekens verwijderen
+dashboard.yaml	Remove headers	Headers verwijderen
+dashboard.yaml	Remove image	Afbeelding verwijderen
+dashboard.yaml	Rename	Naam wijzigen
+dashboard.yaml	Replace Value	Waarde vervangen
+dashboard.yaml	Request error	Verzoek mislukt
+dashboard.yaml	Request url is valid	Request-URL is geldig
+dashboard.yaml	Request url might not be valid	Request-URL is mogelijk ongeldig
+dashboard.yaml	Reset to Defaults	Standaardwaarden herstellen
+dashboard.yaml	Response Filters	Antwoordfilters
+dashboard.yaml	Result	Resultaat
+dashboard.yaml	Return Count Limit	Limiet voor aantal resultaten
+dashboard.yaml	Return Result As	Resultaat teruggeven als
+dashboard.yaml	Return Type	Teruggavetype
+dashboard.yaml	ReturnSeparator:::Comma	Komma
+dashboard.yaml	ReturnSeparator:::New Line	Nieuwe regel
+dashboard.yaml	ReturnSeparator:::Pipe	Verticale streep
+dashboard.yaml	ReturnSeparator:::Semicolon	Puntkomma
+dashboard.yaml	ReturnSeparator:::Space	Spatie
+dashboard.yaml	ReturnSeparator:::Tab	Tab
+dashboard.yaml	ReturnType:::Array	Array
+dashboard.yaml	ReturnType:::Text	Tekst
+dashboard.yaml	SEPARATOR_TYPES:::Comma (,)	Komma (,)
+dashboard.yaml	SEPARATOR_TYPES:::New Line (\n)	Nieuwe regel (\n)
+dashboard.yaml	SEPARATOR_TYPES:::Pipe (	Verticale streep (|)
+dashboard.yaml	SEPARATOR_TYPES:::Semicolon (;)	Puntkomma (;)
+dashboard.yaml	SEPARATOR_TYPES:::Space (' ')	Spatie (' ')
+dashboard.yaml	Save as Defaults	Opslaan als standaard
+dashboard.yaml	Scan for Template Fields	Scannen op sjabloonvelden
+dashboard.yaml	Scrapping Rules	Scraping-regels
+dashboard.yaml	Select Color	Kleur selecteren
+dashboard.yaml	Select Default Option	Standaardoptie selecteren
+dashboard.yaml	Select Option	Optie selecteren
+dashboard.yaml	Select Options	Opties selecteren
+dashboard.yaml	Show Label	Label tonen
+dashboard.yaml	Special Field	Speciaal veld
+dashboard.yaml	Subtitle	Ondertitel
+dashboard.yaml	Tab	Tabblad
+dashboard.yaml	Tab is Not Empty	Tabblad is niet leeg
+dashboard.yaml	Tabs Menu	Tabbladmenu
+dashboard.yaml	Template	Sjabloon
+dashboard.yaml	Template Edit	Sjabloon bewerken
+dashboard.yaml	Template Fields	Sjabloonvelden
+dashboard.yaml	Template should have⠀<b>{{output}}</b>⠀placeholder.	Het sjabloon moet de plaatshouder⠀<b>{{output}}</b>⠀bevatten.
+dashboard.yaml	Test Request	Verzoek testen
+dashboard.yaml	Test Run	Testuitvoering
+dashboard.yaml	Text	Tekst
+dashboard.yaml	Text Separator	Tekstscheidingsteken
+dashboard.yaml	This action cannot be undone.	Deze actie kan niet ongedaan worden gemaakt.
+dashboard.yaml	This field allows to insert text from clipboard	Met dit veld kunt u tekst van het klembord invoegen
+dashboard.yaml	Too long	Te lang
+dashboard.yaml	Too short	Te kort
+dashboard.yaml	Turn On auto update	Automatisch bijwerken inschakelen
+dashboard.yaml	Turn on history capture	Vastleggen van geschiedenis inschakelen
+dashboard.yaml	Type:::Command	Opdracht
+dashboard.yaml	Type:::Request	Verzoek
+dashboard.yaml	Unsaved name	Niet-opgeslagen naam
+dashboard.yaml	Unsaved note	Niet-opgeslagen notitie
+dashboard.yaml	Unsaved subtitle	Niet-opgeslagen ondertitel
+dashboard.yaml	Unsaved title	Niet-opgeslagen titel
+dashboard.yaml	Update Link Card	Linkkaart bijwerken
+dashboard.yaml	Use double curly brackets for {{field name}}. Use {{clipboard}} to add current clipboard value.	Gebruik dubbele accolades voor {{field name}}. Gebruik {{clipboard}} om de huidige klembordwaarde toe te voegen.
+dashboard.yaml	Value	Waarde
+dashboard.yaml	Values	Waarden
+dashboard.yaml	Vertical Split	Verticale splitsing
+dashboard.yaml	We need to open a new window where you can drag & drop file, path or application.	We moeten een nieuw venster openen waarin u een bestand, pad of applicatie kunt slepen en neerzetten.
+dashboard.yaml	Web Link or Email might not be valid	Weblink of e-mail is mogelijk ongeldig
+dashboard.yaml	Web or Email link is valid	Web- of e-maillink is geldig
+dashboard.yaml	Website URL	Website-URL
+dashboard.yaml	Website URL is valid	Website-URL is geldig
+dashboard.yaml	Website URL might not be valid	Website-URL is mogelijk ongeldig
+dashboard.yaml	Wrap output using {{output}} placeholder	Uitvoer omsluiten met de plaatshouder {{output}}
+dashboard.yaml	You have no rules added	U hebt geen regels toegevoegd
+dashboard.yaml	You'll need to clear this board of all clips and subboards before it can be deleted.	U moet alle clips en subborden van dit bord verwijderen voordat het kan worden verwijderd.
+dashboard.yaml	You'll need to clear this tab of all boards before it can be deleted.	U moet alle borden van dit tabblad verwijderen voordat het kan worden verwijderd.
+dashboard.yaml	filled template	ingevuld sjabloon
+dashboard.yaml	new clips	nieuwe clips
+dashboard.yaml	template	sjabloon
+dashboard.yaml	{{count}} fields found in template but missing from fields definition.	{{count}} velden gevonden in het sjabloon maar ontbreken in de velddefinities.
+dashboard.yaml	{{count}} fields found in template but missing from fields definition._one	{{count}} veld gevonden in het sjabloon maar ontbreekt in de velddefinities.
+dashboard.yaml	{{count}} fields found in template but missing from fields definition._other	{{count}} velden gevonden in het sjabloon maar ontbreken in de velddefinities.
+dashboard.yaml	{{count}} fields not found in the template._one	{{count}} veld niet gevonden in het sjabloon.
+dashboard.yaml	{{count}} fields not found in the template._other	{{count}} velden niet gevonden in het sjabloon.
+dashboard.yaml	{{type}} Field	{{type}}-veld
+dashboard.yaml	{{type}} field	{{type}}-veld
+help.yaml	Add Menu Item	Menu-item toevoegen
+help.yaml	App Guided Tours	Rondleidingen door de app
+help.yaml	Backup and Restore Settings	Instellingen voor back-up en herstel
+help.yaml	Board Panel	Bordpaneel
+help.yaml	Board Panel Header	Koptekst van bordpaneel
+help.yaml	Boards and Clips	Borden en clips
+help.yaml	Boards and Clips Tour	Rondleiding borden en clips
+help.yaml	Clipboard History	Klembordgeschiedenis
+help.yaml	Clipboard History Item	Item uit klembordgeschiedenis
+help.yaml	Clipboard History Panel	Paneel klembordgeschiedenis
+help.yaml	Clipboard History Settings	Instellingen klembordgeschiedenis
+help.yaml	Clipboard History Tour	Rondleiding klembordgeschiedenis
+help.yaml	Close Main Window	Hoofdvenster sluiten
+help.yaml	Collections Menu	Collectiemenu
+help.yaml	Congratulations! You have finished <strong>all the tours</strong> and now ready to make the most of PasteBar's features. Remember, all tours always available from the <strong>Help > App Guided Tours</strong> menu in the navbar.	Gefeliciteerd! U hebt <strong>alle rondleidingen</strong> voltooid en bent nu klaar om alles uit de functies van PasteBar te halen. Alle rondleidingen zijn altijd beschikbaar via het menu <strong>Help > Rondleidingen door de app</strong> in de navigatiebalk.
+help.yaml	Contact Us Form	Contactformulier
+help.yaml	Create Dashboard Items	Dashboarditems maken
+help.yaml	Dashboard Panel	Dashboardpaneel
+help.yaml	Dashboard Tabs	Dashboardtabbladen
+help.yaml	Done	Klaar
+help.yaml	Feature Highlights	Functie-uitlichting
+help.yaml	Feel free to explore the app on your own. If you need help or want to access the tours later, you can always find them in the <strong>Help > App Guided Tours</strong> menu in the navigation bar.	Verken de app gerust zelf. Als u hulp nodig hebt of de rondleidingen later wilt bekijken, vindt u ze altijd in het menu <strong>Help > Rondleidingen door de app</strong> in de navigatiebalk.
+help.yaml	Find Menu Items	Menu-items zoeken
+help.yaml	Find a Setting	Een instelling zoeken
+help.yaml	Find and Filter History	Geschiedenis doorzoeken en filteren
+help.yaml	Global Search	Globaal zoeken
+help.yaml	Got It	Begrepen
+help.yaml	Great job! You have completed this tour. Ready to see more? Click <i>Skip</i> if you want to explore on your own. All tours always available from the <strong>Help > App Guided Tours</strong> menu in the navbar.	Goed gedaan! U hebt deze rondleiding voltooid. Wilt u meer zien? Klik op <i>Overslaan</i> als u zelf op verkenning wilt gaan. Alle rondleidingen zijn altijd beschikbaar via het menu <strong>Help > Rondleidingen door de app</strong> in de navigatiebalk.
+help.yaml	Guided Tours Options	Opties voor rondleidingen
+help.yaml	Help Menu	Helpmenu
+help.yaml	History Selected Items Menu	Menu voor geselecteerde geschiedenisitems
+help.yaml	History/Menu Navigation Tabs	Navigatietabbladen geschiedenis/menu
+help.yaml	Learn About TalkBar	Meer over TalkBar
+help.yaml	Let's get started	Laten we beginnen
+help.yaml	Manage Collections Settings	Instellingen collecties beheren
+help.yaml	Manage Paste Menu Panel	Plakmenupaneel beheren
+help.yaml	Mark All Completed	Alles als voltooid markeren
+help.yaml	Maybe Later	Misschien later
+help.yaml	Menu Item	Menu-item
+help.yaml	Menu Item Tree	Menuboom
+help.yaml	Navigation Bar	Navigatiebalk
+help.yaml	Navigation Bar Menu	Menu van navigatiebalk
+help.yaml	Navigation Bar Tour	Rondleiding navigatiebalk
+help.yaml	Next	Volgende
+help.yaml	Next Tour	Volgende rondleiding
+help.yaml	Paste Menu	Plakmenu
+help.yaml	Paste Menu Panel	Plakmenupaneel
+help.yaml	Paste Menu Tour	Rondleiding plakmenu
+help.yaml	Paste Menu View	Plakmenuweergave
+help.yaml	PasteBar Menu	PasteBar-menu
+help.yaml	PasteBar Settings	PasteBar-instellingen
+help.yaml	PasteBar Settings Tour	Rondleiding PasteBar-instellingen
+help.yaml	PasteBar Tour	PasteBar-rondleiding
+help.yaml	Previous	Vorige
+help.yaml	Priority Support	Prioriteitsondersteuning
+help.yaml	Reset All Tours	Alle rondleidingen resetten
+help.yaml	Resizable Panel View	Aanpasbare paneelweergave
+help.yaml	Return to the Main Screen	Terug naar het hoofdscherm
+help.yaml	Saved Clip Item	Opgeslagen clip
+help.yaml	Security Settings	Beveiligingsinstellingen
+help.yaml	Selected Items Paste Menu	Plakmenu voor geselecteerde items
+help.yaml	Skip	Overslaan
+help.yaml	Skip All Tours	Alle rondleidingen overslaan
+help.yaml	Skip Tour	Rondleiding overslaan
+help.yaml	Skip Update	Update overslaan
+help.yaml	Start	Starten
+help.yaml	Start Next Tour	Volgende rondleiding
+help.yaml	Start Tour	Starten
+help.yaml	Support and Feedback	Ondersteuning en feedback
+help.yaml	Tabs and Layout Menu	Menu tabbladen en indeling
+help.yaml	Title on Popover	Titel op pop-up
+help.yaml	Toggle History Window	Geschiedenisvenster tonen/verbergen
+help.yaml	Toggle Inactive Menu Items	Inactieve menu-items tonen/verbergen
+help.yaml	Toggle Pinned Board	Vastgezet bord tonen/verbergen
+help.yaml	Tour Completed	Rondleiding voltooid
+help.yaml	Tour Skipped	Rondleiding overgeslagen
+help.yaml	Tour completed	Rondleiding voltooid
+help.yaml	Tour skipped	Rondleiding overgeslagen
+help.yaml	User Preferences	Gebruikersvoorkeuren
+help.yaml	View Menu	Menu Weergave
+help.yaml	Welcome to Paste Menu	Welkom bij het plakmenu
+help.yaml	Welcome to PasteBar	Welkom bij PasteBar
+help.yaml	Welcome to PasteBar Settings	Welkom bij de PasteBar-instellingen
+help.yaml	WelcomeBody	Maak uw kopieer- en plakwerk eenvoudiger met PasteBar! Deze rondleiding laat u de belangrijkste functies zien en hoe u het meeste uit de app haalt. Laten we beginnen met het paneel klembordgeschiedenis.
+help.yaml	WelcomeDescription	Bedankt dat u voor onze applicatie hebt gekozen om uw kopieer- en plakwerk te vereenvoudigen en meer uit het klembord te halen. Om u op weg te helpen en het meeste uit de functies van PasteBar te halen, nodigen we u uit voor een korte rondleiding door de app.
+help.yaml	WelcomeTour	Laten we beginnen met het paneel klembordgeschiedenis.
+help.yaml	WelcomeTourCanSkip	U kunt ook de <i>rondleiding overslaan</i> als u liever zelf op verkenning gaat. Alle rondleidingen zijn altijd beschikbaar via het menu <strong>Help > Rondleidingen door de app</strong> in de navigatiebalk.
+help.yaml	WelcomeTourDescription	Volg een rondleiding door dit deel van de applicatie om de functies en mogelijkheden te leren kennen.
+help.yaml	What's New in PasteBar	Nieuw in PasteBar
+help.yaml	What's New in {{version}}	Nieuw in {{version}}
+help.yaml	WhatsNewTourDescription	PasteBar is bijgewerkt. Wilt u een korte rondleiding langs de nieuwe functies?
+help.yaml	WhatsNewTourEnded	U kunt deze rondleiding opnieuw starten via het menu Help > Rondleidingen door de app.
+help.yaml	You have completed the tour	U hebt de rondleiding voltooid
+history.yaml	Do you want to remove all recent clipboard history older than {{olderThen}} {{durationType}}	Wilt u de klembordgeschiedenis van de afgelopen {{olderThen}} {{durationType}} wissen?
+history.yaml	Enable Capture History	Geschiedenis vastleggen
+history.yaml	Enable Image Capture	Afbeeldingen vastleggen
+history.yaml	{{isAll}} Clipboard History	Klembordgeschiedenis – {{isAll}}
+menus.yaml	Add First Item	Eerste item toevoegen
+menus.yaml	Add Item	Item toevoegen
+menus.yaml	Add item	Item toevoegen
+menus.yaml	Are you sure you want to remove image from the menu?	Weet u zeker dat u de afbeelding uit het menu wilt verwijderen?
+menus.yaml	Clip value can't edit	Clipwaarde kan niet worden bewerkt
+menus.yaml	Close Edit	Bewerken sluiten
+menus.yaml	Create Menu	Menu aanmaken
+menus.yaml	Delete Menu	Menu verwijderen
+menus.yaml	Disabled Item	Uitgeschakeld item
+menus.yaml	Disabled Menu	Uitgeschakeld menu
+menus.yaml	Drag items to reorder, double click to rename	Sleep om te ordenen, dubbelklik om te hernoemen
+menus.yaml	Enter menu label	Voer een menulabel in
+menus.yaml	Find in menu	Zoeken in menu
+menus.yaml	Link to Clip	Koppeling naar clip
+menus.yaml	Menu Item	Menu-item
+menus.yaml	Menu Options	Menu-opties
+menus.yaml	Menu Type	Menutype
+menus.yaml	Menu is a link to Clip. You can't edit the label directly	Menu is een koppeling naar een clip. U kunt het label niet direct bewerken
+menus.yaml	Menu is a link to a clip	Menu is een koppeling naar een clip
+menus.yaml	Menu is link to a clip and cannot be renamed. Please rename its linked clip.	Menu is een koppeling naar een clip en kan niet worden hernoemd. Hernoem de gekoppelde clip.
+menus.yaml	Menu label cannot be empty.	Menulabel mag niet leeg zijn.
+menus.yaml	Menu label is too long. Max length is	Menulabel is te lang. Maximale lengte is
+menus.yaml	New Disabled Menu	Nieuw uitgeschakeld menu
+menus.yaml	New Menu	Nieuw menu
+menus.yaml	New Submenu	Nieuw submenu
+menus.yaml	No Menu Items	Geen menu-items
+menus.yaml	No {{hasActive}} menu items in	Geen {{hasActive}} menu-items in
+menus.yaml	Select item to add a menu after	Selecteer het item waarna een menu moet worden toegevoegd
+menus.yaml	Separator	Scheidingslijn
+menus.yaml	Toggle inactive menu items	Inactieve menu-items tonen/verbergen
+menus.yaml	active	actieve
+menus.yaml	menu items in	menu-items in
+navbar.yaml	Attach History	Geschiedenis koppelen
+navbar.yaml	Audio Player	Audiospeler
+navbar.yaml	Close History	Geschiedenis sluiten
+navbar.yaml	Close Main Window	Hoofdvenster sluiten
+navbar.yaml	Color Theme	Kleurthema
+navbar.yaml	GlobalSearch:::Auto Close on Copy & Paste	Automatisch sluiten na kopiëren en plakken
+navbar.yaml	GlobalSearch:::Excludes clip or menu values	Zonder clip- of menuwaarden
+navbar.yaml	GlobalSearch:::Nothing found in boards.	Niets gevonden in borden.
+navbar.yaml	GlobalSearch:::Nothing found in clips, boards or menus.	Niets gevonden in clips, borden of menu's.
+navbar.yaml	GlobalSearch:::Nothing found in clips.	Niets gevonden in clips.
+navbar.yaml	GlobalSearch:::Nothing found in menus.	Niets gevonden in menu's.
+navbar.yaml	GlobalSearch:::Press / key to search	Druk op / om te zoeken
+navbar.yaml	GlobalSearch:::Search Name or Label Only	Alleen naam of label doorzoeken
+navbar.yaml	GlobalSearch:::Search Options	Zoekopties
+navbar.yaml	GlobalSearch:::Type what you looking for	Typ wat u zoekt
+navbar.yaml	Hide Title Bar	Titelbalk verbergen
+navbar.yaml	Lock	Vergrendelen
+navbar.yaml	Lock App Screen	App-scherm vergrendelen
+navbar.yaml	Lock Screen	Scherm vergrendelen
+navbar.yaml	Open PasteBar	PasteBar openen
+navbar.yaml	Options	Opties
+navbar.yaml	Player	Speler
+navbar.yaml	Show Always on Top	Altijd op de voorgrond
+navbar.yaml	Show Both Panels	Beide panelen tonen
+navbar.yaml	Show Clips Panel Only	Alleen clippaneel tonen
+navbar.yaml	Show Collections Name	Collectienaam tonen
+navbar.yaml	Show History Panel Only	Alleen geschiedenispaneel tonen
+navbar.yaml	Swap Panels Layout	Panelen omwisselen
+navbar.yaml	View	Weergave
+navbar.yaml	Window:::Attach History Window	Geschiedenisvenster koppelen
+navbar.yaml	Window:::Attach Window	Venster koppelen
+navbar.yaml	Window:::Close Window	Venster sluiten
+navbar.yaml	Window:::Maximize Window	Venster maximaliseren
+navbar.yaml	Window:::Minimize Window	Venster minimaliseren
+navbar.yaml	Window:::Pin Window	Venster vastzetten
+navbar.yaml	Window:::UnPin Window	Venster losmaken
+pinned.yaml	Hide Pinned	Vastgezet bord verbergen
+pinned.yaml	Show Pinned	Vastgezet bord tonen
+settings.yaml	<strong>{{screenLockPassCodeLength}}</strong> digits passcode is set.	Toegangscode van <strong>{{screenLockPassCodeLength}}</strong> cijfers is ingesteld.
+settings.yaml	Activation Success	Activering gelukt
+settings.yaml	Add a star to the copied text when you copy it twice within 1 second. This allows you to quickly add copied text or links to your favorites and easily find it in the clipboard history.	Markeer de gekopieerde tekst wanneer u deze binnen 1 seconde twee keer kopieert. Zo voegt u gekopieerde tekst of links snel toe aan uw favorieten en vindt u ze eenvoudig terug in de klembordgeschiedenis.
+settings.yaml	Add an unlimited number of tabs within each collection for better organization and easy access.	Voeg een onbeperkt aantal tabbladen toe binnen elke collectie voor een betere ordening en snelle toegang.
+settings.yaml	Add an unlimited number of tabs within each collection for better organization and easy access.                                	Voeg een onbeperkt aantal tabbladen toe binnen elke collectie voor een betere ordening en snelle toegang.                                
+settings.yaml	Advanced settings	Geavanceerde instellingen
+settings.yaml	Already Active	Al actief
+settings.yaml	An error occurred during directory processing.	Er is een fout opgetreden bij het verwerken van de map.
+settings.yaml	An error occurred during directory selection or setup.	Er is een fout opgetreden bij het selecteren of instellen van de map.
+settings.yaml	Application Auto Start	Automatisch starten
+settings.yaml	Application Color Theme	Kleurthema van de applicatie
+settings.yaml	Application UI Color Theme	Kleurthema van de interface
+settings.yaml	Application UI Fonts Scale	Lettergrootte van de interface
+settings.yaml	Application UI Language	Taal van de interface
+settings.yaml	Applications listed below will not have their copy to clipboard action captured in clipboard history. Case insensitive.	Van de onderstaande applicaties wordt het kopiëren naar het klembord niet vastgelegd in de klembordgeschiedenis. Niet hoofdlettergevoelig.
+settings.yaml	Apply and Restart	Toepassen en opnieuw starten
+settings.yaml	Are you sure you want to go back to the default data folder? This will remove the custom location setting.	Weet u zeker dat u wilt teruggaan naar de standaard gegevensmap? Hiermee wordt de instelling voor de aangepaste locatie verwijderd.
+settings.yaml	Are you sure you want to revert to the default database location? The application will restart.	Weet u zeker dat u wilt teruggaan naar de standaardlocatie van de database? De applicatie wordt opnieuw gestart.
+settings.yaml	Are you sure you want to set "{{path}}" as the new data folder? The application will restart.	Weet u zeker dat u "{{path}}" als nieuwe gegevensmap wilt instellen? De applicatie wordt opnieuw gestart.
+settings.yaml	Are you sure you want to {{operation}} the database to "{{path}}"? The application will restart.	Weet u zeker dat u de database naar "{{path}}" wilt {{operation}}? De applicatie wordt opnieuw gestart.
+settings.yaml	Auto Disable History Capture when Screen Unlocked	Vastleggen van geschiedenis automatisch uitschakelen wanneer het scherm ontgrendeld is
+settings.yaml	Auto Lock Application Screen on User Inactivity	Applicatiescherm automatisch vergrendelen bij inactiviteit
+settings.yaml	Auto Lock Screen on User Inactivity	Scherm automatisch vergrendelen bij inactiviteit
+settings.yaml	Auto Lock the Screen on User Inactivity	Het scherm automatisch vergrendelen bij inactiviteit
+settings.yaml	Auto Masking Words List	Lijst met woorden om automatisch te maskeren
+settings.yaml	Auto update on capture	Automatisch bijwerken bij vastleggen
+settings.yaml	Auto-Clear Settings	Instellingen voor automatisch wissen
+settings.yaml	Auto-Generate Link Card Preview	Linkkaartvoorbeeld automatisch maken
+settings.yaml	Auto-Preview Link on Hover	Linkvoorbeeld automatisch tonen bij aanwijzen
+settings.yaml	Auto-Star on Double Copy	Automatisch markeren bij dubbel kopiëren
+settings.yaml	Auto-Trim Spaces on Capture	Spaties automatisch bijsnijden bij vastleggen
+settings.yaml	Auto-Update on Capture	Automatisch bijwerken bij vastleggen
+settings.yaml	Auto-delete clipboard history after	Klembordgeschiedenis automatisch verwijderen na
+settings.yaml	Automatically create link card preview in the clipboard history. This allows to quickly view website details without opening or pasting the link.	Maak automatisch een linkkaartvoorbeeld in de klembordgeschiedenis. Zo ziet u snel de details van een website zonder de link te openen of te plakken.
+settings.yaml	Back	Terug
+settings.yaml	Capture History	Geschiedenis vastleggen
+settings.yaml	Capture History Text Length Limits	Tekstlengtelimieten voor vastleggen van geschiedenis
+settings.yaml	Change Custom Data Folder...	Aangepaste gegevensmap wijzigen...
+settings.yaml	Change Directory...	Map wijzigen...
+settings.yaml	Change Selected Folder...	Geselecteerde map wijzigen...
+settings.yaml	Change the application UI font size scale	De lettergrootte van de interface wijzigen
+settings.yaml	Change the application UI language	De taal van de interface wijzigen
+settings.yaml	Change the application user interface color theme	Het kleurthema van de gebruikersinterface wijzigen
+settings.yaml	Change the application user interface font size scale	De lettergrootte van de gebruikersinterface wijzigen
+settings.yaml	Change the application user interface language	De taal van de gebruikersinterface wijzigen
+settings.yaml	Changing the database location requires an application restart to take effect.	Het wijzigen van de databaselocatie wordt pas actief na het opnieuw starten van de applicatie.
+settings.yaml	Clip Notes Popup Maximum Dimensions	Maximale afmetingen van pop-up met clipnotities
+settings.yaml	Clipboard History Settings	Instellingen klembordgeschiedenis
+settings.yaml	Complete details:	Volledige details:
+settings.yaml	Configure settings to automatically delete clipboard history items after a specified duration.	Stel in dat items uit de klembordgeschiedenis automatisch worden verwijderd na een bepaalde tijd.
+settings.yaml	ConfirmRevertToDefaultDbPathMessage	Weet u zeker dat u wilt teruggaan naar de standaard gegevenslocatie? Uw applicatiegegevens worden naar het standaardpad verplaatst.
+settings.yaml	Copy data	Gegevens kopiëren
+settings.yaml	Copy database file	Databasebestand kopiëren
+settings.yaml	Create a preview card on link hover in the clipboard history. This allows you to preview the link before opening or pasting it.	Maak een voorbeeldkaart wanneer u een link in de klembordgeschiedenis aanwijst. Zo kunt u de link bekijken voordat u deze opent of plakt.
+settings.yaml	Create an unlimited number of collections to organize your clips and menus.	Maak een onbeperkt aantal collecties om uw clips en menu's te ordenen.
+settings.yaml	Current data folder	Huidige gegevensmap
+settings.yaml	Current data location	Huidige gegevenslocatie
+settings.yaml	Current database location	Huidige databaselocatie
+settings.yaml	Custom	Aangepast
+settings.yaml	Custom Application Data Location	Aangepaste locatie voor applicatiegegevens
+settings.yaml	Custom Database Location	Aangepaste databaselocatie
+settings.yaml	Custom data location is active. You can change it or revert to the default location. Changes require an application restart.	Een aangepaste gegevenslocatie is actief. U kunt deze wijzigen of teruggaan naar de standaardlocatie. Wijzigingen vereisen het opnieuw starten van de applicatie.
+settings.yaml	Custom themes	Aangepaste thema's
+settings.yaml	Decrease UI Font Size	Lettergrootte verkleinen
+settings.yaml	Default	Standaard
+settings.yaml	Disable Image Capture	Geen afbeeldingen vastleggen
+settings.yaml	Disable capturing and storing images from clipboard	Vastleggen en opslaan van afbeeldingen van het klembord uitschakelen
+settings.yaml	Display clipboard history capture toggle on the locked application screen. This allows you to control history capture settings directly from the lock screen.	Toon de schakelaar voor het vastleggen van klembordgeschiedenis op het vergrendelde applicatiescherm. Zo kunt u het vastleggen van geschiedenis direct vanaf het vergrendelscherm regelen.
+settings.yaml	Display disabled collections name on the navigation bar collections menu	Namen van uitgeschakelde collecties tonen in het collectiemenu van de navigatiebalk
+settings.yaml	Display disabled collections name on the navigation bar under collections menu	Namen van uitgeschakelde collecties tonen in de navigatiebalk onder het collectiemenu
+settings.yaml	Display full name of selected collection on the navigation bar	Volledige naam van de geselecteerde collectie tonen in de navigatiebalk
+settings.yaml	Do you want to attempt to move the database file from "{{customPath}}" back to the default location?	Wilt u proberen het databasebestand van "{{customPath}}" terug te verplaatsen naar de standaardlocatie?
+settings.yaml	Drag and drop to prioritize languages for detection. The higher a language is in the list, the higher its detection priority.	Sleep talen om de volgorde voor detectie te bepalen. Hoe hoger een taal in de lijst staat, hoe hoger de prioriteit bij detectie.
+settings.yaml	Email	E-mail
+settings.yaml	Email is not valid	E-mailadres is ongeldig
+settings.yaml	Email:	E-mail:
+settings.yaml	Emails do not match	E-mailadressen komen niet overeen
+settings.yaml	Enable Auto Start	Automatisch starten
+settings.yaml	Enable Clip Title Hover Show with Delay	Clipnotitie bij aanwijzen met vertraging tonen
+settings.yaml	Enable application auto start on system boot	De applicatie automatisch starten bij het opstarten van het systeem
+settings.yaml	Enable auto lock the application screen after a certain period of inactivity, to prevent unauthorized access to your data.	Vergrendel het applicatiescherm automatisch na een bepaalde periode van inactiviteit, om ongeautoriseerde toegang tot uw gegevens te voorkomen.
+settings.yaml	Enable auto lock the application screen when user not active	Het applicatiescherm automatisch vergrendelen wanneer de gebruiker niet actief is
+settings.yaml	Enable auto trim spaces on history capture	Spaties automatisch bijsnijden bij vastleggen van geschiedenis
+settings.yaml	Enable auto update on capture	Automatisch bijwerken bij vastleggen inschakelen
+settings.yaml	Enable custom data location to store application data in a directory of your choice instead of the default location.	Schakel een aangepaste gegevenslocatie in om applicatiegegevens in een map naar keuze op te slaan in plaats van op de standaardlocatie.
+settings.yaml	Enable history capture	Vastleggen van geschiedenis inschakelen
+settings.yaml	Enable programming language detection	Detectie van programmeertalen inschakelen
+settings.yaml	Enable screen unlock requirement on app launch for enhanced security, safeguarding data from unauthorized access.	Vereis ontgrendeling van het scherm bij het starten van de app voor extra beveiliging, zodat uw gegevens beschermd zijn tegen ongeautoriseerde toegang.
+settings.yaml	Enter Passcode length	Voer de lengte van de toegangscode in
+settings.yaml	Enter new directory path or leave empty for default on next revert	Voer een nieuw mappad in of laat leeg voor de standaard bij de volgende terugzetting
+settings.yaml	Enter recovery password to reset passcode.	Voer het herstelwachtwoord in om de toegangscode te resetten.
+settings.yaml	Enter your <strong>{{screenLockPassCodeLength}} digits</strong> passcode	Voer uw toegangscode van <strong>{{screenLockPassCodeLength}} cijfers</strong> in
+settings.yaml	Entered Passcode is invalid	De ingevoerde toegangscode is ongeldig
+settings.yaml	Excluded Apps List	Lijst met uitgesloten apps
+settings.yaml	Execute Web Requests	Webverzoeken uitvoeren
+settings.yaml	Execute terminal or shell commands directly from PasteBar clip and copy the results to the clipboard.	Voer terminal- of shell-opdrachten direct uit vanuit een PasteBar-clip en kopieer de resultaten naar het klembord.
+settings.yaml	Expires:	Verloopt:
+settings.yaml	Failed to apply custom database location.	Toepassen van de aangepaste databaselocatie mislukt.
+settings.yaml	Failed to create directory. Please check permissions and try again.	Map maken mislukt. Controleer de rechten en probeer het opnieuw.
+settings.yaml	Failed to revert to default database location.	Teruggaan naar de standaardlocatie van de database is mislukt.
+settings.yaml	Failed to select directory	Map selecteren mislukt
+settings.yaml	Forgot Passcode ? Enter your recovery password to reset the passcode.	Toegangscode vergeten? Voer uw herstelwachtwoord in om de toegangscode te resetten.
+settings.yaml	Forgot passcode ?	Toegangscode vergeten?
+settings.yaml	Forgot?	Vergeten?
+settings.yaml	Forgot? Reset using Password	Vergeten? Resetten met wachtwoord
+settings.yaml	Found existing "pastebar-data" folder. The application will use this folder to store data.	Bestaande map "pastebar-data" gevonden. De applicatie gebruikt deze map om gegevens op te slaan.
+settings.yaml	Get priority email support from us to resolve any issues or questions you may have about PasteBar.	Krijg voorrang bij ondersteuning per e-mail voor al uw problemen of vragen over PasteBar.
+settings.yaml	If a database file already exists at the default location, do you want to overwrite it? Choosing "Cancel" will skip moving the file if an existing file is found.	Als er al een databasebestand op de standaardlocatie staat, wilt u het dan overschrijven? Kiest u "Annuleren", dan wordt het bestand niet verplaatst als er al een bestand gevonden wordt.
+settings.yaml	Incorrect passcode.	Onjuiste toegangscode.
+settings.yaml	Increase UI Font Size	Lettergrootte vergroten
+settings.yaml	Invalid directory selected.	Ongeldige map geselecteerd.
+settings.yaml	Issued	Uitgegeven
+settings.yaml	Large	Groot
+settings.yaml	List each application name or window identifier on a new line.	Zet elke applicatienaam of vensteridentificatie op een nieuwe regel.
+settings.yaml	List each word or sentence on a new line.	Zet elk woord of elke zin op een nieuwe regel.
+settings.yaml	Lock Screen Clipboard History Capture Control	Bediening van vastleggen van klembordgeschiedenis op vergrendelscherm
+settings.yaml	Lock Screen PassCode	Toegangscode vergrendelscherm
+settings.yaml	Lock Screen Passcode	Toegangscode vergrendelscherm
+settings.yaml	Manage Collections	Collecties beheren
+settings.yaml	Maximum 10 digits	Maximaal 10 cijfers
+settings.yaml	Maximum devices	Maximaal aantal apparaten
+settings.yaml	Medium	Middelgroot
+settings.yaml	Minimal 4 digits	Minimaal 4 cijfers
+settings.yaml	Minimize Window	Venster minimaliseren
+settings.yaml	Minimum number of lines to trigger detection	Minimaal aantal regels voor detectie
+settings.yaml	Move data	Gegevens verplaatsen
+settings.yaml	Move database file	Databasebestand verplaatsen
+settings.yaml	Name	Naam
+settings.yaml	New Data Directory Path	Nieuw pad voor gegevensmap
+settings.yaml	New Database Directory Path	Nieuw pad voor databasemap
+settings.yaml	Open Security Settings	Beveiligingsinstellingen openen
+settings.yaml	Operation when applying new path	Bewerking bij toepassen van nieuw pad
+settings.yaml	Passcode digits remaining	Resterende cijfers van toegangscode
+settings.yaml	Passcode is locked.	Toegangscode is vergrendeld.
+settings.yaml	Passcode is not set	Toegangscode is niet ingesteld
+settings.yaml	Passcode is not valid	Toegangscode is ongeldig
+settings.yaml	Passcode length	Lengte van toegangscode
+settings.yaml	Passcode mismatch	Toegangscodes komen niet overeen
+settings.yaml	Passcode reset is locked.	Resetten van toegangscode is vergrendeld.
+settings.yaml	Passcode successfully verified	Toegangscode geverifieerd
+settings.yaml	Passcode verification error	Fout bij verificatie van toegangscode
+settings.yaml	Passcode verification is locked.	Verificatie van toegangscode is vergrendeld.
+settings.yaml	Password is incorrect	Wachtwoord is onjuist
+settings.yaml	Password is incorrect.	Wachtwoord is onjuist.
+settings.yaml	Password is incorrect. <br/>{{screenLockRecoveryPasswordMasked}}	Wachtwoord is onjuist. <br/>{{screenLockRecoveryPasswordMasked}}
+settings.yaml	Password is incorrect. Hint: {{screenLockRecoveryPasswordMasked}}	Wachtwoord is onjuist. Hint: {{screenLockRecoveryPasswordMasked}}
+settings.yaml	Password is incorrect. Masked password is: {{screenLockRecoveryPasswordMasked}}	Wachtwoord is onjuist. Gemaskeerd wachtwoord: {{screenLockRecoveryPasswordMasked}}
+settings.yaml	Password is incorrect. {{screenLockRecoveryPasswordMasked}}	Wachtwoord is onjuist. {{screenLockRecoveryPasswordMasked}}
+settings.yaml	Passwords do not match	Wachtwoorden komen niet overeen
+settings.yaml	PasteBar Settings	PasteBar-instellingen
+settings.yaml	Pin Window	Venster vastzetten
+settings.yaml	Pin on Top Window	Venster bovenaan vastzetten
+settings.yaml	Please select a directory first.	Selecteer eerst een map.
+settings.yaml	Please select a new directory different from the current one.	Selecteer een nieuwe map die verschilt van de huidige.
+settings.yaml	Please set up a Passcode and recovery password in Security Settings to enable Screen Lock and ensure better security.	Stel een toegangscode en herstelwachtwoord in bij Beveiligingsinstellingen om de schermvergrendeling in te schakelen en voor betere beveiliging.
+settings.yaml	Please try again	Probeer het opnieuw
+settings.yaml	Preview current popup size on hover.	Huidige pop-upgrootte tonen bij aanwijzen.
+settings.yaml	Prioritize Language Detection	Prioriteit taaldetectie
+settings.yaml	Priority support	Prioriteitsondersteuning
+settings.yaml	Programming Language Detection	Detectie van programmeertalen
+settings.yaml	Programming Language Selection	Selectie van programmeertalen
+settings.yaml	Protect your data by requiring screen unlock authentication whenever the application starts.	Bescherm uw gegevens door ontgrendeling van het scherm te vereisen telkens wanneer de applicatie start.
+settings.yaml	Recovery Password for Lock Screen Passcode	Herstelwachtwoord voor toegangscode vergrendelscherm
+settings.yaml	Recovery password is set.	Herstelwachtwoord is ingesteld.
+settings.yaml	Refresh Application UI	Applicatie-interface vernieuwen
+settings.yaml	Refresh UI	Interface vernieuwen
+settings.yaml	Require Screen Unlock at Application Start	Ontgrendeling van scherm vereisen bij starten van applicatie
+settings.yaml	Require screen unlock at application launch to enhance security. This setting ensures that only authorized users can access the application, protecting your data from unauthorized access right from the start.	Vereis ontgrendeling van het scherm bij het starten van de applicatie voor extra beveiliging. Deze instelling zorgt ervoor dat alleen bevoegde gebruikers toegang hebben tot de applicatie, zodat uw gegevens vanaf het begin beschermd zijn tegen ongeautoriseerde toegang.
+settings.yaml	Reset Font Size	Lettergrootte resetten
+settings.yaml	Revert to Default	Terugzetten naar standaard
+settings.yaml	Revert to Default and Restart	Terugzetten naar standaard en opnieuw starten
+settings.yaml	Run Terminal or Shell Commands	Terminal- of shell-opdrachten uitvoeren
+settings.yaml	Scrape and parse websites or API responses using built-in web scraping tools and copy the extracted data to the clipboard.	Scrape en parse websites of API-antwoorden met ingebouwde webscraping-hulpmiddelen en kopieer de geëxtraheerde gegevens naar het klembord.
+settings.yaml	Scrape and parse websites or API responses using built-in web scraping tools and copy the extracted data to the clipboard.                                	Scrape en parse websites of API-antwoorden met ingebouwde webscraping-hulpmiddelen en kopieer de geëxtraheerde gegevens naar het klembord.                                
+settings.yaml	Security	Beveiliging
+settings.yaml	Security Settings	Beveiligingsinstellingen
+settings.yaml	Select Custom Data Folder...	Aangepaste gegevensmap selecteren...
+settings.yaml	Select Data Folder	Gegevensmap selecteren
+settings.yaml	Select Data Folder...	Gegevensmap selecteren...
+settings.yaml	Select a custom location to store your application data instead of the default location.	Kies een aangepaste locatie om uw applicatiegegevens op te slaan in plaats van op de standaardlocatie.
+settings.yaml	Selected data folder	Geselecteerde gegevensmap
+settings.yaml	Selected new data folder	Geselecteerde nieuwe gegevensmap
+settings.yaml	Selected new data folder for change	Geselecteerde nieuwe gegevensmap om te wijzigen
+settings.yaml	Send HTTP requests to web APIs or services and copy the response data to the clipboard.	Verstuur HTTP-verzoeken naar web-API's of -diensten en kopieer de antwoordgegevens naar het klembord.
+settings.yaml	Sensitive words or sentences listed below will automatically be masked if found in the copied text. Case insensitive.	Gevoelige woorden of zinnen in de onderstaande lijst worden automatisch gemaskeerd als ze in de gekopieerde tekst voorkomen. Niet hoofdlettergevoelig.
+settings.yaml	Set a passcode to unlock the locked screen and protect your data from unauthorized access.	Stel een toegangscode in om het vergrendelde scherm te ontgrendelen en uw gegevens te beschermen tegen ongeautoriseerde toegang.
+settings.yaml	Set a recovery password to easily reset your lock screen passcode if forgotten. Your password will be securely stored in your device's OS storage.	Stel een herstelwachtwoord in om de toegangscode van het vergrendelscherm eenvoudig te resetten als u die vergeten bent. Uw wachtwoord wordt veilig opgeslagen in de opslag van het besturingssysteem van uw apparaat.
+settings.yaml	Setting a custom database location requires an application restart to take effect.	Het instellen van een aangepaste databaselocatie wordt pas actief na het opnieuw starten van de applicatie.
+settings.yaml	Show Clipboard History Capture Control on Lock Screen	Bediening van vastleggen van klembordgeschiedenis tonen op vergrendelscherm
+settings.yaml	Show Disable History Capture When Screen Locked	Uitschakelen van vastleggen van geschiedenis tonen wanneer het scherm vergrendeld is
+settings.yaml	Show Disabled Collections	Uitgeschakelde collecties tonen
+settings.yaml	Show clipboard history capture toggle when the application screen is locked. This allow you to control capturing history settings from the application locked screen.	Toon de schakelaar voor het vastleggen van klembordgeschiedenis wanneer het applicatiescherm vergrendeld is. Zo kunt u het vastleggen van geschiedenis regelen vanaf het vergrendelde applicatiescherm.
+settings.yaml	Show collection name on the navbar	Collectienaam tonen in de navigatiebalk
+settings.yaml	Show disabled collections on the navbar list	Uitgeschakelde collecties tonen in de lijst van de navigatiebalk
+settings.yaml	Skip auto start prompt on app launch	Vraag om automatisch starten overslaan bij het starten van de app
+settings.yaml	Small	Klein
+settings.yaml	Stop Words List	Lijst met stopwoorden
+settings.yaml	Swap Panels Layout	Indeling van panelen omwisselen
+settings.yaml	Switch the layout position of panels in Clipboard History and Paste Menu views	Wissel de positie van de panelen in de weergaven Klembordgeschiedenis en Plakmenu
+settings.yaml	Thank you again for using PasteBar.	Nogmaals bedankt voor het gebruik van PasteBar.
+settings.yaml	Thank you for testing! 🙌	Bedankt voor het testen! 🙌
+settings.yaml	The selected folder is not empty and does not contain PasteBar data files. Do you want to create a "pastebar-data" subfolder to store the data?	De geselecteerde map is niet leeg en bevat geen PasteBar-gegevensbestanden. Wilt u een submap "pastebar-data" maken om de gegevens op te slaan?
+settings.yaml	The selected folder is not empty. Do you want to create a "pastebar-data" subfolder to store the data?	De geselecteerde map is niet leeg. Wilt u een submap "pastebar-data" maken om de gegevens op te slaan?
+settings.yaml	This folder already contains PasteBar data. The application will use this existing data after restart.	Deze map bevat al PasteBar-gegevens. De applicatie gebruikt deze bestaande gegevens na het opnieuw starten.
+settings.yaml	This option lets you control the display and timing of hover notes on clips. You can choose to show notes instantly or with a delay to prevent unintended popups.	Met deze optie bepaalt u de weergave en timing van notities bij het aanwijzen van clips. U kunt notities direct of met vertraging tonen om onbedoelde pop-ups te voorkomen.
+settings.yaml	This option lets you customize the maximum width and height of the popup that displays clip notes, ensuring it fits comfortably within your desired size.	Met deze optie past u de maximale breedte en hoogte aan van de pop-up met clipnotities, zodat deze goed binnen de gewenste grootte past.
+settings.yaml	This option lets you customize the minimum and maximum length of text that can be captured in the clipboard history. Setting either value to 0 makes that limit unlimited.	Met deze optie past u de minimale en maximale lengte aan van tekst die in de klembordgeschiedenis kan worden vastgelegd. Stelt u een van beide waarden in op 0, dan is die limiet onbeperkt.
+settings.yaml	To downgrade your current version, please visit	Om uw huidige versie te downgraden, gaat u naar
+settings.yaml	To downgrade, please visit: 	Om te downgraden, ga naar: 
+settings.yaml	To ensure the best detection accuracy, please select up to 7 languages. Limiting choices improves precision.	Selecteer maximaal 7 talen voor de beste detectienauwkeurigheid. Minder keuzes verbeteren de precisie.
+settings.yaml	Today	Vandaag
+settings.yaml	Tomorrow	Morgen
+settings.yaml	Try after <strong>{{resetPassCodeNextDelay}}</strong> seconds	Probeer het over <strong>{{resetPassCodeNextDelay}}</strong> seconden
+settings.yaml	Try again after <strong>{{resetPassCodeNextDelay}}</strong> seconds	Probeer het opnieuw over <strong>{{resetPassCodeNextDelay}}</strong> seconden
+settings.yaml	UI Language	Interfacetaal
+settings.yaml	UnPin Window	Venster losmaken
+settings.yaml	Unlimited Collections	Onbeperkte collecties
+settings.yaml	Unlimited Tabs per Collection	Onbeperkte tabbladen per collectie
+settings.yaml	Unlimited paste history	Onbeperkte plakgeschiedenis
+settings.yaml	Use Password	Wachtwoord gebruiken
+settings.yaml	Use new location	Nieuwe locatie gebruiken
+settings.yaml	User Preferences	Gebruikersvoorkeuren
+settings.yaml	Web Scraping and Parsing	Webscraping en parsing
+settings.yaml	Words or sentences listed below will not be captured in clipboard history if found in the copied text. Case insensitive.	Als de gekopieerde tekst een woord of zin uit deze lijst bevat, wordt de hele tekst overgeslagen. Hoofdletters en kleine letters worden gelijk behandeld.
+settings.yaml	copy	kopiëren
+settings.yaml	none	geen
+settings.yaml	passcode reset	resetten van toegangscode
+settings.yaml	password reset	resetten van wachtwoord
+settings2.yaml	Add Ctrl, Alt or Cmd/Win.	Voeg Ctrl, Alt of Cmd/Win toe.
+settings2.yaml	Allow a smaller window	Een kleiner venster toestaan
+settings2.yaml	Another app or the system already uses this hotkey.	Een andere app of het systeem gebruikt deze sneltoets al.
+settings2.yaml	App restart required	Opnieuw starten vereist
+settings2.yaml	Application Starts with Main Window Hidden	Applicatie start met verborgen hoofdvenster
+settings2.yaml	Ask, and confirm with a second click	Vragen, en bevestigen met een tweede klik
+settings2.yaml	Ask, and ignore double clicks	Vragen, en dubbelklikken negeren
+settings2.yaml	Auto-close window after action	Venster automatisch sluiten na actie
+settings2.yaml	Board Sizes Reset	Bordgroottes resetten
+settings2.yaml	Boards, saved clips and menu items panel visible	Paneel met borden, opgeslagen clips en menu-items zichtbaar
+settings2.yaml	Both clipboard history and saved clips panels visible	Panelen met klembordgeschiedenis en opgeslagen clips beide zichtbaar
+settings2.yaml	Change	Wijzigen
+settings2.yaml	Click Set/Change button to start recording	Klik op de knop Instellen/Wijzigen om de opname te starten
+settings2.yaml	Clipboard history panel visible	Paneel klembordgeschiedenis zichtbaar
+settings2.yaml	Compact Window	Compact venster
+settings2.yaml	Configure how the system tray icon responds to mouse clicks	Stel in hoe het systeemvakpictogram reageert op muisklikken
+settings2.yaml	Configure the behavior of the Quick Paste window when selecting items	Stel het gedrag van het venster Snel plakken in bij het selecteren van items
+settings2.yaml	Configure which items to preserve when clearing clipboard history (both manual and auto-clear operations).	Stel in welke items behouden blijven bij het wissen van de klembordgeschiedenis (zowel handmatig als bij automatisch wissen).
+settings2.yaml	Control which panels are visible in the main window	Bepaal welke panelen zichtbaar zijn in het hoofdvenster
+settings2.yaml	Copy items only (no auto-paste)	Items alleen kopiëren (niet automatisch plakken)
+settings2.yaml	Copy only from menu items	Alleen kopiëren vanuit menu-items
+settings2.yaml	Could not save this setting.	Kan deze instelling niet opslaan.
+settings2.yaml	Default Note Icon Type	Standaardtype notitiepictogram
+settings2.yaml	Delete history items without asking	Geschiedenisitems zonder vragen verwijderen
+settings2.yaml	Delete the oldest items when the clipboard history has more than this number. Pinned and starred items are only kept if that is turned on below, and then they do not count.	Verwijder de oudste items wanneer de klembordgeschiedenis meer items heeft dan dit aantal. Vastgezette en gemarkeerde items worden alleen behouden als dat hieronder is ingeschakeld, en tellen dan niet mee.
+settings2.yaml	Disable left-click context menu	Contextmenu bij linksklikken uitschakelen
+settings2.yaml	Display navbar items only when the mouse hovers over the navigation bar to minimize visible UI elements	Toon de items van de navigatiebalk alleen wanneer de muis boven de navigatiebalk is, om minder interface-elementen te tonen
+settings2.yaml	Display persistent icons on clips that have notes to improve visual organization and make notes easier to discover.	Toon vaste pictogrammen op clips met notities voor een betere visuele ordening en om notities makkelijker te vinden.
+settings2.yaml	Do not open links with a click	Links niet openen met een klik
+settings2.yaml	Double-click toggles app visibility	Dubbelklikken toont/verbergt de app
+settings2.yaml	Double-clicking the tray icon shows or hides the main application window	Dubbelklikken op het systeemvakpictogram toont of verbergt het hoofdvenster van de applicatie
+settings2.yaml	Down to 300 × 400, when only the clipboard history panel is shown	Tot 300 × 400, wanneer alleen het paneel klembordgeschiedenis wordt getoond
+settings2.yaml	Enable simplified, less boxy layout for a cleaner and more streamlined interface design	Vereenvoudigde, minder hoekige indeling inschakelen voor een rustiger en strakker ontwerp van de interface
+settings2.yaml	Enable single-click to copy/paste clipboard history items and saved clips instead of requiring double-click.	Met één klik items uit de klembordgeschiedenis en opgeslagen clips kopiëren/plakken in plaats van met een dubbelklik.
+settings2.yaml	Enabling either left-click option will disable the context menu to ensure proper functionality.	Als een van de opties voor linksklikken is ingeschakeld, wordt het contextmenu uitgeschakeld om een goede werking te garanderen.
+settings2.yaml	Find settings	Instellingen zoeken
+settings2.yaml	Global System OS Hotkeys	Globale systeemsneltoetsen
+settings2.yaml	Help improve PasteBar by sharing which features you use, along with your app version, operating system and an identifier that stays the same for this device. Clipboard contents and search text are never sent. You can turn this off at any time.	Help PasteBar te verbeteren door te delen welke functies u gebruikt, samen met uw app-versie, besturingssysteem en een identificatie die voor dit apparaat hetzelfde blijft. De inhoud van het klembord en zoekteksten worden nooit verzonden. U kunt dit op elk moment uitschakelen.
+settings2.yaml	Hide Collections Navbar	Collecties in navigatiebalk verbergen
+settings2.yaml	Hide collections menu dropdown on the navigation bar	Keuzemenu met collecties in de navigatiebalk verbergen
+settings2.yaml	Hide collections menu on the navbar	Collectiemenu in de navigatiebalk verbergen
+settings2.yaml	Hide the App Dock Icon	Het Dock-pictogram van de app verbergen
+settings2.yaml	Hide the bar below the clipboard history	De balk onder de klembordgeschiedenis verbergen
+settings2.yaml	Hide the search above the clipboard history	Het zoekveld boven de klembordgeschiedenis verbergen
+settings2.yaml	Hide the times between history items	De tijden tussen geschiedenisitems verbergen
+settings2.yaml	Hide the title bar	De titelbalk verbergen
+settings2.yaml	Hide the window with Escape	Het venster verbergen met Escape
+settings2.yaml	History Item Preview Max Lines	Maximaal aantal regels in voorbeeld van geschiedenisitem
+settings2.yaml	Hotkey does not work	Sneltoets werkt niet
+settings2.yaml	How to set hotkeys:	Sneltoetsen instellen:
+settings2.yaml	Keep Items on Clear	Items behouden bij wissen
+settings2.yaml	Keep Pinned Items	Vastgezette items behouden
+settings2.yaml	Keep Starred Items	Gemarkeerde items behouden
+settings2.yaml	Keep multiple clips open	Meerdere clips open houden
+settings2.yaml	Keep saved clips open on any board when you open another one. When this is off, opening a clip closes the one that was open before.	Houd opgeslagen clips op elk bord open wanneer u een andere opent. Als dit uit staat, sluit het openen van een clip de clip die eerder open was.
+settings2.yaml	Keep the main application window hidden when the app restarts. You can reopen it using the menu bar or taskbar menu, or using global hotkeys.	Houd het hoofdvenster van de applicatie verborgen wanneer de app opnieuw start. U kunt het weer openen via het menu in de menubalk of taakbalk, of met globale sneltoetsen.
+settings2.yaml	Left-click toggles app visibility	Linksklikken toont/verbergt de app
+settings2.yaml	Left-clicking the tray icon shows or hides the main application window	Linksklikken op het systeemvakpictogram toont of verbergt het hoofdvenster van de applicatie
+settings2.yaml	Maximum Number of History Items	Maximaal aantal geschiedenisitems
+settings2.yaml	Move the mouse to the bottom of the history to show it. It also comes back while you drag or select items.	Beweeg de muis naar de onderkant van de geschiedenis om de balk te tonen. Hij komt ook terug terwijl u items sleept of selecteert.
+settings2.yaml	Move the mouse to the top edge of the window to show it. Drag an empty place, such as between the panels, to move the window.	Beweeg de muis naar de bovenrand van het venster om de titelbalk te tonen. Sleep een lege plek, bijvoorbeeld tussen de panelen, om het venster te verplaatsen.
+settings2.yaml	Move the mouse to the top of the history to show it. It stays while you search, and is hidden again when the search is empty.	Beweeg de muis naar de bovenkant van de geschiedenis om het te tonen. Het blijft staan terwijl u zoekt en wordt weer verborgen als de zoekopdracht leeg is.
+settings2.yaml	No keys set	Geen toetsen ingesteld
+settings2.yaml	No settings found	Geen instellingen gevonden
+settings2.yaml	Note: At least one panel must remain visible in main window.	Let op: er moet minstens één paneel zichtbaar blijven in het hoofdvenster.
+settings2.yaml	Number of items	Aantal items
+settings2.yaml	Open menus, searches and selections are closed first	Open menu's, zoekopdrachten en selecties worden eerst gesloten
+settings2.yaml	Other apps need this hotkey. Please use another one.	Andere apps hebben deze sneltoets nodig. Gebruik een andere.
+settings2.yaml	Panel Visibility	Zichtbaarheid van panelen
+settings2.yaml	PasteBar Quick Paste	PasteBar Snel plakken
+settings2.yaml	PasteBar already uses this hotkey.	PasteBar gebruikt deze sneltoets al.
+settings2.yaml	Preserve pinned items when clearing history	Vastgezette items behouden bij het wissen van de geschiedenis
+settings2.yaml	Preserve starred items when clearing history	Gemarkeerde items behouden bij het wissen van de geschiedenis
+settings2.yaml	Press Backspace/Delete to clear the hotkey	Druk op Backspace/Delete om de sneltoets te wissen
+settings2.yaml	Press Escape to cancel	Druk op Escape om te annuleren
+settings2.yaml	Press keys	Druk op toetsen
+settings2.yaml	Press your desired key combination (e.g., Ctrl+Shift+V)	Druk op de gewenste toetscombinatie (bijv. Ctrl+Shift+V)
+settings2.yaml	Press your key combination...	Druk op uw toetscombinatie...
+settings2.yaml	Prevents the context menu from appearing when left-clicking the tray icon	Voorkomt dat het contextmenu verschijnt bij linksklikken op het systeemvakpictogram
+settings2.yaml	Preview Max Lines	Max. voorbeeldregels
+settings2.yaml	Question before deleting	Vraag vóór verwijderen
+settings2.yaml	Quick Paste Window	Venster Snel plakken
+settings2.yaml	Quick Paste Window Options	Opties venster Snel plakken
+settings2.yaml	Recording...	Opnemen...
+settings2.yaml	Remove PasteBar app icon from the macOS Dock while keeping the app running in the background. The app remains accessible via the menu bar icon. Requires an app restart to take effect.	Verwijder het PasteBar-pictogram uit het macOS Dock terwijl de app op de achtergrond blijft draaien. De app blijft bereikbaar via het pictogram in de menubalk. Vereist het opnieuw starten van de app.
+settings2.yaml	Reset Board Sizes to Default	Bordgroottes terugzetten naar standaard
+settings2.yaml	Saves space in the window	Bespaart ruimte in het venster
+settings2.yaml	Set	Instellen
+settings2.yaml	Set keyboard focus with a single click. Disables single-click copy/paste if set.	Toetsenbordfocus instellen met één klik. Schakelt kopiëren/plakken met één klik uit als dit is ingesteld.
+settings2.yaml	Set system OS hotkeys to show/hide the main app window and quick paste window. Supports up to 3-key combinations.	Stel systeemsneltoetsen in om het hoofdvenster en het venster Snel plakken te tonen/verbergen. Combinaties van maximaal 3 toetsen worden ondersteund.
+settings2.yaml	Set the maximum number of lines to display in the preview of a history item	Stel het maximale aantal regels in dat in het voorbeeld van een geschiedenisitem wordt getoond
+settings2.yaml	Set the pinned board and the boards in all tabs back to their default sizes	Zet het vastgezette bord en de borden in alle tabbladen terug naar hun standaardgrootte
+settings2.yaml	Show Boards and Clips Panel Only	Alleen paneel met borden en clips tonen
+settings2.yaml	Show Both Panels	Beide panelen tonen
+settings2.yaml	Show History Panel Only	Alleen geschiedenispaneel tonen
+settings2.yaml	Show Navbar Items Hover	Items navigatiebalk tonen bij aanwijzen
+settings2.yaml	Show Note Icons on Clips	Notitiepictogrammen op clips tonen
+settings2.yaml	Show Simplified Layout	Vereenvoudigde indeling tonen
+settings2.yaml	Show collections menu on the navbar	Collectiemenu in de navigatiebalk tonen
+settings2.yaml	Show navbar elements on hover only	Elementen van de navigatiebalk alleen tonen bij aanwijzen
+settings2.yaml	Show the number of hidden lines on the right	Het aantal verborgen regels rechts tonen
+settings2.yaml	Show/Hide Main App Window	Hoofdvenster van de app tonen/verbergen
+settings2.yaml	Show/Hide Quick Paste Window	Venster Snel plakken tonen/verbergen
+settings2.yaml	Simplified Panel Layout	Vereenvoudigde paneelindeling
+settings2.yaml	Single Click Copy/Paste	Kopiëren/plakken met één klik
+settings2.yaml	Single Click Copy/Paste action	Kopiëren/plakken met één klik
+settings2.yaml	Single-Click Keyboard Focus	Toetsenbordfocus met één klik
+settings2.yaml	Skip a Second Copy of the Same Text	Tweede kopie van dezelfde tekst overslaan
+settings2.yaml	So that it does not cover the start of the last line	Zodat het het begin van de laatste regel niet bedekt
+settings2.yaml	Some apps, such as Joplin, copy a text twice: as plain text, and right after that with Markdown signs. When this is on, the second one is not added to the history.	Sommige apps, zoals Joplin, kopiëren een tekst twee keer: als platte tekst en direct daarna met Markdown-tekens. Als dit aan staat, wordt de tweede niet aan de geschiedenis toegevoegd.
+settings2.yaml	The boards have their default sizes again	De borden hebben weer hun standaardgrootte
+settings2.yaml	The second click on Delete confirms it. A double click can do that by accident. Without a question, only history items are deleted. Clips, boards and menu items always ask.	De tweede klik op Verwijderen bevestigt het. Een dubbelklik kan dat per ongeluk doen. Zonder vraag worden alleen geschiedenisitems verwijderd. Bij clips, borden en menu-items wordt altijd gevraagd.
+settings2.yaml	This deletes the {{number}} oldest items from the clipboard history now. This cannot be undone.	Dit verwijdert nu de {{number}} oudste items uit de klembordgeschiedenis. Dit kan niet ongedaan worden gemaakt.
+settings2.yaml	This hotkey cannot be read. Please set it again.	Deze sneltoets kan niet worden gelezen. Stel hem opnieuw in.
+settings2.yaml	This key cannot be used.	Deze toets kan niet worden gebruikt.
+settings2.yaml	This sets the default icon type for new clips with notes. You can customize individual clips via the context menu.	Dit stelt het standaardpictogramtype in voor nieuwe clips met notities. U kunt afzonderlijke clips aanpassen via het contextmenu.
+settings2.yaml	Tray Icon Behavior on Windows	Gedrag van systeemvakpictogram op Windows
+settings2.yaml	Try again	Opnieuw proberen
+settings2.yaml	Turn on “{{name}}” first	Schakel eerst “{{name}}” in
+settings2.yaml	Usage statistics	Gebruiksstatistieken
+settings2.yaml	When enabled, clicking menu items will only copy content to clipboard instead of auto-pasting. This gives you more control over when and where content is pasted.	Als dit is ingeschakeld, kopieert klikken op menu-items de inhoud alleen naar het klembord in plaats van deze automatisch te plakken. Zo bepaalt u zelf wanneer en waar de inhoud wordt geplakt.
+settings2.yaml	When enabled, clicking or pressing Enter on items in Quick Paste window will only copy them to clipboard without automatically pasting.	Als dit is ingeschakeld, worden items in het venster Snel plakken bij klikken of Enter alleen naar het klembord gekopieerd, zonder ze automatisch te plakken.
+settings2.yaml	When enabled, links, emails and videos look and act like plain text in the Quick Paste window. A click only selects or pastes the item. Hold Ctrl, or Command on a Mac, to open them.	Als dit is ingeschakeld, zien links, e-mails en video's er in het venster Snel plakken uit als platte tekst en gedragen ze zich ook zo. Een klik selecteert of plakt het item alleen. Houd Ctrl ingedrukt, of Command op een Mac, om ze te openen.
+settings2.yaml	When enabled, single click will copy/paste items in Quick Paste window. If global single click is also enabled, both settings work together.	Als dit is ingeschakeld, kopieert/plakt één klik items in het venster Snel plakken. Als de globale instelling voor één klik ook is ingeschakeld, werken beide instellingen samen.
+settings2.yaml	When enabled, the Quick Paste window will automatically close after copying or pasting an item.	Als dit is ingeschakeld, sluit het venster Snel plakken automatisch na het kopiëren of plakken van een item.
+specialCopyPaste.yaml	Add Current Date/Time	Huidige datum/tijd toevoegen
+specialCopyPaste.yaml	Add Line Numbers	Regelnummers toevoegen
+specialCopyPaste.yaml	Add One Line Feed	Eén regeleinde toevoegen
+specialCopyPaste.yaml	Add Two Line Feeds	Twee regeleinden toevoegen
+specialCopyPaste.yaml	Base64 Decode	Base64 decoderen
+specialCopyPaste.yaml	Base64 Encode	Base64 coderen
+specialCopyPaste.yaml	CSV to JSON	CSV naar JSON
+specialCopyPaste.yaml	CSV to Markdown Table	CSV naar Markdown-tabel
+specialCopyPaste.yaml	Capitalize Case	Eerste letter hoofdletter
+specialCopyPaste.yaml	Code Formatting	Code-opmaak
+specialCopyPaste.yaml	Count Characters	Tekens tellen
+specialCopyPaste.yaml	Count Lines	Regels tellen
+specialCopyPaste.yaml	Count Sentences	Zinnen tellen
+specialCopyPaste.yaml	Count Words	Woorden tellen
+specialCopyPaste.yaml	Data Conversion	Gegevensconversie
+specialCopyPaste.yaml	Drag and drop category to prioritize its order in the special copy/paste menu.	Sleep een categorie om de volgorde ervan in het menu voor speciaal kopiëren/plakken te bepalen.
+specialCopyPaste.yaml	Enable All	Alles inschakelen
+specialCopyPaste.yaml	Enable special text transformation options for clipboard history items	Speciale teksttransformaties inschakelen voor items in de klembordgeschiedenis
+specialCopyPaste.yaml	Enabled Operations	Ingeschakelde bewerkingen
+specialCopyPaste.yaml	Encode/Decode	Coderen/decoderen
+specialCopyPaste.yaml	Format Converter	Formaatconversie
+specialCopyPaste.yaml	HTML Decode	HTML decoderen
+specialCopyPaste.yaml	HTML Encode	HTML coderen
+specialCopyPaste.yaml	HTML to Markdown	HTML naar Markdown
+specialCopyPaste.yaml	HTML to Plain Text	HTML naar platte tekst
+specialCopyPaste.yaml	HTML to React Component	HTML naar React-component
+specialCopyPaste.yaml	HTML to React JSX	HTML naar React JSX
+specialCopyPaste.yaml	HTML to Text	HTML naar tekst
+specialCopyPaste.yaml	JSON Stringify	Als JSON serialiseren
+specialCopyPaste.yaml	JSON to CSV	JSON naar CSV
+specialCopyPaste.yaml	JSON to Markdown Table	JSON naar Markdown-tabel
+specialCopyPaste.yaml	JSON to TOML	JSON naar TOML
+specialCopyPaste.yaml	JSON to XML	JSON naar XML
+specialCopyPaste.yaml	JSON to YAML	JSON naar YAML
+specialCopyPaste.yaml	Markdown to HTML	Markdown naar HTML
+specialCopyPaste.yaml	Markdown to Text	Markdown naar tekst
+specialCopyPaste.yaml	None	Geen
+specialCopyPaste.yaml	Operations	Bewerkingen
+specialCopyPaste.yaml	Prioritize Category Order	Volgorde van categorieën bepalen
+specialCopyPaste.yaml	Remove Duplicate Lines	Dubbele regels verwijderen
+specialCopyPaste.yaml	Remove Extra Spaces	Extra spaties verwijderen
+specialCopyPaste.yaml	Remove Line Feeds	Regeleinden verwijderen
+specialCopyPaste.yaml	Reverse Text	Tekst omkeren
+specialCopyPaste.yaml	Select Operations	Bewerkingen selecteren
+specialCopyPaste.yaml	Sentence case	Alleen eerste letter groot
+specialCopyPaste.yaml	Sort Lines Alphabetically	Regels alfabetisch sorteren
+specialCopyPaste.yaml	Special Copy	Speciaal kopiëren
+specialCopyPaste.yaml	Special Copy/Paste Operations	Bewerkingen voor speciaal kopiëren/plakken
+specialCopyPaste.yaml	Special Paste	Speciaal plakken
+specialCopyPaste.yaml	Special Settings	Speciale instellingen
+specialCopyPaste.yaml	TOML to JSON	TOML naar JSON
+specialCopyPaste.yaml	Text Case	Hoofdlettergebruik
+specialCopyPaste.yaml	Text Tools	Teksthulpmiddelen
+specialCopyPaste.yaml	Title Case	Elk Woord Met Hoofdletter
+specialCopyPaste.yaml	Trim White Space	Witruimte aan de randen wissen
+specialCopyPaste.yaml	UPPER CASE	HOOFDLETTERS
+specialCopyPaste.yaml	URL Decode	URL decoderen
+specialCopyPaste.yaml	URL Encode	URL coderen
+specialCopyPaste.yaml	Whitespace & Lines	Witruimte en regels
+specialCopyPaste.yaml	XML to JSON	XML naar JSON
+specialCopyPaste.yaml	YAML to JSON	YAML naar JSON
+specialCopyPaste.yaml	iNVERT cASE	hOOFDLETTERS oMKEREN
+specialCopyPaste.yaml	lower case	kleine letters
+templates.yaml	Create New Template	Nieuw sjabloon maken
+templates.yaml	Create Template	Sjabloon maken
+templates.yaml	Date and Time in Clips	Datum en tijd in clips
+templates.yaml	Date format	Datumnotatie
+templates.yaml	Enter template content...	Voer de inhoud van het sjabloon in...
+templates.yaml	Enter template name (e.g., "signature", "email")	Voer een sjabloonnaam in (bijv. "handtekening", "email")
+templates.yaml	Global	Globaal
+templates.yaml	Global Template	Globaal sjabloon
+templates.yaml	Global Templates	Globale sjablonen
+templates.yaml	Preview usage	Voorbeeld van gebruik
+templates.yaml	Template Usage	Gebruik van sjabloon
+templates.yaml	Template name already exists	Er bestaat al een sjabloon met deze naam. Kies een andere naam.
+templates.yaml	Template name cannot be changed after creation. Delete and recreate to change name.	De sjabloonnaam kan na het aanmaken niet worden gewijzigd. Verwijder het sjabloon en maak het opnieuw aan om de naam te wijzigen.
+templates.yaml	Time format	Tijdnotatie
+templates.yaml	Use Global Template	Globaal sjabloon gebruiken
+templates.yaml	Write one of these words in a text clip, a template or a menu item, and the current date or time is filled in when you copy it. You can add a format after a colon. Clips with code and history items are not changed.	Schrijf een van deze woorden in een tekstclip, een sjabloon of een menu-item, en de huidige datum of tijd wordt ingevuld wanneer u het kopieert. Na een dubbele punt kunt u een notatie toevoegen. Clips met code en geschiedenisitems worden niet gewijzigd.
+templates.yaml	addTemplateButton	Sjabloon toevoegen
+templates.yaml	confirmDeleteTemplateMessage	Weet u zeker dat u het globale sjabloon '{{name}}' wilt verwijderen?
+templates.yaml	confirmDeleteTemplateTitle	Verwijderen bevestigen
+templates.yaml	deleteTemplateButtonTooltip	Sjabloon verwijderen
+templates.yaml	enableGlobalTemplatesLabel	Globale sjablonen inschakelen
+templates.yaml	globalTemplatesDescription	Beheer herbruikbare tekstfragmenten die u met {{template_name}} in elke clip kunt invoegen.
+templates.yaml	globalTemplatesTitle	Globale sjablonen
+templates.yaml	localTemplateConflictWarning	Er bestaat ook een globaal sjabloon met de naam '{{label}}'. Het lokale sjabloon heeft voorrang in het formulier van deze clip.
+templates.yaml	noGlobalTemplatesYet	Nog geen globale sjablonen. Klik op 'Sjabloon toevoegen' om er een te maken.
+templates.yaml	templateEnabledLabel	Ingeschakeld
+templates.yaml	templateNameLabel	Naam
+templates.yaml	templateValueLabel	Waarde
+tours.yaml	DASHBOARD_CLIPS_TOUR:::0:::popover:::description	Dit paneel is een centrale plek om uw opgeslagen clips te ordenen en te beheren. Maak eigen tabbladen en borden om uw inhoud te structureren. <b>Sleep</b> items uit uw klembordgeschiedenis hierheen om nieuwe clips te maken. Gebruik tabbladen om te wisselen tussen verschillende categorieën borden.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::0:::popover:::title	Dashboardpaneel
+tours.yaml	DASHBOARD_CLIPS_TOUR:::1:::popover:::description	Maak eigen tabbladen en gebruik ze om door de verschillende delen van uw dashboard te navigeren. Wissel tussen categorieën om uw clips en inhoud snel te beheren en te openen.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::1:::popover:::title	Dashboardtabbladen
+tours.yaml	DASHBOARD_CLIPS_TOUR:::2:::popover:::description	Maak nieuwe items voor uw dashboard. Voeg clips, borden of eigen tabbladen toe om uw inhoud te ordenen.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::2:::popover:::title	Dashboarditems maken
+tours.yaml	DASHBOARD_CLIPS_TOUR:::3:::popover:::description	<b>Klik met de rechtermuisknop</b> op de tabbladen of <b>klik op het menupictogram</b> om uw indeling te ordenen en uw tabbladen te beheren. U kunt bestaande tabbladen bewerken of de indeling van het dashboard aanpassen aan uw manier van werken.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::3:::popover:::title	Menu tabbladen en indeling
+tours.yaml	DASHBOARD_CLIPS_TOUR:::4:::popover:::description	In dit bordpaneel ordent u uw opgeslagen clips voor snelle en eenvoudige toegang. <b>Sleep</b> items uit uw klembordgeschiedenis hierheen. Gebruik borden om uw inhoud efficiënt in te delen en te beheren.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::4:::popover:::title	Bordpaneel
+tours.yaml	DASHBOARD_CLIPS_TOUR:::5:::popover:::description	<b>Dubbelklik</b> op de koptekst om het bordpaneel snel uit te vouwen of <b>klik met de rechtermuisknop</b> voor andere opties om het bord aan te passen en te beheren.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::5:::popover:::title	Koptekst van bordpaneel
+tours.yaml	DASHBOARD_CLIPS_TOUR:::6:::popover:::description	Open de inhoud van opgeslagen clips snel. <b>Dubbelklik</b> of <b>klik op het klembordpictogram</b> om de inhoud te kopiëren. <b>Houd lang ingedrukt</b> om items te verplaatsen, of <b>klik met de rechtermuisknop</b> voor meer opties om uw clip aan te passen en te ordenen.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::6:::popover:::title	Opgeslagen clip
+tours.yaml	DASHBOARD_CLIPS_TOUR:::7:::popover:::description	Pas uw werkruimte aan door de paneelweergave naar wens te vergroten of te verkleinen. <b>Beweeg de muis</b> over de rand van het paneel tot de cursor voor het aanpassen van de grootte verschijnt, en <b>klik en sleep</b> dan om de paneelgrootte aan te passen.
+tours.yaml	DASHBOARD_CLIPS_TOUR:::7:::popover:::title	Aanpasbare paneelweergave
+tours.yaml	HISTORY_PANEL_TOUR:::0:::popover:::description	Dit paneel toont uw gekopieerde klembordgeschiedenis, zodat u er later snel bij kunt. Scroll door uw geschiedenis, zoek naar inhoud of filter op type. U kunt de grootte van dit paneel aanpassen.
+tours.yaml	HISTORY_PANEL_TOUR:::0:::popover:::title	Paneel klembordgeschiedenis
+tours.yaml	HISTORY_PANEL_TOUR:::1:::popover:::description	Gebruik het zoekveld om snel specifieke items in uw klembordgeschiedenis te vinden. Filter de resultaten op type (tekst, afbeeldingen of links) om snel te vinden wat u nodig hebt. Kopieer een gevonden item opnieuw of sla het op in het bord. Druk op <b>Ctrl+F</b> (<b>Cmd+F</b> op een Mac) om te zoeken, of begin gewoon te typen wanneer een item met het toetsenbord is geselecteerd.
+tours.yaml	HISTORY_PANEL_TOUR:::1:::popover:::title	Geschiedenis doorzoeken en filteren
+tours.yaml	HISTORY_PANEL_TOUR:::2:::popover:::description	Elk item in uw klembordgeschiedenis is inhoud die u eerder hebt gekopieerd. <b>Dubbelklik</b> op een item of klik op het pictogram om het weer naar het klembord te kopiëren. <b>Houd ingedrukt en sleep</b> om een opgeslagen clip te maken in het bordpaneel. <b>Klik met de rechtermuisknop</b> op een item voor meer opties in het contextmenu.
+tours.yaml	HISTORY_PANEL_TOUR:::2:::popover:::title	Item uit klembordgeschiedenis
+tours.yaml	HISTORY_PANEL_TOUR:::3:::popover:::description	Wissel tussen de weergaven Klembordgeschiedenis en Plakmenu om uw inhoud eenvoudig te beheren en te openen. Deze balk kan verborgen blijven tot u de muis naar de <b>onderkant van de geschiedenis</b> beweegt. U kunt dat wijzigen in de Gebruikersvoorkeuren.
+tours.yaml	HISTORY_PANEL_TOUR:::3:::popover:::title	Navigatietabbladen geschiedenis/menu
+tours.yaml	HISTORY_PANEL_TOUR:::4:::popover:::description	Gebruik dit menu om geselecteerde items in uw klembordgeschiedenis te beheren. U kunt items <b>meervoudig selecteren</b>, alles deselecteren, aan een bord toevoegen, verwijderen of de geschiedenis van bepaalde datums wissen.
+tours.yaml	HISTORY_PANEL_TOUR:::4:::popover:::title	Menu voor geselecteerde geschiedenisitems
+tours.yaml	HISTORY_PANEL_TOUR:::5:::popover:::description	Pas uw werkruimte aan door de paneelweergave naar wens te vergroten of te verkleinen. <b>Beweeg de muis</b> over de rand van het paneel tot de cursor voor het aanpassen van de grootte verschijnt, en <b>klik en sleep</b> dan om de paneelgrootte aan te passen.
+tours.yaml	HISTORY_PANEL_TOUR:::5:::popover:::title	Aanpasbare paneelweergave
+tours.yaml	MENU_TOUR:::0:::popover:::description	Met dit paneel beheert u het eigen plakmenu van de taakbalk of menubalk van uw systeem. <b>Houd ingedrukt en sleep</b> items om ze te verplaatsen, <b>dubbelklik</b> om de naam te wijzigen. <b>Houd</b> ALT of Command ingedrukt en klik op items om meerdere te selecteren.
+tours.yaml	MENU_TOUR:::0:::popover:::title	Plakmenupaneel
+tours.yaml	MENU_TOUR:::1:::popover:::description	Gebruik de zoekbalk om snel specifieke menu-items te vinden. Typ trefwoorden om de items die u nodig hebt te filteren en te vinden.
+tours.yaml	MENU_TOUR:::1:::popover:::title	Menu-items zoeken
+tours.yaml	MENU_TOUR:::2:::popover:::description	Elk item in de menuboom kan afzonderlijk of in een groep worden verplaatst. <b>Dubbelklik</b> om de naam te wijzigen, <b>houd ingedrukt en sleep</b> om het te verplaatsen. <b>Houd</b> ALT of Command ingedrukt en klik om meerdere te selecteren.
+tours.yaml	MENU_TOUR:::2:::popover:::title	Menuboom
+tours.yaml	MENU_TOUR:::3:::popover:::description	Wissel tussen de weergaven Klembordgeschiedenis en Plakmenu om uw inhoud eenvoudig te beheren en te openen.
+tours.yaml	MENU_TOUR:::3:::popover:::title	Navigatietabbladen geschiedenis/menu
+tours.yaml	MENU_TOUR:::4:::popover:::description	Gebruik dit menu om meerdere geselecteerde menu-items te beheren. Selecteer meerdere items, deselecteer alles, bouw het systeemmenu opnieuw op of verwijder items om uw plakmenu snel te ordenen.
+tours.yaml	MENU_TOUR:::4:::popover:::title	Plakmenu voor geselecteerde items
+tours.yaml	MENU_TOUR:::5:::popover:::description	Met dit paneel beheert u alle actieve menu-items. Voeg items toe, bewerk ze of verwijder ze om uw plakmenu aan te passen. Maak nieuwe items of koppel bestaande clips. <b>Dubbelklik</b> om de inhoud naar het klembord te kopiëren en <b>klik met de rechtermuisknop</b> voor meer opties.
+tours.yaml	MENU_TOUR:::5:::popover:::title	Plakmenupaneel beheren
+tours.yaml	MENU_TOUR:::6:::popover:::description	Hier beheert u elk menu-item afzonderlijk. <b>Klik</b> op het uitvouwpictogram om de inhoud van het menu te zien. <b>Dubbelklik</b> om de inhoud naar het klembord te kopiëren en <b>klik met de rechtermuisknop</b> voor meer opties.
+tours.yaml	MENU_TOUR:::6:::popover:::title	Menu-item
+tours.yaml	MENU_TOUR:::7:::popover:::description	Klik op het plus-pictogram en kies waar u het nieuwe item wilt toevoegen: vóór of na het bestaande menu-item. U kunt een nieuw menu, submenu's, scheidingslijnen, uitgeschakelde menu-items, menu-items uit de recente geschiedenis of een koppeling naar een opgeslagen clip maken.
+tours.yaml	MENU_TOUR:::7:::popover:::title	Menu-item toevoegen
+tours.yaml	MENU_TOUR:::8:::popover:::description	Klik op dit pictogram om inactieve menu-items te tonen of te verbergen. Zo kunt u uw menu beheren en ordenen door u waar nodig op de actieve items te richten. Houd uw menu overzichtelijk en uw werkruimte opgeruimd voor meer efficiëntie.
+tours.yaml	MENU_TOUR:::8:::popover:::title	Inactieve menu-items tonen/verbergen
+tours.yaml	MENU_TOUR:::9:::popover:::description	Pas uw werkruimte aan door de paneelweergave naar wens te vergroten of te verkleinen. <b>Beweeg de muis</b> over de rand van het paneel tot de cursor voor het aanpassen van de grootte verschijnt, en <b>klik en sleep</b> dan om de paneelgrootte aan te passen.
+tours.yaml	MENU_TOUR:::9:::popover:::title	Aanpasbare paneelweergave
+tours.yaml	NAVBAR_TOUR:::0:::popover:::description	De navigatiebalk geeft snel toegang tot de functies en instellingen van PasteBar. Gebruik hem om te wisselen tussen de weergaven Klembordgeschiedenis en Plakmenu's, uw collecties te openen, globaal te zoeken, het vastgezette bord te tonen of te verbergen, instellingen aan te passen en hulp te krijgen wanneer u die nodig hebt.
+tours.yaml	NAVBAR_TOUR:::0:::popover:::title	Navigatiebalk
+tours.yaml	NAVBAR_TOUR:::1:::popover:::description	Het PasteBar-menu geeft snel toegang tot belangrijke functies en informatie. Hier kunt u controleren op updates, de instellingen openen, het app-scherm vergrendelen, het hoofdvenster sluiten of de applicatie afsluiten.
+tours.yaml	NAVBAR_TOUR:::1:::popover:::title	PasteBar-menu
+tours.yaml	NAVBAR_TOUR:::2:::popover:::description	Gebruik het menu Weergave om naar uw klembordgeschiedenis en plakmenu te gaan, opties aan te passen, het kleurthema te wijzigen, de lettergrootte van de interface aan te passen en de taal te wijzigen. Open extra instellingen voor een persoonlijke ervaring.
+tours.yaml	NAVBAR_TOUR:::2:::popover:::title	Menu Weergave
+tours.yaml	NAVBAR_TOUR:::3:::popover:::description	Met het collectiemenu wisselt u tussen verschillende collecties van clips, borden en tabbladen. Maak elke collectie en pas deze aan uw eigen behoeften aan, bijvoorbeeld om inhoud per project of categorie te ordenen.
+tours.yaml	NAVBAR_TOUR:::3:::popover:::title	Collectiemenu
+tours.yaml	NAVBAR_TOUR:::4:::popover:::description	Klik op dit pictogram om de klembordgeschiedenis in een apart venster te openen of te sluiten. Gebruik deze functie om uw klembordgeschiedenis los van het hoofdvenster te beheren. De vensters blijven apart tot u ze samenvoegt, en elk venster onthoudt zijn grootte en positie.
+tours.yaml	NAVBAR_TOUR:::4:::popover:::title	Geschiedenisvenster tonen/verbergen
+tours.yaml	NAVBAR_TOUR:::5:::popover:::description	Gebruik globaal zoeken om snel clips, borden en menu-items in de actieve collectie te vinden. Typ trefwoorden om de resultaten te filteren en de inhoud die u nodig hebt snel te vinden. <b>Dubbelklik</b> op een clip om deze direct vanuit de zoekresultaten te kopiëren.
+tours.yaml	NAVBAR_TOUR:::5:::popover:::title	Globaal zoeken
+tours.yaml	NAVBAR_TOUR:::6:::popover:::description	Klik op dit pictogram om het vastgezette bord te tonen of te verbergen. Gebruik deze functie om uw werkruimte overzichtelijk te houden en u op de belangrijkste inhoud te richten.
+tours.yaml	NAVBAR_TOUR:::6:::popover:::title	Vastgezet bord tonen/verbergen
+tours.yaml	NAVBAR_TOUR:::7:::popover:::description	Open via het Helpmenu snel de rondleidingen en demonstraties van de functies. Ze geven stapsgewijze uitleg en voorbeelden, zodat u de functies en de interface van PasteBar goed leert kennen.
+tours.yaml	NAVBAR_TOUR:::7:::popover:::title	Helpmenu
+tours.yaml	NAVBAR_TOUR:::8:::popover:::description	Klik op het sluitpictogram om het hoofdvenster van PasteBar te sluiten, terwijl de functies beschikbaar blijven via het pictogram in de taakbalk of menubalk. U kunt het hoofdvenster altijd opnieuw openen via het hoofdmenu.
+tours.yaml	NAVBAR_TOUR:::8:::popover:::title	Hoofdvenster sluiten
+tours.yaml	SETTINGS_TOUR:::0:::popover:::description	Typ een woord om een instelling te vinden, in het Engels of in uw taal. <b>Klik</b> op een resultaat om naar de instelling te gaan.
+tours.yaml	SETTINGS_TOUR:::0:::popover:::title	Een instelling zoeken
+tours.yaml	SETTINGS_TOUR:::1:::popover:::description	Pas de instellingen van uw klembordgeschiedenis aan om te bepalen hoe PasteBar uw gekopieerde inhoud vastlegt en beheert. Schakel functies in of uit zoals automatisch bijwerken, automatisch markeren, linkvoorbeelden, de lijst met stopwoorden en automatische detectie van programmeertalen. U kunt ook beperken hoeveel items de geschiedenis bewaart.
+tours.yaml	SETTINGS_TOUR:::1:::popover:::title	Instellingen klembordgeschiedenis
+tours.yaml	SETTINGS_TOUR:::2:::popover:::description	Gebruik Collecties beheren om uw collecties te ordenen en aan te passen. Voeg nieuwe collecties toe, bewerk bestaande en wissel ertussen zoals het bij uw manier van werken past. Beheer uw inhoud efficiënt door verwante clips, borden en tabbladen te groeperen.
+tours.yaml	SETTINGS_TOUR:::2:::popover:::title	Instellingen collecties beheren
+tours.yaml	SETTINGS_TOUR:::3:::popover:::description	Pas de lettergrootte aan, wissel van kleurthema, wijzig de taal van de interface en stel automatisch starten in. Wissel de indeling van de panelen om, toon collectienamen in de navigatiebalk en beheer pop-ups met clipnotities. Bespaar ruimte met de opties voor een compact venster, en vul de huidige datum en tijd in uw clips in.
+tours.yaml	SETTINGS_TOUR:::3:::popover:::title	Gebruikersvoorkeuren
+tours.yaml	SETTINGS_TOUR:::4:::popover:::description	Maak een back-up van uw clips en geschiedenis, en herstel deze wanneer u die nodig hebt. U kunt ook alleen uw instellingen in een bestand opslaan en ze op een andere computer gebruiken.
+tours.yaml	SETTINGS_TOUR:::4:::popover:::title	Instellingen voor back-up en herstel
+tours.yaml	SETTINGS_TOUR:::5:::popover:::description	Stel uw beveiliging in om uw gegevens te beschermen. Stel een toegangscode voor het vergrendelscherm en een herstelwachtwoord in. Bepaal het vastleggen van klembordgeschiedenis vanaf het vergrendelscherm en schakel automatisch vergrendelen bij inactiviteit in. Pas deze instellingen aan om de beveiliging van uw PasteBar-applicatie te verbeteren.
+tours.yaml	SETTINGS_TOUR:::5:::popover:::title	Beveiligingsinstellingen
+tours.yaml	SETTINGS_TOUR:::6:::popover:::description	Klik om vanuit de instellingen terug te gaan naar de hoofdweergave van de applicatie.
+tours.yaml	SETTINGS_TOUR:::6:::popover:::title	Terug naar het hoofdscherm
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::text	Dit mislukt niet meer doordat PasteBar tegelijkertijd het klembord leest.
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::title	Kopiëren in andere apps
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::text	Het verplaatsen of kopiëren van de gegevens van PasteBar naar een andere map werkt nu ook als u afbeeldingen hebt.
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::title	Uw gegevens verplaatsen
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::text	Clips bewegen meteen, ook op borden met veel clips.
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::title	Soepel slepen
+tours.yaml	WHATS_NEW_0_8_FIXES:::heading	Ook opgelost in deze versie
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::text	Globale sneltoetsen werken met alle toetsenbordindelingen, en PasteBar laat het weten wanneer een andere app een sneltoets al gebruikt.
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::title	Betrouwbare sneltoetsen
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::text	Snel plakken en het geschiedenisvenster kunnen niet meer worden gebruikt terwijl PasteBar vergrendeld is.
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::title	Veiliger vergrendelscherm
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::text	Het opent veel sneller, onthoudt de letters die u meteen typt en opent op de juiste monitor.
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::title	Snel plakken is sneller
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::text	PasteBar loopt niet meer vast nadat u Snel plakken hebt gebruikt.
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::title	macOS 26 Tahoe
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::text	PasteBar opent niet meer heel klein, op de verkeerde plek of elke keer een beetje hoger.
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::title	Vensters blijven zoals u ze achterliet
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::description	Druk op <b>Ctrl+F</b> (<b>Cmd+F</b> op een Mac) om in uw geschiedenis te zoeken. Of selecteer een item met het toetsenbord en begin gewoon te typen. Loop door de gevonden items met de <b>pijltoetsen</b> en druk op <b>Enter</b> om er een te gebruiken. De zoekopdracht wordt daarna gewist.
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::title	Zoeken met het toetsenbord
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::description	Deze balk kan nu verborgen blijven tot u de muis naar de <b>onderkant van de geschiedenis</b> beweegt. U kunt dat wijzigen in de Gebruikersvoorkeuren en daar ook het zoekveld bovenaan verbergen.
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::title	Meer ruimte voor uw geschiedenis
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::description	Open uw geschiedenis en uw borden in aparte vensters. Ze <b>blijven nu apart tot u ze samenvoegt</b>, en elk venster onthoudt zijn grootte en positie. U kunt ze ook openen via het menu van het PasteBar-pictogram.
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::title	Aparte vensters
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::description	Typ een woord om een instelling te vinden, in het Engels of in uw taal. <b>Klik</b> op een resultaat om naar de instelling te gaan.
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::title	Een instelling zoeken
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::description	Kies hoeveel items uw geschiedenis bewaart. Zijn er meer, dan worden de <b>oudste items verwijderd</b>. Dit staat uit tot u het inschakelt.
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::title	Beperk uw geschiedenis
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::description	Deze opties besparen ruimte. Verberg de titelbalk of de tijden, sluit het venster met <b>Escape</b>, of sta een kleiner venster toe.
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::title	Compact venster
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::description	Zet de <b>huidige datum en tijd</b> in clips, sjablonen en menu-items. PasteBar vult ze in wanneer u kopieert of plakt.
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::title	Datum en tijd in clips
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::description	Sla uw instellingen op in een bestand en gebruik ze op een andere computer. Uw clips en uw geschiedenis zitten <b>niet</b> in dit bestand.
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::title	Neem uw instellingen mee
+updater.yaml	Check for Update	Controleren op app-update
+updater.yaml	Checking for Update...	Controleren op update...
+updater.yaml	Confirm Restart	Opnieuw starten bevestigen
+updater.yaml	Confirm Update	Update bevestigen
+updater.yaml	Download Completed	Download voltooid
+updater.yaml	Download Completed Quit and Manually Install	Het gedownloade updatebestand zou automatisch moeten openen. Sluit eerst PasteBar af en voltooi daarna handmatig de installatie van de nieuwste versie om de update te voltooien. Start PasteBar na de installatie met de bijgewerkte versie.
+updater.yaml	Download Error! Try again	Downloadfout! Probeer het opnieuw
+updater.yaml	Download Update	Update downloaden
+updater.yaml	Downloading...	Downloaden...
+updater.yaml	General Update Error	Er is een fout opgetreden tijdens het updaten. Probeer het later opnieuw. Als het probleem blijft bestaan, download en installeer de update dan handmatig.
+updater.yaml	Install Update	Update installeren
+updater.yaml	Installing Update	Update wordt geïnstalleerd
+updater.yaml	No Update Available	Geen update beschikbaar
+updater.yaml	Permission Denied Message	Het updateproces kon de oude applicatiebestanden niet vervangen vanwege onvoldoende rechten. U moet de applicatiebestanden handmatig downloaden en bijwerken met een gebruikersaccount met beheerdersrechten.
+updater.yaml	Quit PasteBar	PasteBar afsluiten
+updater.yaml	Release date {{date}}	Releasedatum {{date}}
+updater.yaml	Remind Me Later	Later herinneren
+updater.yaml	Restart	Opnieuw starten
+updater.yaml	Restart Required	Opnieuw starten vereist
+updater.yaml	Restart to Finish	Opnieuw starten om te voltooien
+updater.yaml	Restart to Update	PasteBar opnieuw starten
+updater.yaml	Skip Download	Download overslaan
+updater.yaml	Skip This Version	Deze versie overslaan
+updater.yaml	Try Install Again	Opnieuw proberen te installeren
+updater.yaml	Update Available	Update beschikbaar
+updater.yaml	Update Error	Updatefout
+updater.yaml	Update Install Error	Installatiefout bij update
+updater.yaml	Update: Permission Denied	Update: toegang geweigerd
+updater.yaml	Upgrade removes Pro features	Upgrade verwijdert Pro-functies
+updater.yaml	Version {{newVersion}} is available	Versie {{newVersion}} is beschikbaar
+updater.yaml	View Changes	Wijzigingen bekijken

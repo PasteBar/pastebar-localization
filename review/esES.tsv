@@ -1,0 +1,242 @@
+file	key	text
+backuprestore.yaml	A file with your settings and hotkeys for another computer, without clips and history. The passcode and protected collections are not in it.	Un archivo con su configuración y atajos para otro equipo, sin clips ni historial. El código de acceso y las colecciones protegidas no se incluyen.
+backuprestore.yaml	Anyone who has the file can read your masked words, excluded words and apps, and global templates.	Quien tenga el archivo puede leer sus palabras enmascaradas, las palabras y aplicaciones excluidas y las plantillas globales.
+backuprestore.yaml	Could not determine backup folder location from path {{path}}	No se pudo determinar la ubicación de la carpeta de copias de seguridad a partir de la ruta {{path}}
+backuprestore.yaml	Export Settings	Exportar configuración
+backuprestore.yaml	Export and Import Settings	Exportar e importar la configuración
+backuprestore.yaml	Failed to derive a valid backup folder location.	No se pudo obtener una ubicación válida para la carpeta de copias de seguridad.
+backuprestore.yaml	Failed to export the settings	No se pudo exportar la configuración
+backuprestore.yaml	Failed to import the settings	No se pudo importar la configuración
+backuprestore.yaml	Import Settings	Importar configuración
+backuprestore.yaml	Settings exported	Configuración exportada
+backuprestore.yaml	Settings file	Archivo de configuración
+backuprestore.yaml	This replaces your settings with the ones in the file and restarts PasteBar.	Esto reemplaza su configuración por la del archivo y reinicia PasteBar.
+backuprestore.yaml	With these settings, old clipboard history items are deleted automatically.	Con esta configuración, los elementos antiguos del historial del portapapeles se eliminan automáticamente.
+collections.yaml	Title too short	Título demasiado corto
+common.yaml	Clear found results	Borrar resultados encontrados
+common.yaml	Click the button below, then turn on PasteBar in	Haz clic en el botón de abajo y luego activa PasteBar en
+common.yaml	Delay	Retraso
+common.yaml	Error	Error
+common.yaml	Errors:::Cant save file	No se puede guardar el archivo
+common.yaml	Errors:::Cant save image file	No se puede guardar el archivo de imagen
+common.yaml	Errors:::Failed to save file	Error al guardar el archivo
+common.yaml	Errors:::Failed to save image file	Error al guardar el archivo de imagen
+common.yaml	Found	Encontrado
+common.yaml	Found Masked Words	Palabras enmascaradas encontradas
+common.yaml	Join Windows	Unir ventanas
+common.yaml	New	Nuevo
+common.yaml	None	Ninguno
+common.yaml	Provided link {{clipValue}} might be invalid!	¡El enlace {{clipValue}} podría no ser válido!
+common.yaml	Provided path {{clipValue}} might be invalid!	¡La ruta {{clipValue}} podría no ser válida!
+common.yaml	Rule Type	Tipo de regla
+common.yaml	Run in {{pastingCountDown}}...	Ejecutar en {{pastingCountDown}}...
+common.yaml	Something goes wrong! Please try again.	¡Algo salió mal! Inténtalo de nuevo.
+common.yaml	Starred	Destacado
+common.yaml	System Preferences -> Security & Privacy -> Accessibility	Preferencias del Sistema -> Seguridad y privacidad -> Accesibilidad
+common.yaml	System Settings -> Privacy & Security -> Device Control and Data Access	Configuración del Sistema -> Privacidad y seguridad -> Control de dispositivos y acceso a datos
+common.yaml	Type:::Image Base64	Imagen Base64
+common.yaml	Type:::Separator	Separador
+contextMenus.yaml	Edit Image	Editar imagen
+dashboard.yaml	API Key's Value	Valor de la clave de API
+dashboard.yaml	All (No Limit)	Todos (sin límite)
+dashboard.yaml	Confirm to remove rules	Confirmar la eliminación de las reglas
+dashboard.yaml	Disabled field {{name}}	Campo deshabilitado {{name}}
+dashboard.yaml	Error	Error
+dashboard.yaml	Errors:::Your request has filters error, confirm you want to save as is.	Tu solicitud tiene errores en los filtros, confirma que quieres guardarla tal cual.
+dashboard.yaml	Errors:::Your template has errors, confirm you want to save as is.	Tu plantilla tiene errores, confirma que quieres guardarla tal cual.
+dashboard.yaml	Filtered	Filtrado
+dashboard.yaml	Filtered Response	Respuesta filtrada
+dashboard.yaml	Filters	Filtros
+dashboard.yaml	First Only	Solo el primero
+dashboard.yaml	Found {{foundCount}} results	{{foundCount}} resultados encontrados
+dashboard.yaml	Full	Completo
+dashboard.yaml	Full Body Response	Cuerpo completo de la respuesta
+dashboard.yaml	Label Offset	Desplazamiento de la etiqueta
+dashboard.yaml	Last Only	Solo el último
+dashboard.yaml	Limit	Límite
+dashboard.yaml	No body returned for response	La respuesta no tiene contenido
+dashboard.yaml	RETURN_POSITION_TYPES:::All	Todos
+dashboard.yaml	Remove	Eliminar
+dashboard.yaml	Remove all double quotes	Eliminar todas las comillas dobles
+dashboard.yaml	Replace Value	Reemplazar valor
+dashboard.yaml	Request error	Error de solicitud
+dashboard.yaml	Request url is valid	La URL de la solicitud es válida
+dashboard.yaml	Request url might not be valid	La URL de la solicitud podría no ser válida
+dashboard.yaml	Return Count Limit	Límite de resultados
+dashboard.yaml	Return Result As	Devolver resultado como
+dashboard.yaml	Return Type	Tipo de resultado
+dashboard.yaml	ReturnSeparator:::Comma	Coma
+dashboard.yaml	ReturnSeparator:::New Line	Nueva línea
+dashboard.yaml	ReturnSeparator:::Pipe	Barra vertical
+dashboard.yaml	ReturnSeparator:::Semicolon	Punto y coma
+dashboard.yaml	ReturnSeparator:::Space	Espacio
+dashboard.yaml	ReturnSeparator:::Tab	Tabulador
+dashboard.yaml	ReturnType:::Array	Lista
+dashboard.yaml	ReturnType:::Text	Texto
+dashboard.yaml	Scrapping Rules	Reglas de extracción
+dashboard.yaml	Text Separator	Separador de texto
+dashboard.yaml	{{count}} fields found in template but missing from fields definition.	{{count}} campos encontrados en la plantilla, pero no definidos.
+help.yaml	Backup and Restore Settings	Copia de seguridad y restauración
+help.yaml	Find a Setting	Buscar un ajuste
+help.yaml	Learn About TalkBar	Conocer TalkBar
+help.yaml	Maybe Later	Quizás más tarde
+help.yaml	What's New in PasteBar	Novedades de PasteBar
+help.yaml	What's New in {{version}}	Novedades de {{version}}
+help.yaml	WhatsNewTourDescription	PasteBar se ha actualizado. ¿Quieres hacer un breve tour por las nuevas funciones?
+help.yaml	WhatsNewTourEnded	Puedes volver a iniciar este tour desde el menú Ayuda > Tours Guiados de la App.
+menus.yaml	Are you sure you want to remove image from the menu?	¿Seguro que quieres eliminar la imagen del menú?
+menus.yaml	Clip value can't edit	El valor del clip no se puede editar
+menus.yaml	Menu is a link to Clip. You can't edit the label directly	El menú es un enlace a un clip. No puedes editar la etiqueta directamente
+menus.yaml	Menu label cannot be empty.	La etiqueta del menú no puede estar vacía.
+menus.yaml	Menu label is too long. Max length is	La etiqueta del menú es demasiado larga. La longitud máxima es
+navbar.yaml	Hide Title Bar	Ocultar barra de título
+settings.yaml	Password is incorrect	La contraseña es incorrecta
+settings.yaml	copy	copiar
+settings2.yaml	Add Ctrl, Alt or Cmd/Win.	Añade Ctrl, Alt o Cmd/Win.
+settings2.yaml	Allow a smaller window	Permitir una ventana más pequeña
+settings2.yaml	Another app or the system already uses this hotkey.	Otra aplicación o el sistema ya usa este atajo.
+settings2.yaml	Ask, and confirm with a second click	Preguntar y confirmar con un segundo clic
+settings2.yaml	Ask, and ignore double clicks	Preguntar e ignorar los dobles clics
+settings2.yaml	Auto-close window after action	Cerrar la ventana automáticamente después de la acción
+settings2.yaml	Board Sizes Reset	Restablecer el tamaño de los tableros
+settings2.yaml	Compact Window	Ventana compacta
+settings2.yaml	Copy items only (no auto-paste)	Solo copiar elementos (sin pegado automático)
+settings2.yaml	Could not save this setting.	No se pudo guardar este ajuste.
+settings2.yaml	Delete history items without asking	Eliminar elementos del historial sin preguntar
+settings2.yaml	Delete the oldest items when the clipboard history has more than this number. Pinned and starred items are only kept if that is turned on below, and then they do not count.	Eliminar los elementos más antiguos cuando el historial tenga más de este número. Los elementos fijados y con estrella solo se conservan si está activado abajo, y entonces no cuentan.
+settings2.yaml	Do not open links with a click	No abrir enlaces con un clic
+settings2.yaml	Down to 300 × 400, when only the clipboard history panel is shown	Hasta 300 × 400, cuando solo se muestra el historial del portapapeles
+settings2.yaml	Find settings	Buscar ajustes
+settings2.yaml	Help improve PasteBar by sharing which features you use, along with your app version, operating system and an identifier that stays the same for this device. Clipboard contents and search text are never sent. You can turn this off at any time.	Ayuda a mejorar PasteBar compartiendo qué funciones usas, junto con la versión de la aplicación, el sistema operativo y un identificador que no cambia en este dispositivo. El contenido del portapapeles y el texto de búsqueda nunca se envían. Puedes desactivarlo en cualquier momento.
+settings2.yaml	Hide the bar below the clipboard history	Ocultar la barra bajo el historial del portapapeles
+settings2.yaml	Hide the search above the clipboard history	Ocultar la búsqueda sobre el historial del portapapeles
+settings2.yaml	Hide the times between history items	Ocultar las horas entre los elementos del historial
+settings2.yaml	Hide the title bar	Ocultar la barra de título
+settings2.yaml	Hide the window with Escape	Ocultar la ventana con Escape
+settings2.yaml	Hotkey does not work	El atajo de teclado no funciona
+settings2.yaml	Keep multiple clips open	Mantener varios clips abiertos
+settings2.yaml	Keep saved clips open on any board when you open another one. When this is off, opening a clip closes the one that was open before.	Los clips guardados siguen abiertos en cualquier tablero al abrir otro. Si está desactivado, al abrir un clip se cierra el que estaba abierto.
+settings2.yaml	Maximum Number of History Items	Número máximo de elementos del historial
+settings2.yaml	Move the mouse to the bottom of the history to show it. It also comes back while you drag or select items.	Mueva el ratón a la parte inferior del historial para mostrarla. También vuelve mientras arrastra o selecciona elementos.
+settings2.yaml	Move the mouse to the top edge of the window to show it. Drag an empty place, such as between the panels, to move the window.	Mueva el ratón al borde superior de la ventana para mostrarla. Arrastre un espacio vacío, por ejemplo entre los paneles, para mover la ventana.
+settings2.yaml	Move the mouse to the top of the history to show it. It stays while you search, and is hidden again when the search is empty.	Mueva el ratón a la parte superior del historial para mostrarla. Permanece mientras busca y se oculta de nuevo cuando la búsqueda está vacía.
+settings2.yaml	No settings found	No se encontraron ajustes
+settings2.yaml	Number of items	Número de elementos
+settings2.yaml	Open menus, searches and selections are closed first	Primero se cierran los menús, las búsquedas y las selecciones abiertas
+settings2.yaml	Other apps need this hotkey. Please use another one.	Otras aplicaciones necesitan este atajo. Usa otro.
+settings2.yaml	PasteBar already uses this hotkey.	PasteBar ya usa este atajo.
+settings2.yaml	Press Escape to cancel	Presiona Escape para cancelar
+settings2.yaml	Question before deleting	Pregunta antes de eliminar
+settings2.yaml	Reset Board Sizes to Default	Restablecer los tamaños predeterminados
+settings2.yaml	Saves space in the window	Ahorra espacio en la ventana
+settings2.yaml	Set the pinned board and the boards in all tabs back to their default sizes	Restablece el tablero fijado y los tableros de todas las pestañas a su tamaño predeterminado
+settings2.yaml	Show the number of hidden lines on the right	Mostrar a la derecha el número de líneas ocultas
+settings2.yaml	Skip a Second Copy of the Same Text	Omitir una segunda copia del mismo texto
+settings2.yaml	So that it does not cover the start of the last line	Para que no tape el comienzo de la última línea
+settings2.yaml	Some apps, such as Joplin, copy a text twice: as plain text, and right after that with Markdown signs. When this is on, the second one is not added to the history.	Algunas aplicaciones, como Joplin, copian un texto dos veces: como texto sin formato y, justo después, con signos de Markdown. Si está activado, el segundo no se añade al historial.
+settings2.yaml	The boards have their default sizes again	Los tableros vuelven a tener su tamaño predeterminado
+settings2.yaml	The second click on Delete confirms it. A double click can do that by accident. Without a question, only history items are deleted. Clips, boards and menu items always ask.	El segundo clic en Eliminar lo confirma. Con un doble clic puede ocurrir sin querer. Sin pregunta solo se eliminan elementos del historial. Con los clips, tableros y elementos del menú siempre se pregunta.
+settings2.yaml	This deletes the {{number}} oldest items from the clipboard history now. This cannot be undone.	Ahora se eliminarán los elementos más antiguos del historial (número: {{number}}). Esto no se puede deshacer.
+settings2.yaml	This hotkey cannot be read. Please set it again.	No se puede leer este atajo. Vuelve a establecerlo.
+settings2.yaml	This key cannot be used.	Esta tecla no se puede usar.
+settings2.yaml	Try again	Reintentar
+settings2.yaml	Turn on “{{name}}” first	Primero activa «{{name}}»
+settings2.yaml	Usage statistics	Estadísticas de uso
+settings2.yaml	When enabled, links, emails and videos look and act like plain text in the Quick Paste window. A click only selects or pastes the item. Hold Ctrl, or Command on a Mac, to open them.	Si está activado, los enlaces, correos y vídeos se comportan como texto normal en la ventana de Pegado Rápido. Un clic solo selecciona o pega el elemento. Mantenga pulsado Ctrl, o Comando en un Mac, para abrirlos.
+settings2.yaml	When enabled, the Quick Paste window will automatically close after copying or pasting an item.	Si está activado, la ventana de pegado rápido se cerrará automáticamente después de copiar o pegar un elemento.
+specialCopyPaste.yaml	None	Ninguno
+templates.yaml	Date and Time in Clips	Fecha y hora en los clips
+templates.yaml	Date format	Formato de fecha
+templates.yaml	Time format	Formato de hora
+templates.yaml	Write one of these words in a text clip, a template or a menu item, and the current date or time is filled in when you copy it. You can add a format after a colon. Clips with code and history items are not changed.	Escriba una de estas palabras en un clip de texto, una plantilla o un elemento del menú, y al copiarlo se pondrá la fecha o la hora actual. Puede añadir un formato después de dos puntos. Los clips con código y los elementos del historial no se modifican.
+tours.yaml	HISTORY_PANEL_TOUR:::1:::popover:::description	Usa la búsqueda para encontrar elementos específicos en tu historial. Filtra por tipo (texto, imágenes o enlaces) para localizar fácilmente lo que necesitas. Copia de nuevo un elemento encontrado o guárdalo en el tablero. Pulsa <b>Ctrl+F</b> (<b>Cmd+F</b> en Mac) para buscar, o empieza a escribir cuando haya un elemento seleccionado con el teclado.
+tours.yaml	HISTORY_PANEL_TOUR:::3:::popover:::description	Alterna entre vistas de Historial y Menú de Pegado para fácil gestión y acceso a tu contenido. Esta barra puede ocultarse hasta que muevas el ratón a la <b>parte inferior del historial</b>. Puedes cambiarlo en las preferencias de usuario.
+tours.yaml	NAVBAR_TOUR:::4:::popover:::description	Clic para abrir o cerrar el historial en una ventana separada. Usa esta función para gestionar tu historial independientemente de la ventana principal. Las ventanas siguen separadas hasta que las unas, y cada una recuerda su tamaño y posición.
+tours.yaml	SETTINGS_TOUR:::0:::element	#app-settings-find_tour
+tours.yaml	SETTINGS_TOUR:::0:::popover:::description	Escribe una palabra para encontrar cualquier ajuste, en inglés o en tu idioma. <b>Haz clic</b> en un resultado para ir al ajuste.
+tours.yaml	SETTINGS_TOUR:::0:::popover:::title	Buscar un ajuste
+tours.yaml	SETTINGS_TOUR:::1:::element	#app-settings-history_tour
+tours.yaml	SETTINGS_TOUR:::1:::popover:::description	Ajusta la configuración del historial para personalizar cómo PasteBar captura y gestiona tu contenido copiado. Activa o desactiva funciones como actualización automática, auto-estrella, vista previa de enlaces y detección de lenguaje para una experiencia personalizada. También puedes limitar cuántos elementos guarda el historial.
+tours.yaml	SETTINGS_TOUR:::1:::popover:::title	Ajustes del Historial
+tours.yaml	SETTINGS_TOUR:::2:::element	#app-settings-collections_tour
+tours.yaml	SETTINGS_TOUR:::2:::popover:::description	Usa Gestionar Colecciones para organizar y personalizar tus colecciones. Añade nuevas, edita existentes y cambia entre ellas según tu flujo de trabajo. Gestiona tu contenido eficientemente agrupando clips, tableros y pestañas relacionados.
+tours.yaml	SETTINGS_TOUR:::2:::popover:::title	Gestionar Colecciones
+tours.yaml	SETTINGS_TOUR:::3:::element	#app-settings-preferences_tour
+tours.yaml	SETTINGS_TOUR:::3:::popover:::description	Ajusta tamaño de fuente, cambia temas de color, modifica el idioma de la interfaz y configura opciones de inicio automático. Cambia diseños de paneles, muestra nombres de colecciones en la barra y gestiona ventanas emergentes de notas de clips. Ahorra espacio con las opciones de ventana compacta e incluye la fecha y la hora actuales en tus clips.
+tours.yaml	SETTINGS_TOUR:::3:::popover:::title	Preferencias de Usuario
+tours.yaml	SETTINGS_TOUR:::4:::element	#app-settings-backup-restore_tour
+tours.yaml	SETTINGS_TOUR:::4:::popover:::description	Crea una copia de seguridad de tus clips y tu historial, y restáurala cuando la necesites. También puedes guardar solo tus ajustes en un archivo y usarlos en otro ordenador.
+tours.yaml	SETTINGS_TOUR:::4:::popover:::title	Copia de seguridad y restauración
+tours.yaml	SETTINGS_TOUR:::5:::element	#app-settings-security_tour
+tours.yaml	SETTINGS_TOUR:::5:::popover:::alignment	start
+tours.yaml	SETTINGS_TOUR:::5:::popover:::description	Configura tus ajustes de seguridad para proteger tus datos. Establece un código de bloqueo de pantalla y contraseña de recuperación. Controla la captura del historial desde la pantalla bloqueada y activa el bloqueo automático por inactividad. Ajusta estas opciones para mejorar la seguridad de tu aplicación PasteBar.
+tours.yaml	SETTINGS_TOUR:::5:::popover:::prefferedSide	right
+tours.yaml	SETTINGS_TOUR:::5:::popover:::title	Ajustes de Seguridad
+tours.yaml	SETTINGS_TOUR:::6:::element	#app-settings-back_tour
+tours.yaml	SETTINGS_TOUR:::6:::popover:::alignment	start
+tours.yaml	SETTINGS_TOUR:::6:::popover:::description	Haz clic para volver de los ajustes a la vista principal de la aplicación.
+tours.yaml	SETTINGS_TOUR:::6:::popover:::prefferedSide	right
+tours.yaml	SETTINGS_TOUR:::6:::popover:::title	Volver a la Pantalla Principal
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::text	Ya no falla porque PasteBar esté leyendo el portapapeles al mismo tiempo.
+tours.yaml	WHATS_NEW_0_8_FIXES:::copyOnWindows:::title	Copiar en otras aplicaciones
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::text	Mover o copiar los datos de PasteBar a otra carpeta ahora funciona cuando hay imágenes.
+tours.yaml	WHATS_NEW_0_8_FIXES:::data:::title	Mover tus datos
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::text	Los clips se mueven al instante, incluso en tableros con muchos clips.
+tours.yaml	WHATS_NEW_0_8_FIXES:::dragging:::title	Arrastre fluido
+tours.yaml	WHATS_NEW_0_8_FIXES:::heading	También corregido en esta versión
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::text	Los atajos globales funcionan con todas las distribuciones de teclado, y PasteBar te avisa si otra aplicación ya usa uno.
+tours.yaml	WHATS_NEW_0_8_FIXES:::hotkeys:::title	Atajos de teclado fiables
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::text	Quick Paste y la ventana del historial ya no se pueden usar mientras PasteBar está bloqueado.
+tours.yaml	WHATS_NEW_0_8_FIXES:::lock:::title	Pantalla de bloqueo más segura
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::text	Se abre mucho más rápido, conserva las letras que escribes enseguida y se abre en el monitor correcto.
+tours.yaml	WHATS_NEW_0_8_FIXES:::quickPaste:::title	Quick Paste más rápido
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::text	PasteBar ya no se cierra inesperadamente después de usar Quick Paste.
+tours.yaml	WHATS_NEW_0_8_FIXES:::tahoe:::title	macOS 26 Tahoe
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::text	PasteBar ya no se abre muy pequeño, en el lugar equivocado ni un poco más alto cada vez.
+tours.yaml	WHATS_NEW_0_8_FIXES:::windows:::title	Las ventanas siguen como las dejaste
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::element	#history-find_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::description	Pulsa <b>Ctrl+F</b> (<b>Cmd+F</b> en Mac) para buscar en el historial. O selecciona un elemento con el teclado y empieza a escribir. Recorre los resultados con las <b>teclas de flecha</b> y pulsa <b>Intro</b> para usar uno. Después, la búsqueda se borra.
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::0:::popover:::title	Buscar con el teclado
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::element	#tabs-history_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::description	Esta barra ahora puede ocultarse hasta que muevas el ratón a la <b>parte inferior del historial</b>. Puedes cambiarlo en las preferencias de usuario, y también ocultar la búsqueda de arriba.
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::1:::popover:::title	Más espacio para el historial
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::element	#navbar-toggle-history-split
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::description	Abre el historial y los tableros en ventanas separadas. Ahora <b>siguen separadas hasta que las unas</b>, y cada ventana recuerda su tamaño y posición. También puedes abrirlas desde el menú del icono de PasteBar.
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::2:::popover:::title	Ventanas separadas
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::element	#app-settings-find_tour
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::meta:::path	/app-settings/history
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::alignment	start
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::description	Escribe una palabra para encontrar cualquier ajuste, en inglés o en tu idioma. <b>Haz clic</b> en un resultado para ir al ajuste.
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::prefferedSide	right
+tours.yaml	WHATS_NEW_0_8_TOUR:::3:::popover:::title	Buscar un ajuste
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::element	[data-setting="isHistoryLimitEnabled"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::meta:::path	/app-settings/history
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::description	Elige cuántos elementos guarda el historial. Cuando hay más, se <b>eliminan los más antiguos</b>. Está desactivado hasta que lo actives.
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::4:::popover:::title	Limitar el historial
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::element	#CompactWindow
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::meta:::path	/app-settings/preferences
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::description	Estas opciones ahorran espacio. Oculta la barra de título o las horas, cierra la ventana con <b>Escape</b> o permite una ventana más pequeña.
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::5:::popover:::title	Ventana compacta
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::element	[data-setting="isDatePlaceholdersEnabled"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::meta:::path	/app-settings/preferences
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::description	Añade la <b>fecha y la hora actuales</b> a clips, plantillas y elementos del menú. PasteBar las rellena al copiar o pegar.
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::prefferedSide	bottom
+tours.yaml	WHATS_NEW_0_8_TOUR:::6:::popover:::title	Fecha y hora en los clips
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::element	[data-setting="Export and Import Settings"]
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::meta:::path	/app-settings/backup-restore
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::alignment	center
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::description	Guarda tus ajustes en un archivo y úsalos en otro ordenador. Tus clips y tu historial <b>no</b> están en este archivo.
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::prefferedSide	top
+tours.yaml	WHATS_NEW_0_8_TOUR:::7:::popover:::title	Llévate tus ajustes
+updater.yaml	Download Error! Try again	¡Error de descarga! Inténtalo de nuevo
